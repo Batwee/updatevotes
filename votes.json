@@ -1,5 +1,6591 @@
 [
   {
+    "id": "VTANR5L17V10175",
+    "numero": 10175,
+    "titre": "la demande de suspension de séance formulée par M. Boyard en application de l'article 58 du Règlement de l'Assemblée nationale (proposition de loi visant à limiter à deux ans le versement du RSA pour les personnes aptes à travailler) (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31070",
+    "sort": "adopté",
+    "demandeur": "Présidente de séance",
+    "syntheseVote": {
+      "pour": 45,
+      "contre": 31,
+      "abstention": 1,
+      "total": 77
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 26,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 8,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 24,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10174",
+    "numero": 10174,
+    "titre": "la demande de suspension de séance formulée par M. Léaument en application de l'article 58 du Règlement de l'Assemblée nationale (proposition de loi visant à limiter à deux ans le versement du RSA pour les personnes aptes à travailler) (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31070",
+    "sort": "adopté",
+    "demandeur": "Présidente de séance",
+    "syntheseVote": {
+      "pour": 46,
+      "contre": 33,
+      "abstention": 1,
+      "total": 80
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 9,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 25,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 23,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10173",
+    "numero": 10173,
+    "titre": "la demande de suspension de séance formulée par M. Pribetich en application de l'article 58 du Règlement de l'Assemblée nationale (proposition de loi visant à limiter à deux ans le versement du RSA pour les personnes aptes à travailler) (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31070",
+    "sort": "adopté",
+    "demandeur": "Présidente de séance",
+    "syntheseVote": {
+      "pour": 40,
+      "contre": 37,
+      "abstention": 1,
+      "total": 78
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 11,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 20,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 25,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10172",
+    "numero": 10172,
+    "titre": "l'amendement n° 48 de Mme K/Bidi à l'article unique de la proposition de loi visant à suspendre les prestations sociales pour les fraudeurs multirécidivistes (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 59,
+      "contre": 66,
+      "abstention": 2,
+      "total": 127
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 22,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 11,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 35,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 26,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10171",
+    "numero": 10171,
+    "titre": "l'amendement n° 1 de M. Ray à l'article unique de la proposition de loi visant à suspendre les prestations sociales pour les fraudeurs multirécidivistes (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 65,
+      "contre": 58,
+      "abstention": 2,
+      "total": 125
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 21,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 33,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 26,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 12,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10170",
+    "numero": 10170,
+    "titre": "l'amendement n° 8 de Mme Allemand et les amendements identiques suivants de suppression de l'article unique de la proposition de loi visant à suspendre les prestations sociales pour les fraudeurs multirécidivistes (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 62,
+      "contre": 65,
+      "abstention": 1,
+      "total": 128
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 22,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 10,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 34,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 27,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10169",
+    "numero": 10169,
+    "titre": "la demande de suspension de séance formulée par M. Pribetich en application de l'article 58 du Règlement de l'Assemblée nationale (proposition de loi visant à suspendre les prestations sociales pour les fraudeurs multirécidivistes) (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Présidente de séance",
+    "syntheseVote": {
+      "pour": 54,
+      "contre": 59,
+      "abstention": 2,
+      "total": 115
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 19,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 10,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 31,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 8,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 24,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 10,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10168",
+    "numero": 10168,
+    "titre": "l'ensemble de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 180,
+      "contre": 0,
+      "abstention": 7,
+      "total": 187
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 37,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 21,
+        "contre": 0,
+        "abstention": 5
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 37,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 30,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 14,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "UDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 8,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10167",
+    "numero": 10167,
+    "titre": "l'amendement n° 36 de Mme Voynet au titre de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 61,
+      "contre": 105,
+      "abstention": 4,
+      "total": 170
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 41,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 16,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 31,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 8,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 32,
+        "abstention": 1
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 1,
+        "contre": 6,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10166",
+    "numero": 10166,
+    "titre": "le sous-amendement n°45 de M. Maudet à l'amendement n° 36 de Mme Voynet au titre de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 64,
+      "contre": 106,
+      "abstention": 4,
+      "total": 174
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 40,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 17,
+        "abstention": 3
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 31,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 32,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 13,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 5,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 3,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10165",
+    "numero": 10165,
+    "titre": "l'amendement n° 30 de M. Maudet après l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 64,
+      "contre": 104,
+      "abstention": 4,
+      "total": 172
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 39,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 19,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 31,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 33,
+        "abstention": 1
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 3,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 2,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10164",
+    "numero": 10164,
+    "titre": "l'amendement n° 29 de M. Maudet après l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 62,
+      "contre": 105,
+      "abstention": 4,
+      "total": 171
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 40,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 16,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 31,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 32,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 13,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 1,
+        "contre": 5,
+        "abstention": 1
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10163",
+    "numero": 10163,
+    "titre": "l'amendement n° 23 de Mme Erodi après l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 56,
+      "contre": 102,
+      "abstention": 2,
+      "total": 160
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 40,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 13,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 30,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 31,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 14,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10162",
+    "numero": 10162,
+    "titre": "l'amendement n° 35 de M. Maudet après l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 50,
+      "contre": 92,
+      "abstention": 5,
+      "total": 147
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 36,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 1,
+        "contre": 10,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 28,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 30,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 10,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 1,
+        "contre": 5,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10161",
+    "numero": 10161,
+    "titre": "l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 137,
+      "contre": 1,
+      "abstention": 9,
+      "total": 147
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 35,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 16,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 20,
+        "contre": 0,
+        "abstention": 4
+      },
+      {
+        "sigle": "SOC",
+        "pour": 7,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "DR",
+        "pour": 30,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 10,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10160",
+    "numero": 10160,
+    "titre": "l'amendement n° 13 de Mme Corneloup à l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 107,
+      "contre": 6,
+      "abstention": 24,
+      "total": 137
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 35,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 15,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 14,
+        "contre": 0,
+        "abstention": 8
+      },
+      {
+        "sigle": "SOC",
+        "pour": 1,
+        "contre": 4,
+        "abstention": 3
+      },
+      {
+        "sigle": "DR",
+        "pour": 26,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 9
+      },
+      {
+        "sigle": "Dem",
+        "pour": 5,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 8,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10159",
+    "numero": 10159,
+    "titre": "l'amendement n° 12 de Mme Corneloup à l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 120,
+      "contre": 17,
+      "abstention": 8,
+      "total": 145
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 34,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 16,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 22,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 3
+      },
+      {
+        "sigle": "DR",
+        "pour": 30,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 6,
+        "abstention": 2
+      },
+      {
+        "sigle": "Dem",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 7,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10158",
+    "numero": 10158,
+    "titre": "l'article 2 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 145,
+      "contre": 2,
+      "abstention": 4,
+      "total": 151
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 32,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 18,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 24,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 30,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 8,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "UDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10157",
+    "numero": 10157,
+    "titre": "l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 56,
+      "contre": 103,
+      "abstention": 4,
+      "total": 163
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 35,
+        "abstention": 2
+      },
+      {
+        "sigle": "EPR",
+        "pour": 1,
+        "contre": 18,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 27,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 1,
+        "contre": 30,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 9,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10156",
+    "numero": 10156,
+    "titre": "le sous-amendement n° 48 de M. Maudet à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 53,
+      "contre": 103,
+      "abstention": 4,
+      "total": 160
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 34,
+        "abstention": 2
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 17,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 27,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 31,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 9,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10155",
+    "numero": 10155,
+    "titre": "le sous-amendement n° 55 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 40,
+      "contre": 103,
+      "abstention": 15,
+      "total": 158
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 34,
+        "abstention": 2
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 19,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 26,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 11
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 29,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 9,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10154",
+    "numero": 10154,
+    "titre": "le sous-amendement n° 54 de M. Maudet à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 54,
+      "contre": 103,
+      "abstention": 4,
+      "total": 161
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 33,
+        "abstention": 2
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 19,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 27,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 1,
+        "contre": 30,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 9,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10153",
+    "numero": 10153,
+    "titre": "le sous-amendement n° 53 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 53,
+      "contre": 104,
+      "abstention": 3,
+      "total": 160
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 35,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 19,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 27,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 29,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 9,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10152",
+    "numero": 10152,
+    "titre": "le sous-amendement n° 51 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 87,
+      "contre": 71,
+      "abstention": 3,
+      "total": 161
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 34,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 19,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 26,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 31,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 9,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10151",
+    "numero": 10151,
+    "titre": "le sous-amendement n° 50 de M. Maudet à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 53,
+      "contre": 104,
+      "abstention": 3,
+      "total": 160
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 35,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 19,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 27,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 30,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10150",
+    "numero": 10150,
+    "titre": "le sous-amendement n° 49 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 53,
+      "contre": 104,
+      "abstention": 3,
+      "total": 160
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 34,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 19,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 27,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 30,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 9,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10149",
+    "numero": 10149,
+    "titre": "le sous-amendement n° 47 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 38,
+      "contre": 96,
+      "abstention": 14,
+      "total": 148
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 34,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 17,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 27,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 11
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 27,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 10,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10148",
+    "numero": 10148,
+    "titre": "le sous-amendement n° 52 de M. Maudet à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 40,
+      "contre": 104,
+      "abstention": 15,
+      "total": 159
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 34,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 17,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 27,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 12
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 31,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 11,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 9,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10147",
+    "numero": 10147,
+    "titre": "l'amendement n° 5 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 50,
+      "contre": 79,
+      "abstention": 13,
+      "total": 142
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 34,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 1,
+        "contre": 4,
+        "abstention": 10
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 27,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 26,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 2
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10146",
+    "numero": 10146,
+    "titre": "l'amendement n° 2 de M. Peytavie et l'amendement identique suivant après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 46,
+      "contre": 88,
+      "abstention": 2,
+      "total": 136
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 32,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 10,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 25,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 27,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 9,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10145",
+    "numero": 10145,
+    "titre": "le sous-amendement n° 61 de Mme Erodi à l'amendement n° 2 de M. Peytavie et l'amendement identique suivant après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 47,
+      "contre": 88,
+      "abstention": 2,
+      "total": 137
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 32,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 10,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 25,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 10,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 27,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 9,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10144",
+    "numero": 10144,
+    "titre": "le sous-amendement n° 60 de Mme Erodi à l'amendement n° 2 de M. Peytavie et l'amendement identique suivant après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 46,
+      "contre": 90,
+      "abstention": 2,
+      "total": 138
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 33,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 10,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 25,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 26,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 10,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 1,
+        "contre": 10,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10143",
+    "numero": 10143,
+    "titre": "l'amendement n° 21 de Mme Erodi après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 46,
+      "contre": 81,
+      "abstention": 2,
+      "total": 129
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 30,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 24,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 26,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 10,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10142",
+    "numero": 10142,
+    "titre": "l'amendement n° 15 de M. Frappé après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Rassemblement National\"\rPrésidente du groupe \"La France insoumise - Nouveau Front Populaire\"",
+    "syntheseVote": {
+      "pour": 36,
+      "contre": 63,
+      "abstention": 10,
+      "total": 109
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 34,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 12,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 1,
+        "contre": 25,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 5
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10141",
+    "numero": 10141,
+    "titre": "l'amendement n° 19 (rect.) de M. Maudet après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 42,
+      "contre": 77,
+      "abstention": 2,
+      "total": 121
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 30,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 21,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 1,
+        "contre": 25,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10140",
+    "numero": 10140,
+    "titre": "l'amendement n° 20 de M. Maudet après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 39,
+      "contre": 72,
+      "abstention": 2,
+      "total": 113
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 30,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 19,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 24,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10139",
+    "numero": 10139,
+    "titre": "l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 89,
+      "contre": 1,
+      "abstention": 2,
+      "total": 92
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 27,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 14,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 8,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 18,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 8,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10138",
+    "numero": 10138,
+    "titre": "l'amendement n° 11 de Mme Corneloup à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 69,
+      "contre": 3,
+      "abstention": 10,
+      "total": 82
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 27,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 4
+      },
+      {
+        "sigle": "SOC",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "DR",
+        "pour": 17,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 3
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 4,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10137",
+    "numero": 10137,
+    "titre": "l'amendement n° 4 de M. Peytavie et l'amendement identique suivant à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 23,
+      "contre": 61,
+      "abstention": 10,
+      "total": 94
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 27,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 13,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 7
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 20,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10136",
+    "numero": 10136,
+    "titre": "l'amendement n° 32 de Mme Erodi à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 23,
+      "contre": 44,
+      "abstention": 4,
+      "total": 71
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 17,
+        "abstention": 3
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 13,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10135",
+    "numero": 10135,
+    "titre": "le sous-amendement n° 46 de Mme Corneloup à l'amendement n° 32 de Mme Erodi à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31069",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 20,
+      "contre": 44,
+      "abstention": 3,
+      "total": 67
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 17,
+        "abstention": 2
+      },
+      {
+        "sigle": "EPR",
+        "pour": 4,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 12,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 2,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10134",
+    "numero": 10134,
+    "titre": "l'amendement n° 10 de Mme Corneloup à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 120,
+      "contre": 3,
+      "abstention": 18,
+      "total": 141
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 36,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 16,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 22,
+        "contre": 1,
+        "abstention": 4
+      },
+      {
+        "sigle": "SOC",
+        "pour": 1,
+        "contre": 2,
+        "abstention": 2
+      },
+      {
+        "sigle": "DR",
+        "pour": 30,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 8
+      },
+      {
+        "sigle": "Dem",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10133",
+    "numero": 10133,
+    "titre": "l'amendement n° 28 de Mme Erodi à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 52,
+      "contre": 100,
+      "abstention": 3,
+      "total": 155
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 39,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 14,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 31,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 8,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 35,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 10,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 1,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10132",
+    "numero": 10132,
+    "titre": "l'amendement n° 39 de M. Bentz à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Rassemblement National\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 48,
+      "contre": 112,
+      "abstention": 4,
+      "total": 164
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 47,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 14,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 34,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 34,
+        "abstention": 1
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 10,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10131",
+    "numero": 10131,
+    "titre": "l'amendement n° 38 de M. Bentz à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Rassemblement National\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 48,
+      "contre": 105,
+      "abstention": 4,
+      "total": 157
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 46,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 15,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 29,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 8,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 32,
+        "abstention": 1
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 10,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10130",
+    "numero": 10130,
+    "titre": "l'amendement n° 27 de M. Maudet à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 43,
+      "contre": 114,
+      "abstention": 13,
+      "total": 170
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 46,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 18,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 31,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 8
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 35,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 1
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10129",
+    "numero": 10129,
+    "titre": "l'amendement n° 9 (rect.) de Mme Corneloup à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 115,
+      "contre": 16,
+      "abstention": 25,
+      "total": 156
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 46,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 18,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 1,
+        "contre": 16,
+        "abstention": 6
+      },
+      {
+        "sigle": "SOC",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 4
+      },
+      {
+        "sigle": "DR",
+        "pour": 34,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 12
+      },
+      {
+        "sigle": "Dem",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10128",
+    "numero": 10128,
+    "titre": "l'amendement n° 8 de Mme Corneloup à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 149,
+      "contre": 0,
+      "abstention": 18,
+      "total": 167
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 47,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 19,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 29,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "SOC",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "DR",
+        "pour": 33,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 12
+      },
+      {
+        "sigle": "Dem",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10127",
+    "numero": 10127,
+    "titre": "l'amendement n° 31 de Mme Erodi à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 31,
+      "contre": 111,
+      "abstention": 25,
+      "total": 167
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 46,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 19,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 30,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 9
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 34,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 12
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 1
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10126",
+    "numero": 10126,
+    "titre": "l'amendement n° 7 de Mme Corneloup à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 135,
+      "contre": 10,
+      "abstention": 16,
+      "total": 161
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 45,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 18,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 19,
+        "contre": 4,
+        "abstention": 4
+      },
+      {
+        "sigle": "SOC",
+        "pour": 2,
+        "contre": 3,
+        "abstention": 2
+      },
+      {
+        "sigle": "DR",
+        "pour": 34,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 7
+      },
+      {
+        "sigle": "Dem",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10125",
+    "numero": 10125,
+    "titre": "l'amendement n° 26 de Mme Erodi à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 56,
+      "contre": 112,
+      "abstention": 5,
+      "total": 173
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 46,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 18,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 30,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 34,
+        "abstention": 1
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 13,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10124",
+    "numero": 10124,
+    "titre": "l'amendement n° 25 de Mme Erodi à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 44,
+      "contre": 111,
+      "abstention": 18,
+      "total": 173
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 45,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 17,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 31,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 11
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 35,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 3
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 1
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10123",
+    "numero": 10123,
+    "titre": "l'amendement n° 6 de Mme Corneloup à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 108,
+      "contre": 55,
+      "abstention": 6,
+      "total": 169
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 47,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 13,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 28,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 12,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 36,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 13,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 4
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10122",
+    "numero": 10122,
+    "titre": "l'amendement n° 14 de Mme Fiol à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 58,
+      "contre": 100,
+      "abstention": 14,
+      "total": 172
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 53,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 13,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 28,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 12,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 1,
+        "contre": 33,
+        "abstention": 1
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 8
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 3
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10121",
+    "numero": 10121,
+    "titre": "l'amendement n° 3 de M. Peytavie à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 55,
+      "contre": 115,
+      "abstention": 4,
+      "total": 174
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 55,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 11,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 29,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 36,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 13,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 1
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10120",
+    "numero": 10120,
+    "titre": "l'amendement n° 18 de M. Maudet à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 40,
+      "contre": 115,
+      "abstention": 14,
+      "total": 169
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 53,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 13,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 29,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 10
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 36,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 1
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10119",
+    "numero": 10119,
+    "titre": "l'amendement n° 17 de Mme Erodi à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 42,
+      "contre": 112,
+      "abstention": 14,
+      "total": 168
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 52,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 13,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 31,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 10
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 34,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 5,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 1
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10118",
+    "numero": 10118,
+    "titre": "l'amendement n° 16 de M. Maudet à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 41,
+      "contre": 112,
+      "abstention": 16,
+      "total": 169
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 51,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 13,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 30,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 13
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 34,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10117",
+    "numero": 10117,
+    "titre": "l'ensemble de la proposition de résolution visant à faire de l’égalité entre les territoires une priorité de l’ensemble des politiques publiques (article 34-1 de la Constitution).",
+    "date": "2026-11-26",
+    "seanceRef": "RUANR5L17S2027IDS31068",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 137,
+      "contre": 28,
+      "abstention": 16,
+      "total": 181
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 45,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 15,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 28,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 41,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 11
+      },
+      {
+        "sigle": "Dem",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 8,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "UDR",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10116",
+    "numero": 10116,
+    "titre": "l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+    "date": "2026-11-25",
+    "seanceRef": "RUANR5L17S2027IDS31067",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 25,
+      "contre": 0,
+      "abstention": 15,
+      "total": 40
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 12
+      },
+      {
+        "sigle": "EPR",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10115",
+    "numero": 10115,
+    "titre": "l'amendement n° 8 de la commission des affaires étrangères à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+    "date": "2026-11-25",
+    "seanceRef": "RUANR5L17S2027IDS31067",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 13,
+      "contre": 5,
+      "abstention": 22,
+      "total": 40
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 12
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 3
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 3
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10114",
+    "numero": 10114,
+    "titre": "l'amendement n° 7 de la commission des affaires étrangères à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+    "date": "2026-11-25",
+    "seanceRef": "RUANR5L17S2027IDS31067",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 10,
+      "contre": 5,
+      "abstention": 22,
+      "total": 37
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 12
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 3
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 3
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10113",
+    "numero": 10113,
+    "titre": "l'amendement n° 4 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+    "date": "2026-11-25",
+    "seanceRef": "RUANR5L17S2027IDS31067",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 28,
+      "contre": 3,
+      "abstention": 8,
+      "total": 39
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 12,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 5
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10112",
+    "numero": 10112,
+    "titre": "l'amendement n° 3 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+    "date": "2026-11-25",
+    "seanceRef": "RUANR5L17S2027IDS31067",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 13,
+      "contre": 1,
+      "abstention": 24,
+      "total": 38
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 12
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 5
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 3
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10111",
+    "numero": 10111,
+    "titre": "l'amendement n° 2 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+    "date": "2026-11-25",
+    "seanceRef": "RUANR5L17S2027IDS31067",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 15,
+      "contre": 0,
+      "abstention": 23,
+      "total": 38
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 12
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 5
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 3
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10110",
+    "numero": 10110,
+    "titre": "l'amendement n° 1 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet.",
+    "date": "2026-11-25",
+    "seanceRef": "RUANR5L17S2027IDS31067",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 10,
+      "contre": 1,
+      "abstention": 26,
+      "total": 37
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 11
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 5
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 3
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 3
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10109",
+    "numero": 10109,
+    "titre": "l'article unique de la proposition de résolution européenne visant à réviser la définition de l'œuvre européenne.",
+    "date": "2026-11-25",
+    "seanceRef": "RUANR5L17S2027IDS31066",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Les Démocrates\"\rPrésident du groupe \"Gauche Démocrate et Républicaine\"",
+    "syntheseVote": {
+      "pour": 40,
+      "contre": 0,
+      "abstention": 18,
+      "total": 58
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 10
+      },
+      {
+        "sigle": "EPR",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 3
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "GDR",
+        "pour": 5,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10108",
+    "numero": 10108,
+    "titre": "l'amendement n° 1 de Mme Legrain à l'article unique de la proposition de résolution européenne visant à réviser la définition de l'œuvre européenne.",
+    "date": "2026-11-25",
+    "seanceRef": "RUANR5L17S2027IDS31066",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"",
+    "syntheseVote": {
+      "pour": 21,
+      "contre": 28,
+      "abstention": 4,
+      "total": 53
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 10,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 11,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 1
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10107",
+    "numero": 10107,
+    "titre": "l'article unique de la proposition de résolution européenne relative à la révision de la directive « Services de médias audiovisuels » et à la défense de l'exception culturelle européenne.",
+    "date": "2026-11-25",
+    "seanceRef": "RUANR5L17S2027IDS31066",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Les Démocrates\"",
+    "syntheseVote": {
+      "pour": 43,
+      "contre": 0,
+      "abstention": 12,
+      "total": 55
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 9
+      },
+      {
+        "sigle": "EPR",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 9,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "GDR",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10106",
+    "numero": 10106,
+    "titre": "l'ensemble du projet de loi de finances de fin de gestion pour 2026 (texte de la commission mixte paritaire).",
+    "date": "2026-11-24",
+    "seanceRef": "RUANR5L17S2027IDS31064",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Ensemble pour la République\"\rPrésidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 135,
+      "contre": 64,
+      "abstention": 91,
+      "total": 290
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 56
+      },
+      {
+        "sigle": "EPR",
+        "pour": 47,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 38,
+        "abstention": 1
+      },
+      {
+        "sigle": "SOC",
+        "pour": 1,
+        "contre": 1,
+        "abstention": 17
+      },
+      {
+        "sigle": "DR",
+        "pour": 34,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 19,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 21,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 17,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 11,
+        "contre": 0,
+        "abstention": 3
+      },
+      {
+        "sigle": "GDR",
+        "pour": 1,
+        "contre": 5,
+        "abstention": 3
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 6
+      },
+      {
+        "sigle": "NI",
+        "pour": 3,
+        "contre": 1,
+        "abstention": 4
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10105",
+    "numero": 10105,
+    "titre": "l'amendement n° 2 du Gouvernement au projet de loi de finances de fin de gestion pour 2026 (texte de la commission mixte paritaire).",
+    "date": "2026-11-24",
+    "seanceRef": "RUANR5L17S2027IDS31064",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Ensemble pour la République\"",
+    "syntheseVote": {
+      "pour": 208,
+      "contre": 1,
+      "abstention": 75,
+      "total": 284
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 56
+      },
+      {
+        "sigle": "EPR",
+        "pour": 47,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 39,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 19,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 33,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 14,
+        "contre": 1,
+        "abstention": 2
+      },
+      {
+        "sigle": "Dem",
+        "pour": 20,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 17,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 13,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 5
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 5
+      },
+      {
+        "sigle": "NI",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 4
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10104",
+    "numero": 10104,
+    "titre": "l'amendement n° 4 du Gouvernement au projet de loi de finances de fin de gestion pour 2026 (texte de la commission mixte paritaire).",
+    "date": "2026-11-24",
+    "seanceRef": "RUANR5L17S2027IDS31064",
+    "sort": "adopté",
+    "demandeur": "Président de séance",
+    "syntheseVote": {
+      "pour": 133,
+      "contre": 58,
+      "abstention": 89,
+      "total": 280
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 56
+      },
+      {
+        "sigle": "EPR",
+        "pour": 47,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 1,
+        "contre": 36,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 17
+      },
+      {
+        "sigle": "DR",
+        "pour": 33,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 14,
+        "abstention": 2
+      },
+      {
+        "sigle": "Dem",
+        "pour": 20,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 16,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 13,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 5
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 1
+      },
+      {
+        "sigle": "NI",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 5
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10103",
+    "numero": 10103,
+    "titre": "la motion de rejet préalable, déposée par Mme Mathilde Panot, du projet de loi de finances de fin de gestion pour 2026 (texte de la commission mixte paritaire).",
+    "date": "2026-11-24",
+    "seanceRef": "RUANR5L17S2027IDS31064",
+    "sort": "rejeté",
+    "demandeur": "Présidente du groupe \"La France insoumise - Nouveau Front Populaire\"\rPrésident du groupe \"Droite Républicaine\"",
+    "syntheseVote": {
+      "pour": 60,
+      "contre": 135,
+      "abstention": 76,
+      "total": 271
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 57
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 45,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 35,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 2,
+        "contre": 1,
+        "abstention": 14
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 31,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 16,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 24,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 17,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 11,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 1
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10102",
+    "numero": 10102,
+    "titre": "l'ensemble du projet de loi visant la relance et la décentralisation du logement (première lecture).",
+    "date": "2026-11-24",
+    "seanceRef": "RUANR5L17S2027IDS31064",
+    "sort": "adopté",
+    "demandeur": "Conférence des Présidents",
+    "syntheseVote": {
+      "pour": 362,
+      "contre": 118,
+      "abstention": 51,
+      "total": 531
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 116,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EPR",
+        "pour": 84,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 65,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 11,
+        "contre": 1,
+        "abstention": 42
+      },
+      {
+        "sigle": "DR",
+        "pour": 45,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 37,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 35,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 31,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 18,
+        "contre": 0,
+        "abstention": 4
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 15,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 15,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 1
+      }
+    ]
+  },
+  {
     "id": "VTANR5L17V10101",
     "numero": 10101,
     "titre": "l'amendement n° 972 de Mme Dufour après l'article 11 du projet de loi visant la relance et la décentralisation du logement (première lecture).",
@@ -2939,7 +9525,7 @@
   {
     "id": "VTANR5L17V10068",
     "numero": 10068,
-    "titre": "l'amendement n° 12 de Mme Lebec à l'article 1er ter de la proposition de loi visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer (première lecture).",
+    "titre": "l'article 1er ter de la proposition de loi visant à lutter contre la vie chère en renforçant le droit de la concurrence et de la régulation économique outre-mer (première lecture).",
     "date": "2026-11-19",
     "seanceRef": "RUANR5L17S2027IDS31056",
     "sort": "adopté",

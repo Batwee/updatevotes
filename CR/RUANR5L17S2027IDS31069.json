@@ -1,0 +1,2482 @@
+{
+  "uid": "CRSANR5L17S2027O1N078",
+  "seanceRef": "RUANR5L17S2027IDS31069",
+  "sessionRef": "SCR5A2027O1",
+  "date": "2026-11-26",
+  "dateLisible": "jeudi 26 novembre 2026",
+  "session": "Session ordinaire 2026-2027",
+  "legislature": "17",
+  "sujets": [
+    {
+      "idSyceron": "4240460",
+      "valeurPtsOdj": "1",
+      "titre": "Suite de la discussion d’une proposition de loi",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 7,
+          "texte": "L’ordre du jour appelle la suite de la discussion de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (nos 3309, 3478)."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4240462",
+      "valeurPtsOdj": "1",
+      "titre": "Discussion des articles (suite)",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 9,
+          "texte": "Ce matin, l’Assemblée a commencé la discussion des articles, s’arrêtant à l’amendement no 32 à l’article 1er et au sous-amendement no 46, qui ont déjà été présentés.\nJe rappelle que des scrutins publics ont été annoncés sur tous les amendements, sous-amendements et articles, ainsi que sur l’ensemble de la proposition de loi."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4240464",
+      "valeurPtsOdj": "1",
+      "titre": "Article 1er (suite)",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 12,
+          "texte": "La parole est à Mme la ministre de la santé, des familles, de l’autonomie et des personnes handicapées, pour donner l’avis du gouvernement sur l’amendement et le sous-amendement."
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre de la santé, des familles, de l’autonomie et des personnes handicapées",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 13,
+          "texte": "L’amendement ajoute une liste de critères que le directeur de l’agence régionale de santé (ARS) doit prendre en compte pour autoriser l’installation d’une officine.\nS’agissant du risque de financiarisation, je rappelle que l’Ordre des pharmaciens contribue, comme l’ensemble des acteurs, au plan d’action gouvernemental que j’ai lancé avec le ministre Papin. Il s’agit de mieux former et informer les professionnels, de préserver leur indépendance et de renforcer la transparence. Tout cela passe par les conseils régionaux de l’Ordre des pharmaciens qui, par ailleurs, émettent un avis consultatif avant toute ouverture. Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 15,
+          "texte": "La parole est à Mme Karen Erodi."
+        },
+        {
+          "orateur": "Mme Karen Erodi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795844",
+          "ordre": 16,
+          "texte": "Madame la rapporteure, votre sous-amendement vise à supprimer de l’amendement des critères qui mettent l’accent sur les conséquences de la financiarisation, dont le risque que l’opération produise les effets d’un regroupement. C’est vous contredire, puisque vous admettez que les rachats-fermetures permettent de contourner les procédures de regroupement. Il faudrait faire preuve de cohérence !"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 17,
+          "texte": "Je mets aux voix le sous-amendement no 46."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 18,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 19,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        65\n        Nombre de suffrages exprimés                64\n        Majorité absolue                        33\n                Pour l’adoption                20\n                Contre                44",
+          "scrutinDetecte": {
+            "ordre": 19,
+            "votants": 65,
+            "exprimes": 64,
+            "majoriteAbsolue": 33,
+            "pour": 20,
+            "contre": 44,
+            "abstention": 1
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 20,
+          "texte": "(Le sous-amendement no 46 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 21,
+          "texte": "Je mets aux voix l’amendement no 32."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 22,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 23,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        69\n        Nombre de suffrages exprimés                67\n        Majorité absolue                        34\n                Pour l’adoption                23\n                Contre                44",
+          "scrutinDetecte": {
+            "ordre": 23,
+            "votants": 69,
+            "exprimes": 67,
+            "majoriteAbsolue": 34,
+            "pour": 23,
+            "contre": 44,
+            "abstention": 2
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 24,
+          "texte": "(L’amendement no 32 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 25,
+          "texte": "Je suis saisi de deux amendements identiques, nos 4 et 34.\n La parole est à Mme Sandra Regol, pour soutenir l’amendement no 4."
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 26,
+          "texte": "Dû à Sébastien Peytavie, cet amendement apporte une réponse à une situation très concrète, que beaucoup connaissent : le risque de fermeture lorsque le pharmacien ou la pharmacienne est empêché d’exercer temporairement.\nNous proposons que l’ARS puisse renouveler deux fois, au lieu d’une, la durée maximale d’un remplacement et d’ajouter aux motifs de renouvellement l’absence d’une autre pharmacie à moins de quinze minutes de la commune concernée. Il ne s’agit pas de créer un droit automatique au remplacement, mais de donner aux ARS davantage de souplesse pour éviter des fermetures fort problématiques pour nos territoires."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 28,
+          "texte": "La parole est à Mme Karen Erodi, pour soutenir l’amendement no 34."
+        },
+        {
+          "orateur": "Mme Karen Erodi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795844",
+          "ordre": 29,
+          "texte": "Comme le reste de la population, la profession vieillit ; 22 % des pharmaciens ont plus de 60 ans. Davantage exposés aux maladies chroniques, ils doivent, pour certains, s’arrêter quelques mois, parfois bien plus longtemps.\nPrenez un pharmacien atteint d’un cancer : il lui faudra deux ou trois ans pour se soigner. Devra-t-il choisir entre sa santé et son officine, qu’il ne peut confier que pour une durée limitée ? Même avec ce texte, le remplaçant ne pourra être reconduit qu’une fois ; au bout de deux ans maximum, c’est fini. Or il est rare qu’une pharmacie de village qui ferme, même à titre provisoire, soit jamais rouverte. La possibilité de renouveler deux fois le remplacement ne constitue donc pas une simple mesure technique : il y va de la survie de l’unique pharmacie de certaines communes.\nAux motifs de renouvellement serait en outre ajouté, suivant la recommandation de l’Inspection générale des affaires sociales (Igas) et de l’Inspection générale des finances (IGF), un critère simple, le temps de trajet : le critère de population ignorant la distance réelle, 10 % des Français résident à plus de quinze minutes de toute officine. Du reste, dans les zones rurales, qui manquent de soignants, on vit en moyenne deux ans de moins qu’en ville. Collègues, votre texte vise dès son titre à maintenir les pharmacies existantes : commencez par ne pas laisser fermer celles dont le titulaire est malade ! (Applaudissements sur quelques bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 32,
+          "texte": "La parole est à Mme Josiane Corneloup, rapporteure de la commission des affaires sociales, pour donner l’avis de la commission sur ces amendements identiques."
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure de la commission des affaires sociales",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 33,
+          "texte": "J’ai inclus dans cette proposition de loi la possibilité d’étendre à deux ans le remplacement pour une autre raison que celle liée à l’état de santé du titulaire, en l’occurrence si cela s’avère nécessaire pour ne pas compromettre l’approvisionnement en médicaments de la population résidente.\nL’adoption de ces amendements porterait à trois ans la durée de fonctionnement d’une pharmacie sans titulaire, ce qui est beaucoup, voire trop. Un remplaçant est là pour remplacer, non pour faire preuve de la même implication qu’un titulaire.\nLa question du temps de trajet ne relève pas de cette proposition de loi, elle nécessiterait un travail préalable, des échanges sérieux. Je rappelle par ailleurs que des dispositifs de mobilité pour l’approvisionnement en médicaments ont été créés dans certains territoires. Il faudrait regarder tout cela dans sa globalité, dans le cadre de l’élaboration d’un autre texte. Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 36,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 37,
+          "texte": "Même avis."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 38,
+          "texte": "Je mets aux voix les amendements identiques nos 4 et 34."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 39,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 40,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        92\n        Nombre de suffrages exprimés                84\n        Majorité absolue                        43\n                Pour l’adoption                23\n                Contre                61",
+          "scrutinDetecte": {
+            "ordre": 40,
+            "votants": 92,
+            "exprimes": 84,
+            "majoriteAbsolue": 43,
+            "pour": 23,
+            "contre": 61,
+            "abstention": 8
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 41,
+          "texte": "(Les amendements identiques nos 4 et 34 ne sont pas adoptés.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 42,
+          "texte": "L’amendement no 11 de Mme la rapporteure est rédactionnel.\nQuel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 44,
+          "texte": "Favorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 45,
+          "texte": "Je mets aux voix l’amendement no 11."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 46,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 47,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        80\n        Nombre de suffrages exprimés                72\n        Majorité absolue                        37\n                Pour l’adoption                69\n                Contre                3",
+          "scrutinDetecte": {
+            "ordre": 47,
+            "votants": 80,
+            "exprimes": 72,
+            "majoriteAbsolue": 37,
+            "pour": 69,
+            "contre": 3,
+            "abstention": 8
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 48,
+          "texte": "(L’amendement no 11 est adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 49,
+          "texte": "Je mets aux voix l’article 1er, tel qu’il a été amendé."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 50,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 51,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        90\n        Nombre de suffrages exprimés                90\n        Majorité absolue                        46\n                Pour l’adoption                89\n                Contre                1",
+          "scrutinDetecte": {
+            "ordre": 51,
+            "votants": 90,
+            "exprimes": 90,
+            "majoriteAbsolue": 46,
+            "pour": 89,
+            "contre": 1,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 52,
+          "texte": "(L’article 1er, amendé, est adopté.)"
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10135,
+          "id": "VTANR5L17V10135",
+          "sort": "rejeté",
+          "titreVote": "le sous-amendement n° 46 de Mme Corneloup à l'amendement n° 32 de Mme Erodi à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 65,
+          "exprimes": 64,
+          "pour": 20,
+          "contre": 44,
+          "abstention": 1,
+          "ordre": 19
+        },
+        {
+          "numero": 10136,
+          "id": "VTANR5L17V10136",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 32 de Mme Erodi à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 69,
+          "exprimes": 67,
+          "pour": 23,
+          "contre": 44,
+          "abstention": 2,
+          "ordre": 23
+        },
+        {
+          "numero": 10137,
+          "id": "VTANR5L17V10137",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 4 de M. Peytavie et l'amendement identique suivant à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 92,
+          "exprimes": 84,
+          "pour": 23,
+          "contre": 61,
+          "abstention": 8,
+          "ordre": 40
+        },
+        {
+          "numero": 10138,
+          "id": "VTANR5L17V10138",
+          "sort": "adopté",
+          "titreVote": "l'amendement n° 11 de Mme Corneloup à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 80,
+          "exprimes": 72,
+          "pour": 69,
+          "contre": 3,
+          "abstention": 8,
+          "ordre": 47
+        },
+        {
+          "numero": 10139,
+          "id": "VTANR5L17V10139",
+          "sort": "adopté",
+          "titreVote": "l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 90,
+          "exprimes": 90,
+          "pour": 89,
+          "contre": 1,
+          "abstention": 0,
+          "ordre": 51
+        }
+      ]
+    },
+    {
+      "idSyceron": "4240505",
+      "valeurPtsOdj": "1",
+      "titre": "Après l’article 1er",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 54,
+          "texte": "Je suis saisi de plusieurs amendements portant article additionnel après l’article 1er.\n La parole est à M. Damien Maudet, pour soutenir l’amendement no 20."
+        },
+        {
+          "orateur": "M. Damien Maudet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795422",
+          "ordre": 55,
+          "texte": "La pharmacie constitue parfois le dernier lieu d’accès aux soins. À Peyrat-le-Château, commune rurale de la Haute-Vienne, les gens vous expliquent qu’ils demandent au pharmacien des conseils pour se soigner ou pour trouver un spécialiste. À Limoges, dans le quartier de Beaubreuil qui a vu l’une des pharmacies fermer et le médecin partir il y a quelques années, les habitants ne savent plus vers qui se tourner.\nTout le monde n’utilise pas les outils technologiques que l’on aimerait voir se développer ; d’ailleurs, l’avis du pharmacien est souvent bien plus rassurant que ce que l’on peut lire sur internet. Au-delà de la délivrance de médicaments, les pharmaciens prodiguent des conseils, font de la prévention, vaccinent ; les pharmacies jouent un véritable rôle de service public.\nPourtant elles ferment : nous sommes passés au-dessous des 20 000 officines et les projections laissent entrevoir 5 000 fermetures dans les années à venir. Les territoires ruraux sont les premiers touchés ; dans 64 % des cas, la pharmacie qui ferme était la dernière de la commune.\nUne personne sur dix vit à plus de quinze minutes en voiture de l’officine la plus proche, ce qui n’est pas acceptable. Nous voulons que soit inscrit dans la loi un indicateur définissant, en pareil cas, l’accès aux soins comme compromis. Il n’est pas normal que certains de nos compatriotes soient aussi éloignés d’un accès aux médicaments ou de conseils en santé. (Applaudissements sur quelques bancs du groupe LFI-NFP. – M. Iñaki Echaniz applaudit également.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 59,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 60,
+          "texte": "Votre amendement a été rejeté par la commission. Il tend à ce qu’au-delà de quinze minutes de trajet, l’approvisionnement soit considéré comme compromis, si bien que l’ARS ne pourrait plus autoriser un transfert ou un regroupement. Or ce transfert ou ce regroupement est parfois rendu indispensable par des critères touchant la viabilité de l’officine, par exemple à la suite du départ d’un médecin.\nOn ne peut raisonner en termes de temps, d’autant que se pose la question des ressources disponibles en matière de mobilités et de livraison de médicaments ; là encore, il s’agit d’un sujet de réflexion à part entière qui pourra donner lieu à une autre proposition de loi, mais qui s’éloigne beaucoup de celle-ci. Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 62,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 63,
+          "texte": "Même avis."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 64,
+          "texte": "La parole est à Mme Sandra Regol."
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 65,
+          "texte": "Madame la rapporteure, vous me permettrez d’insister. Vous avez tout à fait raison, nous en revenons à des éléments déjà évoqués ; reste que pour beaucoup de nos concitoyens et concitoyennes – et le titre du texte semble impliquer que ce point en constitue l’un des objectifs –, l’accès même à un quelconque ersatz de médecine est devenu compliqué, voire inexistant. La question du temps nécessaire pour obtenir des médicaments, des soins, quoi que ce soit en matière de santé, ne saurait être anecdotique.\nDans un territoire montagneux ou dans un territoire ne disposant pas de transports, quinze minutes de trajet, ce peut être très compliqué ! Il m’a paru que ce texte visait à apporter des réponses à des territoires éloignés, oubliés durant des années par des politiques publiques qui se refusaient à prévenir, à penser les choses ; que les mobilisations, pendant des mois, des pharmaciens et pharmaciennes constituaient un signal d’alarme. Je rappelle que votre proposition de loi, madame la rapporteure, malgré toute la bonne volonté qui l’inspire, n’est pas particulièrement soutenue par ces professionnels ni par leurs syndicats.\nNos amendements constituent des alertes, indiquent ce vers quoi nous devrions tendre afin de remédier à une situation dramatique : la fermeture de pharmacies, dont le réseau était le dernier phare médical à éclairer ces territoires. Je le répète, la question du temps de trajet n’est pas anecdotique. (Mme Mathilde Feld applaudit.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 68,
+          "texte": "Je mets aux voix l’amendement no 20."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 69,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 70,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        111\n        Nombre de suffrages exprimés                111\n        Majorité absolue                        56\n                Pour l’adoption                39\n                Contre                72",
+          "scrutinDetecte": {
+            "ordre": 70,
+            "votants": 111,
+            "exprimes": 111,
+            "majoriteAbsolue": 56,
+            "pour": 39,
+            "contre": 72,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 71,
+          "texte": "(L’amendement no 20 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 72,
+          "texte": "La parole est à M. Damien Maudet, pour soutenir l’amendement no 19 rectifié."
+        },
+        {
+          "orateur": "M. Damien Maudet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795422",
+          "ordre": 73,
+          "texte": "Lorsque vous entrez dans une pharmacie, vous pouvez vous demander pourquoi certains produits, notamment de parapharmacie, sont mis en avant. C’est parfois, et de plus en plus souvent, parce qu’un fonds d’investissement en a décidé ainsi. Lorsqu’un jeune pharmacien souhaite s’installer et que les banques refusent de le financer, un fonds peut « voler à son secours », mais son aide s’accompagnera toujours de contreparties. Il s’agira de prendre le contrôle de l’officine, de privilégier la vente des produits qui lui permettront de réaliser les marges les plus élevées, de décider des recrutements et des horaires d’ouverture, voire de sanctionner la pharmacie si elle ne respecte pas le business plan qu’il impose.\nLe Sénat et l’Ordre des pharmaciens alertent sur cette situation susceptible de porter atteinte à l’indépendance du pharmacien. Un rapport sénatorial cite notamment un fonds géré par la société 123 Investment Managers, Unipharma II, qui cible les grandes officines et dont l’objectif est de réaliser 70 à 100 millions d’euros d’investissements rentables en imposant toutes les conditions qu’il veut à des pharmacies qui n’ont d’autre choix que de les accepter. Ce modèle connaît un succès particulier auprès des officines de grande taille, en particulier à la faveur des regroupements. Or depuis qu’Emmanuel Macron a été élu président de la République, il favorise ces regroupements, créant un terrain propice à la financiarisation. C’est ce que nous combattons. (Applaudissements sur plusieurs bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 75,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 76,
+          "texte": "Votre amendement, rejeté par la commission, vise à permettre la création d’une officine même si un transfert ou un regroupement a été autorisé au cours des deux années précédentes. Il introduirait ainsi une très large dérogation au droit commun. Votre démarche est intéressante, mais elle a trait à un autre obstacle aux créations d’officines et s’éloigne trop de l’objet du texte, qui prévoit un dispositif dérogatoire pour le cas précis où la dernière pharmacie d’une commune a fermé. Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 77,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 78,
+          "texte": "Même avis."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 79,
+          "texte": "La parole est à M. Iñaki Echaniz."
+        },
+        {
+          "orateur": "M. Iñaki Echaniz",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794854",
+          "ordre": 80,
+          "texte": "La financiarisation du secteur et le rôle croissant qu’y jouent les fonds d’investissement fragilisent les petites officines rurales. Celles-ci font en outre face à une autre difficulté, que nous n’avons pas encore abordée : le coût du foncier, de l’acquisition des locaux voire du loyer. Nos collègues Laurent Lhardit et Jean-Pierre Vigier ont mené une mission d’information sur l’avenir des commerces de proximité, dont font partie les pharmacies. Parmi les propositions issues de leurs travaux figure l’encadrement des loyers des locaux commerciaux, qui permettrait de préserver ces commerces de proximité essentiels. Je ne connais pas l’avis de Jean-Pierre Vigier sur cette disposition, mais Laurent Lhardit y est favorable, et elle fait écho à notre débat de la semaine dernière.\nJ’espère que le groupe Droite républicaine comprendra cette fois que face à la spéculation et au renchérissement des loyers commerciaux imposé par certains propriétaires, il faut aussi encadrer ces loyers, notamment ceux des pharmacies.\nJ’adresse une pensée solidaire aux habitants de Rivehaute, dans le Béarn des Gaves, qui ont vu leur pharmacie fermer il y a quelques mois faute de repreneur. (Applaudissements sur les bancs du groupe SOC.) Nous devons reconstituer le maillage territorial et offrir aux petites officines un accompagnement à la hauteur des enjeux auxquels ce maillage répond. (Applaudissements sur les bancs du groupe SOC.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 83,
+          "texte": "Je mets aux voix l’amendement no 19 rectifié."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 84,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 85,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        119\n        Nombre de suffrages exprimés                119\n        Majorité absolue                        60\n                Pour l’adoption                42\n                Contre                77",
+          "scrutinDetecte": {
+            "ordre": 85,
+            "votants": 119,
+            "exprimes": 119,
+            "majoriteAbsolue": 60,
+            "pour": 42,
+            "contre": 77,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 86,
+          "texte": "(L’amendement no 19 rectifié n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 87,
+          "texte": "La parole est à M. Thierry Frappé, pour soutenir l’amendement no 15."
+        },
+        {
+          "orateur": "M. Thierry Frappé",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794678",
+          "ordre": 88,
+          "texte": "Le maillage territorial des pharmacies est essentiel à l’accès aux soins et aux médicaments, particulièrement dans les territoires ruraux. Pourtant, les critères démographiques encadrant l’ouverture de nouvelles officines ne tiennent pas toujours suffisamment compte des réalités géographiques et des difficultés de déplacement que rencontrent les habitants de ces territoires. Certains d’entre eux doivent parcourir des distances importantes pour obtenir leurs médicaments ou bénéficier des conseils d’un professionnel de santé, faute de pharmacie à proximité.\nL’amendement tend donc à permettre, par dérogation – j’insiste sur ce mot – au seuil démographique habituel, la création d’une officine dans une commune de moins de 2 500 habitants lorsqu’aucune pharmacie n’est accessible à moins de dix minutes de trajet par voie routière, dans des conditions normales de circulation. En complétant le critère démographique d’un critère d’accessibilité géographique, nous entendons mieux prendre en compte les besoins réels des populations et les spécificités des territoires ruraux. Nous souhaitons ainsi favoriser le maintien d’un service de santé de proximité, réduire les inégalités territoriales d’accès aux médicaments et conforter la place des pharmaciens dans le parcours de soins. Cette mesure de santé publique et d’aménagement équilibré du territoire permettrait de mieux adapter l’implantation des officines aux besoins des habitants, indépendamment de la seule population de leur commune. (Applaudissements sur plusieurs bancs du groupe RN.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 90,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 91,
+          "texte": "Cet amendement, rejeté par la commission, tend à créer un article L. 5125-6-3 dans le code de la santé publique qui autoriserait la création d’une officine dans une commune de moins de 2 500 habitants lorsqu’aucune autre officine n’est accessible à moins de dix minutes par la route. Une telle disposition risquerait de provoquer une multiplication incontrôlée des créations, au détriment des officines existantes et du maillage territorial. À cet égard, l’Ordre des pharmaciens a rappelé les conséquences de précédentes vagues de créations. Le temps de trajet est certes un critère important,…"
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 92,
+          "texte": "Vous disiez le contraire tout à l’heure !"
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 93,
+          "texte": "…mais il doit faire partie des éléments d’une réflexion d’ensemble sur la refonte du cadre normatif applicable aux officines rurales. Ce n’est pas la finalité de la présente proposition de loi. Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 94,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 95,
+          "texte": "Même avis, pour les mêmes raisons."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 96,
+          "texte": "La parole est à M. Thierry Frappé."
+        },
+        {
+          "orateur": "M. Thierry Frappé",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794678",
+          "ordre": 97,
+          "texte": "J’insiste sur le caractère dérogatoire de la disposition que nous défendons : elle ne s’appliquerait pas de manière systématique."
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 98,
+          "texte": "Cela ne change rien."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 99,
+          "texte": "La parole est à Mme Sandra Regol."
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 100,
+          "texte": "Madame la rapporteure, vous estimiez tout à l’heure que le temps de trajet ne devait pas être pris en compte. Mais lorsqu’un argument en faveur de cette prise en compte vient de l’autre côté de l’hémicycle, vous reconnaissez que c’est une question importante. Vous me permettrez de relever cette différence de traitement."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 101,
+          "texte": "La parole est à Mme la rapporteure."
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 102,
+          "texte": "Je n’ai jamais dit que le temps de trajet pour accéder aux médicaments ne devait pas être pris en compte, mais au contraire qu’il constituait un critère à part entière, qu’une réflexion complète sur la refonte des officines rurales devrait prendre en considération. Seulement, ce n’est pas l’objet du présent texte, qui vise à préserver la dernière pharmacie d’une commune."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 103,
+          "texte": "Je mets aux voix l’amendement no 15."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 104,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 105,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        107\n        Nombre de suffrages exprimés                99\n        Majorité absolue                        50\n                Pour l’adoption                36\n                Contre                63",
+          "scrutinDetecte": {
+            "ordre": 105,
+            "votants": 107,
+            "exprimes": 99,
+            "majoriteAbsolue": 50,
+            "pour": 36,
+            "contre": 63,
+            "abstention": 8
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 106,
+          "texte": "(L’amendement no 15 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 107,
+          "texte": "La parole est à Mme Karen Erodi, pour soutenir l’amendement no 21."
+        },
+        {
+          "orateur": "Mme Karen Erodi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795844",
+          "ordre": 108,
+          "texte": "Il tend à supprimer la règle qui, en donnant la priorité aux regroupements, organise la disparition de nos pharmacies. Lorsqu’elles se regroupent dans un même local, deux pharmacies fusionnent et il ne subsiste plus à leur place qu’une seule officine. Or la loi impose aux ARS d’examiner d’abord les regroupements, puis les transferts et, en dernier lieu seulement, les créations. Le pharmacien qui souhaite s’installer là où il n’existe pas d’officine passe toujours après. Quelques mois après l’arrivée d’Emmanuel Macron au pouvoir, cette priorité a été confirmée par une ordonnance de 2018, dont la logique est limpide : pour qu’une pharmacie s’agrandisse, une autre doit disparaître, avec ses salariés.\nLes résultats sont là : selon l’Ordre des pharmaciens, les regroupements représentaient 16 % des fermetures en 2025, contre 12 % en 2024, tandis que les communes de moins de 5 000 habitants ont perdu près de 9 % de leurs officines en dix ans. Pire : après un regroupement, il faudrait attendre douze ans pour qu’une réouverture ait lieu dans la commune qui a perdu sa pharmacie. Et le nombre de regroupements autorisés n’est même pas limité !\nÀ qui profite cette règle ? Aux grandes officines qui cherchent des fonds d’investissement et s’intéressent à la rentabilité plutôt qu’à la carte de nos villes et de nos villages. Les fonds en question entrent dans le système en prenant des parts dans le capital des groupements auxquels adhèrent neuf pharmacies sur dix : des groupes rachètent des officines qui, à leur tour, en rachètent d’autres.\nMadame la rapporteure, vous soignez les symptômes mais laissez la maladie courir : l’exposé des motifs de votre texte cite les regroupements parmi les causes de fermeture, mais vous n’entendez pas changer une ligne à l’article qui leur accorde la priorité. La suppression de cette priorité redonnerait leur chance aux pharmaciens qui veulent s’installer là où l’on a besoin d’eux. (Applaudissements sur plusieurs bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 112,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 113,
+          "texte": "Votre amendement, rejeté en commission, tend à supprimer la priorité accordée aux demandes de regroupement sur les demandes de transfert et à ces dernières sur les demandes de création. Je partage partiellement votre ambition concernant la remise en cause de la priorité donnée aux regroupements sur les transferts. En revanche, je ne peux vous suivre lorsque vous souhaitez également supprimer la priorité des transferts sur les créations. Les transferts permettent parfois d’adapter le maillage aux évolutions démographiques et économiques, et d’améliorer le service rendu aux habitants. Votre amendement s’éloigne également de l’esprit du texte : il modifierait le droit commun, alors que notre proposition de loi est centrée sur un régime dérogatoire. Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 114,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 115,
+          "texte": "Même avis : cette proposition de loi repose sur un équilibre que bousculerait la disposition que vous défendez."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 116,
+          "texte": "La parole est à M. Arnaud Simion."
+        },
+        {
+          "orateur": "M. Arnaud Simion",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841091",
+          "ordre": 117,
+          "texte": "Le groupe Socialistes et apparentés soutiendra l’amendement de la collègue Erodi, car nous partageons son objectif de préserver un maillage officinal équilibré sur tout le territoire. Nous ne sommes pas opposés par principe aux regroupements, qui peuvent être utiles, mais nous contestons la priorité systématique qui leur est accordée. Les décisions des ARS doivent être guidées avant tout par les besoins de santé de la population, non par une logique de concentration économique. Nous ne pouvons pas déplorer la désertification médicale tout en maintenant des règles qui risquent d’accentuer la désertification pharmaceutique. (M. Iñaki Echaniz applaudit.) La proximité doit l’emporter sur la concentration."
+        },
+        {
+          "orateur": "M. Iñaki Echaniz",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840955",
+          "ordre": 118,
+          "texte": "Bravo !"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 119,
+          "texte": "Je mets aux voix l’amendement no 21."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 120,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 121,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        127\n        Nombre de suffrages exprimés                127\n        Majorité absolue                        64\n                Pour l’adoption                46\n                Contre                81",
+          "scrutinDetecte": {
+            "ordre": 121,
+            "votants": 127,
+            "exprimes": 127,
+            "majoriteAbsolue": 64,
+            "pour": 46,
+            "contre": 81,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 122,
+          "texte": "(L’amendement no 21 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 123,
+          "texte": "Je suis saisi de deux amendements identiques, nos 2 et 33, qui font l’objet de deux sous-amendements.\n La parole est à M. Jean-Claude Raux, pour soutenir l’amendement no 2."
+        },
+        {
+          "orateur": "M. Jean-Claude Raux",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794154",
+          "ordre": 124,
+          "texte": "Dans un territoire, la fermeture d’une pharmacie ne signifie pas que le besoin d’accès aux soins et aux médicaments y a disparu. Pourtant, c’est seulement douze mois après la fin de l’activité que la licence d’exploitation devient caduque. La possibilité d’une reprise dans des conditions facilitées est donc purement et simplement empêchée. Cet amendement vise à laisser plus de temps au territoire pour trouver un repreneur et à accroître ainsi ses chances de retrouver une pharmacie.\nEn 2025, la Cour des comptes soulignait que le nombre d’officines avait diminué de 10 % depuis 2006. Elle constatait par ailleurs une augmentation de 18 %, entre 2020 et 2023, du nombre de communes pour lesquelles le temps d’accès à une pharmacie dépassait quinze minutes – ce n’est pas rien.\nNous proposons que la licence soit valide pendant cinq ans dans les communes trop éloignées d’une autre officine. Ce délai accru donnerait davantage de temps pour la recherche d’un repreneur et permettrait d’empêcher la perte définitive d’une pharmacie dans le territoire."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 127,
+          "texte": "La parole est à M. Damien Maudet, pour soutenir l’amendement no 33."
+        },
+        {
+          "orateur": "M. Damien Maudet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795422",
+          "ordre": 128,
+          "texte": "Le groupe La France insoumise souscrit à l’approche des écologistes et propose lui aussi de garantir pendant cinq ans la possibilité de reprendre une officine qui a cessé son activité en imposant à l’agence régionale de santé de maintenir sa licence durant cette période.\nLa proposition de loi cherche à faciliter la réouverture d’une pharmacie dans les communes qui ont perdu leur dernière officine. L’élargissement des modalités de réouverture – création, transfert, regroupement – et des causes de fermeture prises en compte assouplit utilement les critères, mais un pharmacien désireux de reprendre une officine reste tributaire de la licence d’exploitation délivrée par l’ARS. L’amendement prolonge donc la validité de la licence pendant cinq ans à compter de la fermeture. Il reprend ainsi une recommandation formulée en 2016 par l’IGF et l’Igas dans leur rapport sur la régulation du réseau des pharmacies d’officine. (Applaudissements sur les bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 130,
+          "texte": "La parole est à Mme Karen Erodi, pour soutenir le sous-amendement no 60."
+        },
+        {
+          "orateur": "Mme Karen Erodi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795844",
+          "ordre": 131,
+          "texte": "Il concerne le délai au terme duquel la fermeture d’une pharmacie est constatée. L’amendement prévoit douze mois, que nous proposons de ramener à neuf. Un an sans pharmacie, c’est long et difficile pour une personne âgée qui doit renouveler son traitement chaque mois, pour des patients contraints de se déplacer loin de chez eux pour obtenir leurs médicaments, pour une famille sans voiture, pour un malade chronique qui ne peut pas interrompre son traitement.\nTant que la fermeture de la pharmacie n’est pas constatée, tout reste suspendu. Les habitants ne savent pas si la pharmacie rouvrira un jour. Ce n’est pas un détail technique, mais un enjeu de santé publique. Pendant ce temps, la clientèle part ailleurs, les habitudes changent et les reprises deviennent difficiles. Les pharmacies voisines récupèrent les patients, le fonds de commerce perd sa valeur et le repreneur potentiel finit par renoncer. Plus tôt la fermeture est constatée, plus tôt la licence maintenue peut être reprise par un nouveau pharmacien. Chaque mois perdu éloigne un peu plus la perspective d’une réouverture. Le maintien de la licence n’a de sens que si la reprise reste possible.\nNos collègues écologistes ont ouvert la voie. Leur amendement est juste et nous le soutenons. Nous proposons simplement d’aller un peu plus vite. Neuf mois, c’est déjà long, mais c’est le temps de constater qu’une pharmacie ne rouvrira pas d’elle-même et de passer à l’action. Dans un village, une pharmacie qui reste fermée trop longtemps ne rouvre presque jamais. Trois mois de gagnés, ce sont trois mois de moins sans pharmacie et trois mois de soins retrouvés plus vite pour les habitants des zones rurales. (Applaudissements sur les bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 134,
+          "texte": "La parole est à M. Damien Maudet, pour soutenir le sous-amendement no 61."
+        },
+        {
+          "orateur": "M. Damien Maudet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795422",
+          "ordre": 135,
+          "texte": "Il s’agit de porter de cinq à dix ans la durée pendant laquelle la licence est maintenue après la fermeture de la pharmacie. Cinq ans peuvent ne pas suffire pour trouver un repreneur. Allonger la durée de la licence, c’est aussi offrir à un plus grand nombre d’étudiants la possibilité de se former, puis de s’installer. Adopter une durée de dix années permettrait d’accroître les chances de voir la pharmacie rouvrir dans les communes et les quartiers où c’est le plus difficile, afin que leurs habitants aient de nouveau accès à des médicaments, à des soins et à des conseils."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 136,
+          "texte": "Quel est l’avis de la commission sur ces amendements identiques et ces sous-amendements ?"
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 137,
+          "texte": "Les amendements nos 2 et 33 visent à maintenir la licence active pendant cinq après la cessation d’activité dans les communes dont la population réside à plus de quinze minutes de l’officine la plus proche. Ils ont été rejetés en commission et j’y suis défavorable pour une raison simple.\nCertes, un délai de cinq ans laisse davantage de temps à un acquéreur pour reprendre l’officine, mais dès lors que la fermeture a été déclarée par l’agence régionale de santé, la situation évolue et des habitudes différentes se prennent : les patients rejoignent d’autres officines, dans lesquelles des investissements et des recrutements ont eu lieu. Si, au terme des cinq ans, l’officine rouvre, cela modifie complètement l’équilibre économique des officines avoisinantes.\nEn d’autres termes, une pharmacie recréée trop tardivement risque de déstabiliser le nouveau maillage. La commission a d’ailleurs adopté l’un de mes amendements qui limite à dix-huit mois le délai durant lequel peut être rouverte la dernière officine. Selon moi, il s’agit du délai correct pour autoriser une réouverture sans porter atteinte à l’équilibre économique du territoire."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 140,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 141,
+          "texte": "Avis défavorable sur les amendements et les sous-amendements."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 142,
+          "texte": "La parole est à Mme Karen Erodi."
+        },
+        {
+          "orateur": "Mme Karen Erodi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795844",
+          "ordre": 143,
+          "texte": "Je regrette que Mme la ministre ne nous donne jamais aucun argument pour étayer sa réponse !"
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 144,
+          "texte": "On aimerait bien avoir des réponses !"
+        },
+        {
+          "orateur": "Mme Karen Erodi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795844",
+          "ordre": 145,
+          "texte": "Madame la rapporteure, vous dites que le maintien de la licence pendant dix-huit mois est suffisant, mais dans les petits villages des zones rurales, lorsque la pharmacie ferme, de nouvelles habitudes se créent : on se rend à la pharmacie à côté de son travail, à côté de l’école, lorsque les enfants sont scolarisés en dehors du village. Vous choisissez de sacrifier les petites pharmacies de nos villages, ce qui va à l’encontre du titre même de votre proposition de loi – maintenir les pharmacies existantes dans les communes rurales. Quel mépris pour les zones rurales !"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 146,
+          "texte": "Je mets aux voix le sous-amendement no 60."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 147,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 148,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        136\n        Nombre de suffrages exprimés                136\n        Majorité absolue                        69\n                Pour l’adoption                46\n                Contre                90",
+          "scrutinDetecte": {
+            "ordre": 148,
+            "votants": 136,
+            "exprimes": 136,
+            "majoriteAbsolue": 69,
+            "pour": 46,
+            "contre": 90,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 149,
+          "texte": "(Le sous-amendement no 60 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 150,
+          "texte": "Je mets aux voix le sous-amendement no 61."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 151,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 152,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        135\n        Nombre de suffrages exprimés                135\n        Majorité absolue                        68\n                Pour l’adoption                47\n                Contre                88",
+          "scrutinDetecte": {
+            "ordre": 152,
+            "votants": 135,
+            "exprimes": 135,
+            "majoriteAbsolue": 68,
+            "pour": 47,
+            "contre": 88,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 153,
+          "texte": "(Le sous-amendement no 61 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 154,
+          "texte": "Je mets aux voix les amendements identiques nos 2 et 33."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 155,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 156,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        134\n        Nombre de suffrages exprimés                134\n        Majorité absolue                        68\n                Pour l’adoption                46\n                Contre                88",
+          "scrutinDetecte": {
+            "ordre": 156,
+            "votants": 134,
+            "exprimes": 134,
+            "majoriteAbsolue": 68,
+            "pour": 46,
+            "contre": 88,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 157,
+          "texte": "(Les amendements identiques nos 2 et 33 ne sont pas adoptés.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 158,
+          "texte": "La parole est à Mme Danielle Simonnet, pour soutenir l’amendement no 5."
+        },
+        {
+          "orateur": "Mme Danielle Simonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA796018",
+          "ordre": 159,
+          "texte": "Cet amendement déposé à l’initiative de notre collègue Sébastien Peytavie, que je salue, vise à garantir aux pharmacies une rémunération lorsqu’elles stockent les échantillons biologiques avant de les transmettre à des laboratoires de biologie médicale. Il est fréquent que les officines rurales soient sollicitées par les laboratoires afin d’assurer une fonction de relais auprès de leurs patients, notamment en stockant les échantillons de prélèvements rapportés par les patients le temps que les laboratoires les récupèrent. Cette mission peut représenter un coût non négligeable pour les pharmacies sans pour autant faire l’objet d’une rémunération systématique.\nAfin que les pharmaciens soient effectivement rémunérés pour le travail supplémentaire qu’ils exercent et qui facilite la continuité des soins, nous proposons que la convention entre le laboratoire et l’officine intègre systématiquement la question de la rémunération de cette activité, qui ne peut relever du bénévolat."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 161,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 162,
+          "texte": "Nous souhaitons tous améliorer la viabilité des officines en milieu rural. Votre amendement prévoit qu’elles soient rémunérées lorsqu’elles stockent les échantillons biologiques avant de les transmettre aux laboratoires de biologie médicale. Cette mesure est pertinente, mais elle a été rejetée par la commission car sans lien direct avec la proposition de loi. Celle-ci prévoit en revanche un rapport du gouvernement sur la viabilité économique des pharmacies en milieu rural, qui abordera la question de l’amélioration de leur rentabilité. La rémunération du stockage des éléments biologiques pourra être examinée dans ce cadre. Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 163,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 164,
+          "texte": "Le rapport de l’Igas et de l’IGF souligne qu’une rémunération du stockage des éléments biologiques est envisageable. Comme vous, je pense que l’organisation actuelle est bénéfique à la continuité des soins. Néanmoins, cette organisation dépend d’une convention entre les laboratoires et les officines qu’il ne me paraît pas opportun de modifier. Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 165,
+          "texte": "La parole est à Mme Sandra Regol."
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 166,
+          "texte": "Les mesures que nous proposons émanent des pharmaciens eux-mêmes. C’est la raison pour laquelle ces amendements sont particulièrement importants. Je remercie nos collègues qui ont présenté des sous-amendements pour aller plus loin et affiner."
+        },
+        {
+          "orateur": "Mme Marie-Christine Dalloz",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA332523",
+          "ordre": 167,
+          "texte": "Ben voyons !"
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 168,
+          "texte": "Rappelons que la situation est souvent catastrophique et éruptive dans nos campagnes. Cette proposition de loi entend apporter une première réponse au recul continu de l’accès aux soins et aux pharmacies dans notre pays. Si elle ne prévoit pas un minimum de moyens et de mesures, elle ne sera qu’une coquille vide et ne changera rien. Au contraire, elle accentuera même les frustrations légitimes des pharmaciens et de nos concitoyens. Ces derniers n’aspirent qu’à une chose : accéder à un minimum de structures de santé. Pourtant, budget après budget, on rogne chaque année un peu plus sur les moyens alloués à la santé en France, ce qui rend nos pharmacies encore plus vitales, au sens propre, pour certaines personnes. Malheureusement, j’ai l’impression que nous n’arrivons pas à nous comprendre, madame la rapporteure, ni à avancer ! (Exclamations sur quelques bancs du groupe DR.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 169,
+          "texte": "Je mets aux voix l’amendement no 5."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 170,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 171,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        140\n        Nombre de suffrages exprimés                129\n        Majorité absolue                        65\n                Pour l’adoption                50\n                Contre                79",
+          "scrutinDetecte": {
+            "ordre": 171,
+            "votants": 140,
+            "exprimes": 129,
+            "majoriteAbsolue": 65,
+            "pour": 50,
+            "contre": 79,
+            "abstention": 11
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 172,
+          "texte": "(L’amendement no 5 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 173,
+          "texte": "Madame Regol, vous souhaitez faire un rappel au règlement ?"
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 174,
+          "texte": "Je demande une suspension de séance, monsieur le président. (Exclamations sur quelques bancs du groupe DR.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 175,
+          "texte": "Elle est de droit."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 0,
+          "texte": "------------------Cette partie de la séance est en cours de finalisation---------------------------------------------"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 173,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 174,
+          "texte": "Vous proposez un rapport portant sur la création de pharmacies publiques. Ce n’est pas d’un rapport que nous avons besoin ! Vous faites cette proposition dans le cadre d’une campagne politique ; les Français décideront en temps venu."
+        },
+        {
+          "orateur": "Mme Sophia Chikirou",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA791812",
+          "ordre": 175,
+          "texte": "On fait de la politique, ici !"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 176,
+          "texte": "Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 177,
+          "texte": "La parole est à Mme Danièle Obono."
+        },
+        {
+          "orateur": "Mme Danièle Obono",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721960",
+          "ordre": 178,
+          "texte": "+Je soutiens l’amendement et peine à comprendre la réponse de Mme la ministre. Oui, nous avons un programme très détaillé – nous sommes d’ailleurs les seuls dans ce cas. (Applaudissements sur les bancs du groupe LFI-NFP.) Je vous invite à l’acheter : les stocks ont été renouvelés dans toutes les bonnes librairies ! Nous proposons toutes sortes de mesures en matière de santé, parmi lesquelles la création d’un pôle public du médicament ou encore la régulation des laboratoires pharmaceutiques, pour donner effectivement aux pharmacies la liberté que vous prétendez leur octroyer et pour les aider à se redévelopper.\nNous sommes conscients qu’il faudra encore subir pendant six mois la présence de ce gouvernement et tous ses méfaits, mais nous pourrions tout de même avancer un peu et faire œuvre commune dans l’intérêt général. En l’occurrence, toutes celles et tous ceux qui prétendent déplorer la désertification des milieux ruraux et le manque d’accès aux services publics devraient approuver notre proposition. Les Françaises et les Français sont très clairs : ils veulent davantage de services publics et souhaitent y être accueillis physiquement. (Applaudissements sur quelques bancs du groupe LFI-NFP.) Si vous venez à la table ronde que j’organise demain, à l’Assemblée nationale, au sujet de la réouverture des guichets d’accueil dans les services publics, vous aurez l’occasion de le constater."
+        },
+        {
+          "orateur": "M. Alexandre Dufosset",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840135",
+          "ordre": 180,
+          "texte": "Nous n’y serons pas !"
+        },
+        {
+          "orateur": "Mme Danièle Obono",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721960",
+          "ordre": 181,
+          "texte": "À défaut de cela, il vous suffira de lire le dernier sondage portant sur cette question, qui montre que les Français, dans les villes comme dans les campagnes, souhaitent très majoritairement pouvoir être accueillis physiquement dans les services publics.\nNnous vous proposons de réfléchir ensemble à un dispositif intéressant qui permettrait de donner aux habitants des campagnes les plus reculées un accès concret aux soins pharmaceutiques. Votre réponse est en dessous de tout, à l’image de vos actes depuis neuf ans. (Applaudissements sur plusieurs bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 183,
+          "texte": "Je mets aux voix l’amendement no 23."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 184,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 185,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        158\n        Nombre de suffrages exprimés                158\n        Majorité absolue                        80\n                Pour l’adoption                56\n                Contre                102",
+          "scrutinDetecte": {
+            "ordre": 185,
+            "votants": 158,
+            "exprimes": 158,
+            "majoriteAbsolue": 80,
+            "pour": 56,
+            "contre": 102,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 186,
+          "texte": "(L’amendement no 23 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 187,
+          "texte": "La parole est à M. Damien Maudet, pour soutenir l’amendement no 29."
+        },
+        {
+          "orateur": "M. Damien Maudet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795422",
+          "ordre": 188,
+          "texte": "Il vise la remise d’un rapport relatif aux groupements auxquels adhèrent 90 % des officines. Ces groupements ne sont pas tous de la même nature, mais un rapport de l’Igas souligne que certains contrats comportent des clauses pouvant être considérées comme entraînant une perte d’indépendance du pharmacien titulaire. Dans certains cas, si le pharmacien cherche à rompre le contrat avant son terme, il est sommé de régler l’ensemble des cotisations qu’il aurait dû payer pendant la durée du contrat.\nPuisque les groupements semblent être des acteurs incontournables du milieu de la distribution du médicament, nous souhaitons qu’un rapport soit produit pour déterminer s’il arrive qu’ils entravent l’indépendance des pharmaciens. Nous pourrions ainsi, s’il en était besoin, légiférer en connaissance de cause."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 190,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 191,
+          "texte": "Vous souhaitez un rapport relatif à la perte d’indépendance des officines adhérant à un groupement. J’ai l’impression que cette demande est très orientée et qu’elle tend surtout à prouver une thèse dont vous êtes convaincus. Il existe plusieurs types de groupements, y compris des groupements coopératifs qui sont uniquement composés de pharmaciens d’officine et dont l’assemblée générale vote chaque année le montant à redistribuer. Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 192,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 193,
+          "texte": "Défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 194,
+          "texte": "La parole est à Mme Élisa Martin."
+        },
+        {
+          "orateur": "Mme Élisa Martin",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA342384",
+          "ordre": 195,
+          "texte": "Nous touchons ici à un enjeu déterminant : tenir une pharmacie, ce n’est pas tenir un commerce comme un autre. Si les groupements qui rachètent et concentrent les pharmacies ont pour objectif de faire un maximum de profit, cela affecte nécessairement la qualité du renseignement et de l’accompagnement prodigués aux patients. C’est pourquoi nous souhaitons objectiver ces situations par un rapport, en nous penchant particulièrement sur le cas des pharmacies rurales. Pour prendre les meilleures décisions possibles, il faut être éclairés sur les phénomènes à propos desquels nous légiférons.\nIl est bien connu que les fonds vautours s’attaquent au domaine de la santé. La commission d’enquête sur la prédation des capacités productives françaises par les fonds spéculatifs, dont Mme Aurélie Trouvé était rapporteure, a montré que les laboratoires d’analyses biologiques étaient la proie de ces fonds et que cela avait des conséquences tant sur la tarification que sur le fonctionnement des laboratoires. C’est pourquoi ce rapport nous paraît déterminant.\nTant que vous me laisserez la parole, monsieur le président, je suis susceptible de continuer à m’exprimer. (Sourires sur les bancs du groupe LFI-NFP.) Je vous remercie d’ailleurs de me la donner si généreusement."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 198,
+          "texte": "Merci de ce bel hommage, j’y suis sensible.\nJe mets aux voix l’amendement no 29."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 200,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 201,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        169\n        Nombre de suffrages exprimés                167\n        Majorité absolue                        84\n                Pour l’adoption                62\n                Contre                105",
+          "scrutinDetecte": {
+            "ordre": 201,
+            "votants": 169,
+            "exprimes": 167,
+            "majoriteAbsolue": 84,
+            "pour": 62,
+            "contre": 105,
+            "abstention": 2
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 202,
+          "texte": "(L’amendement no 29 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 203,
+          "texte": "La parole est à M. Damien Maudet, pour soutenir l’amendement no 30."
+        },
+        {
+          "orateur": "M. Damien Maudet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795422",
+          "ordre": 204,
+          "texte": "Juste à côté de chez moi, à Bugeat, une commune de 700 habitants dans le nord de la Corrèze, deux pharmaciens, Eliza Castagné et Antoine Prioux, ont décidé, pendant une pénurie, de distribuer des médicaments à l’unité pour économiser leurs réserves et pour pouvoir soigner tout le monde. (Applaudissements sur plusieurs bancs du groupe LFI-NFP.)\nCela relève du bon sens, me direz-vous. Eh bien non : l’Ordre des pharmaciens les a sanctionnés d’une interdiction d’exercer pendant deux mois.\nLa semaine dernière, le Conseil d’État a tranché sur leur cas et a admis leur pourvoi en cassation. La rapporteure publique a même expliqué que la sanction était disproportionnée, qu’il n’existait aucun risque pour les patients et que leur démarche allait dans le sens de l’évolution du droit.\nJe tiens à les féliciter de leur combat pour la santé des Françaises et des Français. (Applaudissements sur les bancs du groupe LFI-NFP. – M. Pierre Pribetich applaudit également.) Je regrette que le gouvernement n’ait jamais pris position en leur faveur, alors que le ministre de la santé de l’époque était issu du groupe qui défend aujourd’hui cette proposition de loi. Même si nous adorons M. Neuder, nous aurions espéré qu’il prenne alors position en faveur de ces pharmaciens !\nLe rapport que nous demandons porterait sur l’impact financier de la distribution à l’unité. Le sujet est en débat à la Cour des comptes et au sein des ordres professionnels. Un rapport devrait nous aider à déterminer si la dispensation à l’unité permettrait des économies financières et des économies de ressources. Il nous semble donc important d’adopter l’amendement. (Applaudissements sur plusieurs bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 209,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 210,
+          "texte": "L’amendement y demande la remise d’un rapport sur l’impact financier de la délivrance à l’unité et sur la compensation de la perte de rémunération des pharmaciens. Je pense qu’il y manque un alinéa : il devrait faire mention du nombre d’entrées aux urgences qu’entraînerait cette mesure. Je suis radicalement opposée à la dispensation à l’unité, car la population est vieillissante et les risques de confusion entre médicaments sont énormes. (Exclamations sur plusieurs bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "Mme Ségolène Amiot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794138",
+          "ordre": 211,
+          "texte": "Vous prenez vraiment les gens pour des jambons !"
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 212,
+          "texte": "Les erreurs médicamenteuses, notamment l’association de médicaments contre-indiqués, est déjà à l’origine de 7 000 hospitalisations en urgence par an. Je vous laisse imaginer ce qu’il en serait si les médicaments étaient délivrés à l’unité ! Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 213,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 214,
+          "texte": "Ce débat a sa place dans le cadre du projet de loi de financement de la sécurité sociale (PLFSS). D’ailleurs, l’article 28 du PLFSS pour 2027 contient des mesures visant à limiter l’antibiorésistance par la dispensation d’antibiotiques à l’unité. Cette pratique requiert toutefois de revoir toute la chaîne du médicament car, en France, le modèle économique du secteur pharmaceutique repose sur la vente à la boîte."
+        },
+        {
+          "orateur": "Mme Karen Erodi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795844",
+          "ordre": 215,
+          "texte": "C’est bien le problème !"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 216,
+          "texte": "Nous sommes en train d’y travailler. Nous pouvons autoriser la dispensation à l’unité en cas de pénurie ou encore – si le PLFSS est adopté – pour limiter l’antibiorésistance, mais il paraît difficile de l’instaurer globalement du jour au lendemain. Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 217,
+          "texte": "La parole est à Mme Ségolène Amiot."
+        },
+        {
+          "orateur": "Mme Ségolène Amiot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794138",
+          "ordre": 218,
+          "texte": "Je rappelle que nous discutons de la remise d’un rapport, non de l’instauration immédiate de la dispensation à l’unité.\nCela dit, nous proposons cette réforme depuis plusieurs années et on nous oppose à chaque fois les difficultés pratiques qu’elle poserait. Pourtant, si la France est un des pays les plus consommateurs de médicaments, c’est notamment à cause de la vente à la boîte : si un patient se voit prescrire vingt et une pilules – trois par jour pendant sept jours – et que la boîte en contient vingt, on lui vend deux boîtes et il repart chez lui avec quarante pilules.\nDire que les personnes âgées commettront des erreurs si elles reçoivent les médicaments à l’unité, c’est d’une part oublier qu’elles peuvent utiliser un pilulier, d’autre part les prendre pour plus incapables qu’elles ne le sont. Au contraire, ce système réduirait les risques d’accident, de surconsommation ou de mésusage des médicaments.\nLa dispensation à l’unité permettrait de faire des économies, provoquerait moins d’accidents et préviendrait l’automédication abusive. Elle nous semble constituer une solution opportune et nous pensons qu’un rapport pourrait vous le prouver.\nSi vous n’êtes pas convaincus, laissez le rapport vous convaincre : votez l’amendement ! Nous en saurons ainsi davantage et serons éclairés quant aux éventuelles difficultés que poserait l’instauration de ce système.\nJ’aimerais enfin apporter tout mon soutien à la pharmacienne et au pharmacien qui, en période de pénurie, ont délivré à l’unité et qui sont désormais empêchés de poursuivre leur activité. (Applaudissements sur plusieurs bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 224,
+          "texte": "La parole est à M. Yannick Neuder."
+        },
+        {
+          "orateur": "M. Yannick Neuder",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794038",
+          "ordre": 225,
+          "texte": "Je suis un peu déçu, monsieur Maudet : vous tenez d’habitude des propos plus réfléchis. Vous savez très bien que la dispensation à l’unité est une question complexe et que, si nous pouvons envisager une telle réforme à des fins d’efficience et d’économie, il faut la préparer avec les industriels."
+        },
+        {
+          "orateur": "Mme Sophia Chikirou",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA791812",
+          "ordre": 226,
+          "texte": "C’est une demande de rapport !"
+        },
+        {
+          "orateur": "M. Yannick Neuder",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794038",
+          "ordre": 227,
+          "texte": "Du calme ! Je serai favorable à la dispensation à l’unité dès lors que le conditionnement aura été prévu à cet effet, afin de garantir la traçabilité de chaque médicament administré à chaque patient conformément à sa prescription."
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 228,
+          "texte": "Il a raison !"
+        },
+        {
+          "orateur": "Mme Ségolène Amiot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794138",
+          "ordre": 229,
+          "texte": "C’est une demande de rapport !"
+        },
+        {
+          "orateur": "M. Yannick Neuder",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794038",
+          "ordre": 230,
+          "texte": "Par ailleurs, adapter le conditionnement des médicaments à la durée des prescriptions, comme le recommande la Haute Autorité de santé (HAS), permettrait à la sécurité sociale de réaliser des économies tout en soignant correctement les patients. Je vous en prie, évitons de donner des réponses simplistes à des problèmes complexes. (Applaudissements sur plusieurs bancs du groupe DR.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 231,
+          "texte": "Je mets aux voix l’amendement no 30."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 232,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 233,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        170\n        Nombre de suffrages exprimés                168\n        Majorité absolue                        85\n                Pour l’adoption                64\n                Contre                104",
+          "scrutinDetecte": {
+            "ordre": 233,
+            "votants": 170,
+            "exprimes": 168,
+            "majoriteAbsolue": 85,
+            "pour": 64,
+            "contre": 104,
+            "abstention": 2
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 234,
+          "texte": "(L’amendement no 30 n’est pas adopté.)"
+        },
+        {
+          "orateur": "Mme Mathilde Feld",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841251",
+          "ordre": 235,
+          "texte": "Même une demande de rapport, ils ne la votent pas ! N’importe quoi !"
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10140,
+          "id": "VTANR5L17V10140",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 20 de M. Maudet après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 111,
+          "exprimes": 111,
+          "pour": 39,
+          "contre": 72,
+          "abstention": 0,
+          "ordre": 70
+        },
+        {
+          "numero": 10141,
+          "id": "VTANR5L17V10141",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 19 (rect.) de M. Maudet après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 119,
+          "exprimes": 119,
+          "pour": 42,
+          "contre": 77,
+          "abstention": 0,
+          "ordre": 85
+        },
+        {
+          "numero": 10142,
+          "id": "VTANR5L17V10142",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 15 de M. Frappé après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 107,
+          "exprimes": 99,
+          "pour": 36,
+          "contre": 63,
+          "abstention": 8,
+          "ordre": 105
+        },
+        {
+          "numero": 10143,
+          "id": "VTANR5L17V10143",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 21 de Mme Erodi après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 127,
+          "exprimes": 127,
+          "pour": 46,
+          "contre": 81,
+          "abstention": 0,
+          "ordre": 121
+        },
+        {
+          "numero": 10144,
+          "id": "VTANR5L17V10144",
+          "sort": "rejeté",
+          "titreVote": "le sous-amendement n° 60 de Mme Erodi à l'amendement n° 2 de M. Peytavie et l'amendement identique suivant après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 136,
+          "exprimes": 136,
+          "pour": 46,
+          "contre": 90,
+          "abstention": 0,
+          "ordre": 148
+        },
+        {
+          "numero": 10145,
+          "id": "VTANR5L17V10145",
+          "sort": "rejeté",
+          "titreVote": "le sous-amendement n° 61 de Mme Erodi à l'amendement n° 2 de M. Peytavie et l'amendement identique suivant après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 135,
+          "exprimes": 135,
+          "pour": 47,
+          "contre": 88,
+          "abstention": 0,
+          "ordre": 152
+        },
+        {
+          "numero": 10146,
+          "id": "VTANR5L17V10146",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 2 de M. Peytavie et l'amendement identique suivant après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 134,
+          "exprimes": 134,
+          "pour": 46,
+          "contre": 88,
+          "abstention": 0,
+          "ordre": 156
+        },
+        {
+          "numero": 10147,
+          "id": "VTANR5L17V10147",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 5 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 140,
+          "exprimes": 129,
+          "pour": 50,
+          "contre": 79,
+          "abstention": 11,
+          "ordre": 171
+        },
+        {
+          "numero": 10148,
+          "id": "VTANR5L17V10148",
+          "sort": "rejeté",
+          "titreVote": "le sous-amendement n° 52 de M. Maudet à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 158,
+          "exprimes": 158,
+          "pour": 56,
+          "contre": 102,
+          "abstention": 0,
+          "ordre": 185
+        },
+        {
+          "numero": 10149,
+          "id": "VTANR5L17V10149",
+          "sort": "rejeté",
+          "titreVote": "le sous-amendement n° 47 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 169,
+          "exprimes": 167,
+          "pour": 62,
+          "contre": 105,
+          "abstention": 2,
+          "ordre": 201
+        },
+        {
+          "numero": 10150,
+          "id": "VTANR5L17V10150",
+          "sort": "rejeté",
+          "titreVote": "le sous-amendement n° 49 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 170,
+          "exprimes": 168,
+          "pour": 64,
+          "contre": 104,
+          "abstention": 2,
+          "ordre": 233
+        }
+      ]
+    },
+    {
+      "idSyceron": "4240784",
+      "valeurPtsOdj": "1",
+      "titre": "Titre",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 237,
+          "texte": "La parole est à Mme Sabrina Sebaihi, pour soutenir l’amendement no 36, qui fait l’objet d’un sous-amendement no 45."
+        },
+        {
+          "orateur": "Mme Sabrina Sebaihi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795808",
+          "ordre": 238,
+          "texte": "Cet amendement de ma collègue Dominique Voynet vise à modifier le titre de la proposition de loi pour que son objectif explicite soit la réouverture des pharmacies en milieu rural.\nCe changement repose sur un constat simple : le titre promet davantage que ce que le texte contient. Il annonce le maintien des pharmacies existantes dans les communes rurales alors que le dispositif se limite à faciliter la réouverture d’une officine là où la dernière a fermé et y attache des conditions très restrictives. L’ambition réelle du texte est donc bien moindre que son titre ne le laisse entendre.\nNous ne contestons pas l’utilité de cette mesure, mais le maintien des pharmacies en milieu rural exige bien davantage : il faudrait, entre autres, assurer leur viabilité économique, lutter contre la désertification médicale et créer des incitations à l’installation de jeunes pharmaciens dans les territoires ruraux.\nUn titre doit refléter honnêtement le contenu d’un texte : c’est pourquoi nous vous invitons à adopter cet amendement."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 242,
+          "texte": "La parole est à M. Jean-Philippe Nilor, pour soutenir le sous-amendement no 45."
+        },
+        {
+          "orateur": "M. Jean-Philippe Nilor",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA610654",
+          "ordre": 243,
+          "texte": "Il vise à mettre le titre en cohérence avec la réalité du texte, qui prétend porter une ambition qu’il est loin de satisfaire. Il faut le dire avec force : en fait, la réouverture des officines dont vous parlez depuis le début de l’examen de ce texte n’est pas automatique mais soumise à l’approbation du directeur de l’ARS. Le titre doit refléter la réalité du texte, qui est ambitieux dans le discours mais très modeste dans les faits.\nJ’espère qu’au sein du Rassemblement national et du bloc mou du centre, vous n’avez pas perdu toute notion de cohérence. Celle-ci est au cœur de cet amendement : le titre doit refléter ce que vous faites. (Applaudissements sur les bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 245,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "Mme Josiane Corneloup",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA722390",
+          "ordre": 246,
+          "texte": "Au-delà de la réécriture du titre, au-delà des mots, c’est le fond de la proposition de loi qui n’est pas respecté. La reformulation que vous proposez – « proposition de loi visant à permettre la réouverture des pharmacies dans les communes rurales » – n’est en phase ni avec l’esprit du texte ni avec les dispositions qu’il contient.\nL’objectif premier, fondamental, de la proposition de loi est bien de maintenir le maillage existant. Nous avons une grande divergence car, pour moi, la proposition de loi ne se limite pas à l’enjeu de la réouverture par voie de création d’officines : elle comporte également des dispositions pour prévenir la fermeture de celles qui existent.\nComme vous avez pu le constater, tout un volet du texte prévoit que le cédant informe les autorités de son souhait de cesser son activité et que toutes les organisations en lien avec les ARS, les communautés professionnelles territoriales de santé (CPTS), les syndicats, l’Ordre des pharmaciens et le maire sont avisés pour multiplier les chances de trouver un repreneur. Cela, le titre que vous proposez ne le reflète absolument pas. Il est très réducteur par rapport à la formulation initiale.\nL’avis de la commission est donc défavorable tant sur l’amendement que sur le sous-amendement."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 250,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Stéphanie Rist",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA720066",
+          "ordre": 251,
+          "texte": "Le gouvernement s’en remet à la sagesse de l’Assemblée, sur l’amendement comme sur le sous-amendement."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 252,
+          "texte": "La parole est à M. Jean-Philippe Nilor."
+        },
+        {
+          "orateur": "M. Jean-Philippe Nilor",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA610654",
+          "ordre": 253,
+          "texte": "Madame la rapporteure, je trouve que vous vous êtes transformée au fil de l’examen du texte – c’est seulement ma deuxième intervention, car j’ai beaucoup écouté.\nVous vous êtes transformée en collectiviste, ce qui est un comble étant donné votre positionnement politique. Vous êtes pour le collectif, pour l’ajout de normes et de règles qui rendront plus complexe la reprise et la réouverture des pharmacies en milieu rural.\nVous contredisez ainsi vos objectifs politiques de réduction des normes, des règles, de l’intervention de l’État. Vous montrez que, lorsque des intérêts économiques primordiaux sont en jeu, vous n’êtes pas à la hauteur de votre positionnement politique. (Applaudissements sur les bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 256,
+          "texte": "Je mets aux voix le sous-amendement no 45."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 257,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 258,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        172\n        Nombre de suffrages exprimés                170\n        Majorité absolue                        86\n                Pour l’adoption                64\n                Contre                106",
+          "scrutinDetecte": {
+            "ordre": 258,
+            "votants": 172,
+            "exprimes": 170,
+            "majoriteAbsolue": 86,
+            "pour": 64,
+            "contre": 106,
+            "abstention": 2
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 259,
+          "texte": "(Le sous-amendement no 45 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 260,
+          "texte": "Je mets aux voix l’amendement no 36."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 261,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 262,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        168\n        Nombre de suffrages exprimés                166\n        Majorité absolue                        84\n                Pour l’adoption                61\n                Contre                105",
+          "scrutinDetecte": {
+            "ordre": 262,
+            "votants": 168,
+            "exprimes": 166,
+            "majoriteAbsolue": 84,
+            "pour": 61,
+            "contre": 105,
+            "abstention": 2
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 263,
+          "texte": "(L’amendement no 36 n’est pas adopté.)"
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10151,
+          "id": "VTANR5L17V10151",
+          "sort": "rejeté",
+          "titreVote": "le sous-amendement n° 50 de M. Maudet à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 172,
+          "exprimes": 170,
+          "pour": 64,
+          "contre": 106,
+          "abstention": 2,
+          "ordre": 258
+        },
+        {
+          "numero": 10152,
+          "id": "VTANR5L17V10152",
+          "sort": "adopté",
+          "titreVote": "le sous-amendement n° 51 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 168,
+          "exprimes": 166,
+          "pour": 61,
+          "contre": 105,
+          "abstention": 2,
+          "ordre": 262
+        }
+      ]
+    },
+    {
+      "idSyceron": "4240705",
+      "valeurPtsOdj": "1",
+      "titre": "Explications de vote",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 265,
+          "texte": "La parole est à Mme Sandra Regol."
+        },
+        {
+          "orateur": "Mme Sandra Regol (EcoS)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 266,
+          "texte": "Nous avons rarement l’occasion d’aborder les questions touchant les pharmacies dans cet hémicycle. Il est positif que nous ayons pu en débattre en commission puis en séance publique.\nN’oublions pas que nous ne sommes pas égaux face à l’espérance de vie : dans les territoires sous-dotés en moyens de santé et en officines, celle-ci est inférieure de deux ans à la moyenne.\nEn quinze ans, la France a perdu plus de 4 000 officines. Dans les zones les plus rurales, les plus reculées, celles dont l’État s’occupe le moins, le rythme de fermeture a été multiplié par cinq, ce qui nous inquiète. L’inégalité est également patente entre les départements, certains étant dotés de 40 % d’officines de plus que d’autres. Votre texte, madame la rapporteure et chers collègues de la Droite républicaine, nous a intéressés parce qu’il pouvait apporter une réponse à ce problème.\nCela dit, comme l’ont souligné plusieurs collègues sur les bancs de la gauche, il nous faudrait des politiques globales de santé qui pensent la prévention, le soin et l’action, qui comprennent une vision et un budget. C’est là où le bât blesse : même si ce texte contient des éléments positifs – un tiens vaut mieux que deux tu l’auras, selon le dicton –, il porte un titre très ambitieux par rapport au contenu et surtout il ne répond pas aux problèmes des officines dans nos campagnes.\nÉtant donné que cela fait des années que les pharmaciens et les pharmaciennes appellent à l’aide et que rien n’est fait, nous ne nous opposerons pas à cette proposition de loi – au contaire, nous la soutiendrons.\nCependant, nous avons l’impression que le dialogue n’existe pas. Le groupe Écologiste et social a pourtant essayé de pousser la discussion aussi loin que possible et d’obtenir plus de moyens dans le domaine de la santé pour les petites communes rurales. Nous avons proposé diverses réponses en tâchant de traduire ce que nous disent les pharmaciens et pharmaciennes dans les territoires ruraux dont plusieurs d’entre nous sont issus, où nous travaillons, où nous vivons et où nous sommes élus. Nous avons tendu la main à plusieurs reprises mais, comme beaucoup trop souvent dans cet hémicycle, il n’y a pas eu de dialogue.\nOn nous dit souvent que la gauche n’est pas assez constructive ou assez positive dans ses propositions. Nous avons fait le maximum dans ce sens et, à chaque fois, vous avez balayé nos propositions d’un revers de main. Vous admettrez qu’il est compliqué, dans ces conditions, de continuer à faire preuve d’optimisme pour construire !\nMais, parce que nous sommes volontaires, parce que nous voulons construire, malgré ce refus permanent, un avenir meilleur pour tous les territoires, parce que nous voulons que cesse la répétition des mauvais épisodes que nous avons vécus dernièrement, nous soutiendrons malgré tout ce texte. J’aimerais, chers collègues de la droite, qu’on se souvienne que dans les niches, il n’y a pas que des moments d’obstruction difficiles. (Rires et exclamations sur plusieurs bancs des groupes RN et DR.)\nPeut-être voulez-vous que nous parlions la proposition de loi examinée la semaine dernière, qui visait à favoriser l’accès au logement pour toutes et tous ? Et je pourrais citer bien d’autres textes sur lesquels l’obstruction de la droite a été très forte. (Mêmes mouvements.)\nJe finis donc sur un point positif, si toutefois vous m’y autorisez. J’aimerais qu’on se souvienne que parfois, dans une journée de niche, comme une horloge arrêtée donne la bonne heure deux fois par jour, on arrive à une démarche constructive."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 276,
+          "texte": "Merci de conclure."
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 277,
+          "texte": "Je conclus en une phrase : il est fort dommage que les efforts soient toujours accomplis de notre côté ! (Rires sur les bancs du groupe RN.)"
+        },
+        {
+          "orateur": "M. Alexandre Dufosset",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840135",
+          "ordre": 278,
+          "texte": "Cette bonne blague !"
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 279,
+          "texte": "Nous essayons de faire des choses positives et nous nous faisons insulter !"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 280,
+          "texte": "La parole est à M. Frédéric Maillot."
+        },
+        {
+          "orateur": "M. Frédéric Maillot (GDR)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA796010",
+          "ordre": 281,
+          "texte": "Dans bien des communes, la croix verte est devenue la dernière porte du système de santé. Pendant longtemps, quand le médecin était parti, restait le pharmacien. Mais ce temps semble révolu, notamment en outre-mer, dans les communes les plus éloignées – la Guyane a été mentionnée, nous pouvons également citer le Grand Sud sauvage à La Réunion.\nSelon la Cour des comptes, le rythme annuel des fermetures d’officines a presque quintuplé dans les bourgs ruraux, alors qu’il été multiplié par moins de deux en zone urbaine. Après les déserts médicaux, voici donc les déserts pharmaceutiques.\nCette proposition de loi est timide, certes, mais reconnaissons-lui le mérite d’apporter un début de réponse. Elle prévoit en effet un régime spécifique de réouverture dans les communes qui ont perdu leur dernière officine. C’est d’ailleurs ce qui nous gêne un peu : plutôt que d’animer, vous préférez laisser mourir et tenter de réanimer. (Mme Sophia Chikirou applaudit.)\nEn n’agissant que sur les conditions de réouverture, elle soigne les symptômes sans vraiment toucher à la maladie. Sans jeu de mots, c’est un pansement sur une jambe de bois – les pansements se trouvent dans les pharmacies, quand elles restent ouvertes ! (Applaudissements et sourires sur plusieurs bancs des groupes LFI-NFP et EcoS.)"
+        },
+        {
+          "orateur": "M. Pierre Pribetich",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840955",
+          "ordre": 285,
+          "texte": "Bravo !"
+        },
+        {
+          "orateur": "M. Frédéric Maillot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA796010",
+          "ordre": 286,
+          "texte": "La maladie, c’est d’abord le déficit des vocations. Depuis la réforme de l’accès aux études de santé, les bancs des facultés de pharmacie se sont vidés. Les chiffres ne sont ni de droite ni de gauche, mais ils disent souvent la vérité. Les voici : 1 100 places étaient vacantes en deuxième année de pharmacie en 2022, 471 en 2023, 293 encore en 2024. Selon la Conférence nationale des doyens de pharmacie et les syndicats de la profession, cela s’explique d’abord par une crainte quant à leur situation matérielle et ils demeurent sans réponse à cette inquiétude. Cela amplifie la désertification.\nLa maladie, c’est aussi la financiarisation. Je veux évoquer à cette occasion l’imagerie médicale, que des ogres viennent financiariser à La Réunion. Ils donneront la priorité aux actes qui coûtent le plus cher et il ne sera procédé qu’ensuite, voire en troisième lieu, aux actes qui coûtent le moins cher.\nCela pose un problème : plus tard une personne obtient un rendez-vous pour une mammographie, plus tard un cancer est détecté et moins elle a de chances de guérir. Une véritable loi pour lutter contre les déserts pharmaceutiques devrait s’attaquer d’abord à la financiarisation.\nAinsi, la présente proposition de loi est seulement un pansement ; cependant elle préserve à court terme un service essentiel pour nos concitoyens des communes rurales. C’est pourquoi le groupe GDR votera ce texte. (Applaudissements sur les bancs du groupe GDR.)"
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 0,
+          "texte": "------------------Cette partie de la séance est en cours de finalisation---------------------------------------------"
+        },
+        {
+          "orateur": "M. Christophe Marion",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794206",
+          "ordre": 1,
+          "texte": "Ces garanties, monsieur le rapporteur, votre texte n’en dispose pas ; il a été rejeté en commission. La rigueur n’est pas ici l’ennemie de la fermeté : elle en est la condition. Je sais que vous entendez corriger ces écueils, et nous vous y aiderons. Toutefois, même si elles étaient adoptées, ces corrections ne répondraient pas à toutes les interrogations de notre groupe.\nNous partageons votre objectif – dissuader les fraudeurs, réduire la fraude, protéger les mécanismes de solidarité envers ceux qui en ont besoin – et nous considérons que vous posez de bonnes questions. Alors que la fraude se gère aujourd’hui caisse par caisse, une personne mal intentionnée peut-elle piéger plusieurs de ces caisses avant d’être repérée ou punie ? (Mme Anaïs Belouassa-Cherifi s’exclame.) Les sanctions décidées par les différents organismes sont-elles cohérentes entre elles et suffisamment lisibles pour dissuader de la fraude ? Pourquoi les plaintes des organismes aboutissent-elles si rarement à des poursuites ?\nLa peine complémentaire que vous prévoyez ne répond pas à ces questions. Elle n’en résout aucune et en pose même une quatrième, celle de sa propre utilité. Alors que 137 actions pénales ont été engagées en 2025, les premiers concernés ne réclament pas ce dispositif qui, puisqu’il est facultatif, ne sera probablement que peu appliqué, voire pas du tout. Ensuite, même avec un reste à vivre, et même en adaptant la peine à la situation financière et familiale de l’auteur de la fraude, la suspension prolongée des prestations sociales risque de frapper de façon disproportionnée ses proches, en particulier ses enfants, qui pourraient subir les conséquences d’un délit dont ils ne sont pas forcément complices. Enfin, nous craignons qu’une suspension nuise in fine au recouvrement des indus : les sanctions administratives actuelles sont déjà très lourdes, surtout en cas de récidive, et le remède pourrait se retourner contre son objet.\nVoilà pourquoi le groupe Ensemble pour la République s’abstiendra sur le vote de cette proposition de loi. (Exclamations sur les bancs des groupes LFI-NFP, GDR et EcoS.) Ce n’est pas que nous soyons indulgents avec la fraude, mais nous ne voulons pas voter contre ce texte, car son intention est juste…"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 5,
+          "texte": "Quelle déchéance !"
+        },
+        {
+          "orateur": "M. Christophe Marion",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794206",
+          "ordre": 6,
+          "texte": "…et nous ne voulons pas non plus voter pour, car l’outil qu’il prévoit ne l’est pas. Enfin, l’utilité de ce texte n’est pas évidente et sa mise en œuvre reste improbable. En somme, nous craignons qu’une loi d’affichage ne prenne le pas sur une loi applicable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 7,
+          "texte": "La parole est à Mme Anaïs Belouassa-Cherifi."
+        },
+        {
+          "orateur": "Mme Anaïs Belouassa-Cherifi (LFI-NFP)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841657",
+          "ordre": 8,
+          "texte": "Quelle ironie de voir la Droite républicaine nous donner des leçons en matière de lutte contre la fraude. Il fallait oser et, à ce niveau-là, ce n’est plus du toupet, mais de l’audace ! (Mme Karen Erodi et M. Benjamin Lucas-Lundy applaudissent.)\nJe vous épargnerai leur inventaire exhaustif – nous risquerions d’y passer le week-end – mais je ne résiste pas à l’envie de vous confronter à la réalité par une sélection de mes affaires préférées. Nicolas Sarkozy, condamné dans l’affaire Bygmalion pour plus de 20 millions d’euros de dépassement de plafond de campagne et pour plus de 16 millions d’euros de fausses factures. (Applaudissements sur les bancs du groupe LFI-NFP et sur quelques bancs des groupes EcoS et GDR.)"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 10,
+          "texte": "Eh oui !"
+        },
+        {
+          "orateur": "Mme Anaïs Belouassa-Cherifi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841657",
+          "ordre": 11,
+          "texte": "François Fillon, condamné pour détournement de fonds publics et emplois fictifs pour un préjudice de 700 000 euros. (Mêmes mouvements.) Et comment oublier Patrick et Isabelle Balkany,…"
+        },
+        {
+          "orateur": "Mme Karine Lebon",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA774962",
+          "ordre": 12,
+          "texte": "On les avait oubliés, ceux-là !"
+        },
+        {
+          "orateur": "Mme Anaïs Belouassa-Cherifi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841657",
+          "ordre": 13,
+          "texte": "…condamnés pour fraude et blanchiment fiscal pour plus de 4 millions d’euros de préjudice ? Jacques Chirac, condamné pour une affaire d’emplois fictifs à la mairie de Paris. Préjudice : 1,4 million d’euros. Alain Juppé, condamné pour le financement du RPR par des emplois de la Ville de Paris, pour plus de 1 million d’euros de préjudice. Enfin, comment oublier votre cher président de groupe, absent pour l’instant, visé par une enquête du parquet national financier (M. Benjamin Lucas-Lundy s’exclame) pour des dîners somptueux pris en 2022 aux frais de la région Auvergne-Rhône-Alpes, où je suis élue – 180 000 euros pour deux dîners, on mange bien chez Les Républicains ! (Applaudissements sur les bancs du groupe LFI-NFP et sur quelques bancs des groupes EcoS et GDR.)\nJe m’arrête là, mais vous m’aurez comprise : c’est aujourd’hui la niche parlementaire des fraudeurs professionnels (Applaudissements sur les bancs du groupe LFI-NFP), même si je reconnais que dans cette course, ceux qui se font appeler les Républicains sont en train de se faire doubler par la droite par leurs petits copains du Rassemblement national. Loin de mettre la lumière sur les affaires qui éclaboussent ses propres rangs, la Droite républicaine préfère ainsi braquer les projecteurs ailleurs, et toujours sur la même cible : la fraude aux prestations sociales."
+        },
+        {
+          "orateur": "Mme Mathilde Feld",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841251",
+          "ordre": 15,
+          "texte": "Eh oui !"
+        },
+        {
+          "orateur": "Mme Anaïs Belouassa-Cherifi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841657",
+          "ordre": 16,
+          "texte": "Si la Droite républicaine voulait vraiment combattre la fraude, elle commencerait par balayer devant sa porte (Applaudissements sur les bancs du groupe LFI-NFP. – M. Benjamin Lucas-Lundy applaudit aussi) et s’intéresserait enfin à la fraude aux cotisations patronales et à la fraude fiscale, qui coûte tous les ans 80 milliards d’euros à l’État."
+        },
+        {
+          "orateur": "Mme Shéhérazade Bentorki",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841531",
+          "ordre": 17,
+          "texte": "Au bas mot !"
+        },
+        {
+          "orateur": "Mme Anaïs Belouassa-Cherifi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841657",
+          "ordre": 18,
+          "texte": "Mais non ! Pour faire la course à l’échalote avec le Rassemblement national, la Droite dite républicaine s’en prend aux plus pauvres, avec un discours fallacieux et démagogique. (Applaudissements sur les bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 19,
+          "texte": "Pourquoi tant de haine ?"
+        },
+        {
+          "orateur": "Mme Anaïs Belouassa-Cherifi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841657",
+          "ordre": 20,
+          "texte": "Les profiteurs, les voleurs et les détourneurs de fonds, c’est vous et les plus riches de ce pays qui refusent de contribuer à la solidarité nationale, dont ils bénéficient pourtant ainsi que leurs enfants."
+        },
+        {
+          "orateur": "M. Pierre-Yves Cadalen",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841023",
+          "ordre": 21,
+          "texte": "Tout à fait !"
+        },
+        {
+          "orateur": "Mme Anaïs Belouassa-Cherifi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841657",
+          "ordre": 22,
+          "texte": "Vos actes montrent à quel point cette loi est hypocrite et sournoise. Depuis dix ans, avec vos petits amis macronistes, vous démantelez la direction générale des finances publiques (DGFIP) en réduisant ses effectifs de 20 %, donc sa capacité à procéder à des contrôles fiscaux approfondis. (Applaudissements sur les bancs du groupe LFI-NFP et sur quelques bancs du groupe EcoS.)"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 23,
+          "texte": "Eh oui !"
+        },
+        {
+          "orateur": "Mme Anaïs Belouassa-Cherifi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841657",
+          "ordre": 306,
+          "texte": "Le plus honteux dans cette proposition de loi, c’est que sous couvert de lutter contre la fraude sociale, vous introduisez une peine de privation de droits sociaux – vous avez bien entendu, une peine de privation de droits sociaux !"
+        },
+        {
+          "orateur": "Mme Mathilde Feld",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841251",
+          "ordre": 325,
+          "texte": "Il fallait oser !"
+        },
+        {
+          "orateur": "Mme Anaïs Belouassa-Cherifi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841657",
+          "ordre": 326,
+          "texte": "De surcroît, pour vous, cette peine doit être collective : vous souhaitez priver de ressources l’ensemble du foyer, c’est-à-dire les conjoints et les enfants. Vous êtes ignobles ! (Applaudissements sur les bancs du groupe LFI-NFP. – M. Benjamin Lucas-Lundy applaudit également.)"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 327,
+          "texte": "Ignobles !"
+        },
+        {
+          "orateur": "Mme Anaïs Belouassa-Cherifi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841657",
+          "ordre": 328,
+          "texte": "Vous connaissez pourtant les chiffres, notamment ceux de la Cour des comptes, qui nous dit que 70 % des fraudes détectées sont involontaires et dues à des erreurs ; mais vous faites de la surenchère sécuritaire et démagogique contre les plus précaires. Couper les aides au logement ou les revenus de survie n’a rien de dissuasif et ne sortira personne de la pauvreté, bien au contraire. (M. Pierre-Yves Cadalen applaudit.) Cette proposition de loi ne fera qu’aggraver les conditions de vie déjà difficiles des plus précaires – ce qui ne permet en rien de sortir d’une quelconque délinquance.\nVous l’avez compris, le groupe La France insoumise refuse la stigmatisation des personnes les plus pauvres de notre pays tout autant que cette inflation pénale. (Applaudissements sur plusieurs bancs des groupes LFI-NFP et EcoS.) Cette proposition de loi ne résoudra rien ; au contraire, elle plongera dans l’extrême pauvreté encore plus de gens, alors qu’il n’y a jamais eu autant de personnes pauvres en France.\nLes Français en ont marre de vous et de votre hypocrisie. En 2027, personne ne viendra vous relever de votre chute ! (Applaudissements sur les bancs des groupes LFI-NFP, EcoS et GDR.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 331,
+          "texte": "La parole est à Mme Colette Capdevielle."
+        },
+        {
+          "orateur": "Mme Colette Capdevielle (SOC)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA608264",
+          "ordre": 332,
+          "texte": "À droite, lorsque vous entendez le mot « fraude », votre réflexe pavlovien consiste immédiatement – et uniquement – à regarder du côté des allocataires."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 333,
+          "texte": "Eh oui !"
+        },
+        {
+          "orateur": "Mme Colette Capdevielle",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA608264",
+          "ordre": 334,
+          "texte": "Toujours les mêmes suspects, toujours les mêmes boucs émissaires, toujours les mêmes discours sur l’assistanat. Vous avez fait de la fraude aux prestations sociales votre petite épicerie politique. (M. Benjamin Lucas-Lundy applaudit.) Vous voulez aujourd’hui transformer des droits en peine de prison sociale.\nUne peine de prison sociale, c’est ce que propose ce texte qui prévoit de priver une personne condamnée pour fraude de tout ou partie de ses prestations sociales, et ce pendant trois ans (Mme Karen Erodi s’exclame), pendant lesquels une famille entière pourrait être privée des ressources nécessaires non pas pour vivre, mais pour survivre. (M. Benjamin Lucas-Lundy applaudit.) Vous ne combattez pas seulement la fraude : vous prenez le risque de punir et de priver les enfants pour ce qu’ont fait leurs parents.\nVraiment, votre indignation est à géométrie variable ! Lorsqu’il s’agit de traquer les allocataires, vous êtes toujours les premiers à réclamer des sanctions exemplaires ! En revanche, quand l’argent public finance vos agapes, vos dîners de gala et vos réceptions coûteuses, il est interdit de faire la chasse aux privilèges et au gaspillage de l’argent public. (M. Gérard Leseul applaudit.) Lorsque certaines affaires touchent les bancs de votre famille, vous retrouvez étrangement le goût des nuances et des circonstances très atténuantes."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 337,
+          "texte": "Eh oui !"
+        },
+        {
+          "orateur": "Mme Colette Capdevielle",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA608264",
+          "ordre": 338,
+          "texte": "Soyons clairs : évidemment, toutes les fraudes et toutes les escroqueries sont inacceptables. Détourner l’argent public l’est tout autant, et fragilise l’idée de solidarité. La fraude doit être poursuivie et condamnée, et c’est aujourd’hui le cas. Je rappelle néanmoins que sur les 14 milliards d’euros estimés de fraude sociale, plus de la moitié vient de la fraude aux cotisations sociales, qui sont éludées par les entreprises et les travailleurs indépendants. (MM. Benjamin Lucas-Lundy et Gérard Leseul applaudissent.) La fraude fiscale est, quant à elle, estimée entre 80 et 120 milliards d’euros. Pourquoi votre sévérité s’arrête-t-elle à la porte des grandes entreprises, des plateformes numériques et des grandes fortunes, alors que nous savons qu’elles fraudent massivement ? (M. Benjamin Lucas-Lundy s’exclame.) S’il existe déjà des textes très punitifs pour les allocataires, vous ne montrez absolument aucun empressement à punir les fraudeurs les plus puissants.\nCe texte, qui n’aboutira pas, est inutile. Il est d’abord très fragile constitutionnellement et conventionnellement. Ensuite, la fraude aux prestations sociales est déjà sanctionnée pénalement, cela sévèrement, et c’est normal, avec des pénalités administratives et le remboursement des sommes indues. Enfin, la loi du 25 juin 2026 a renforcé les contrôles, les sanctions et les moyens de recouvrement de ces sommes – des dispositions qui n’ont pas encore produit leurs effets. Le ministre l’a dit, la loi prévoit de les évaluer. À quoi pourrait donc bien servir d’ajouter encore une peine ? Ne faudrait-il pas plutôt renforcer les moyens d’enquête et de contrôle, améliorer la détection et montrer qu’elle permettra de récupérer les fonds indûment perçus ?\nDe l’autre côté, vous ignorez toutes les prestations qui ne sont pas perçues par les personnes qui y ont droit. C’est par exemple le cas de près d’un tiers des personnes éligibles au RSA – revenu de solidarité active. Pas un mot sur le sujet dans le texte ou sa présentation : ce n’est pas ce qui vous préoccupe en matière de justice sociale ! Ce sont pourtant 3 milliards d’euros de droits qui ne sont pas versés chaque année.\nEn réalité, votre conception de la solidarité consiste avant tout à soupçonner, à punir et à priver. Je l’ai dit, votre texte est constitutionnellement très fragile et la peine qu’il prévoit serait disproportionnée. Il ne précise pas suffisamment quelles prestations pourraient être suspendues et ne garantit pas le maintien des ressources indispensables aux foyers.\nMessieurs et mesdames de la Droite républicaine, vous pouvez multiplier à l’envi les textes répressifs, vous ne ferez pas disparaître la pauvreté en punissant toujours plus les plus pauvres."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 343,
+          "texte": "Ils ne veulent pas la faire disparaître !"
+        },
+        {
+          "orateur": "Mme Colette Capdevielle",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA608264",
+          "ordre": 344,
+          "texte": "Vous ne rendrez pas non plus les dispositifs existants plus efficaces. Je me suis vraiment demandé ce que vous cherchiez à faire en proposant ce texte. Lors d’une niche parlementaire, on propose normalement des textes qui imprimeront dans le droit un peu de notre ADN. Vous, vous fracturez encore un peu plus la société française en versant du sel sur ses plaies (M. Frédéric Weber s’exclame) et vous concourez avec l’extrême droite, comme si l’élève voulait dépasser le maître. (MM. Benjamin Lucas-Lundy et Gérard Leseul applaudissent. – Exclamations sur quelques bancs du groupe RN.) Nous voterons donc contre ce texte fondamentalement antirépublicain.\nPour résumer, quand on montre la lune des privilèges et de la fraude fiscale à la Droite républicaine, elle montre les pauvres du doigt ! (Applaudissements sur les bancs des groupes SOC, LFI-NFP et EcoS.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 346,
+          "texte": "La discussion générale est close."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4241149",
+      "valeurPtsOdj": "1",
+      "titre": "Discussion des articles",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 348,
+          "texte": "J’appelle maintenant l’article unique de la proposition de loi dans le texte dont l’Assemblée a été saisie initialement, puisque la commission n’ a pas adopté de texte.\nSur les amendements nos 8 et identiques, je suis saisi par le groupe La France insoumise-Nouveau Front populaire d’une demande de scrutin public.\n Le scrutin est annoncé dans l’enceinte de l’Assemblée nationale."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4241152",
+      "valeurPtsOdj": "1",
+      "titre": "Avant l’article unique",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 351,
+          "texte": "La parole est à M. Benjamin Lucas-Lundy, pour soutenir l’amendement no 39."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 352,
+          "texte": "Je défends l’amendement de ma collègue Clémentine Autain. Je reviendrai d’abord sur ce qui vient d’être dit à la tribune. Je m’interroge aussi sur ce qui conduit la Droite prétendument républicaine – l’usage de ce terme est en lui-même frauduleux – à cette obsession contre les plus précaires.\nJe répète que sur les prétendus 14 milliards de fraude sociale que vous agitez comme un totem pour effrayer, quelque 56 % viennent de la fraude des entreprises – ce dont vous ne dites rien – et 10 % de la fraude des professionnels de santé. Ce texte ne vise donc qu’une fraude sociale sur trois ! (M. Nicolas Tryzna s’exclame.) Il vous permet en réalité d’étaler un discours stigmatisant et anti-pauvres pour que nous détournions le regard de la fraude fiscale de vos amis, ces ultra-privilégiés que vous protégez avec zèle, comme le montre à chaque instant l’examen des textes budgétaires. (Mmes Lisa Belluco et Karen Erodi applaudissent. – Exclamations sur quelques bancs des groupes RN et DR.)\nJe n’ai pas très bien suivi vos histoires de primaire interne ou de congrès, mais je comprends aussi qu’avec M. Lisnard ou M. Retailleau, vous êtes entrés dans une surenchère permanente pour savoir qui tapera le plus fort sur les pauvres et parviendra à être le plus insultant à l’égard des familles modestes de notre pays."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 0,
+          "texte": "------------------Cette partie de la séance est en cours de finalisation---------------------------------------------"
+        }
+      ],
+      "scrutins": []
+    }
+  ]
+}
