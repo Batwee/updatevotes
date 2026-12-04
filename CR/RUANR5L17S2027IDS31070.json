@@ -1,0 +1,3607 @@
+{
+  "uid": "CRSANR5L17S2027O1N079",
+  "seanceRef": "RUANR5L17S2027IDS31070",
+  "sessionRef": "SCR5A2027O1",
+  "date": "2026-11-26",
+  "dateLisible": "jeudi 26 novembre 2026",
+  "session": "Session ordinaire 2026-2027",
+  "legislature": "17",
+  "sujets": [
+    {
+      "idSyceron": "4241192",
+      "valeurPtsOdj": "1",
+      "titre": "Suite de la discussion d’une proposition de loi",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 7,
+          "texte": "L’ordre du jour appelle la suite de la discussion de la proposition de loi visant à suspendre les prestations sociales pour les fraudeurs multirécidivistes (nos 3334, 3481)."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4241194",
+      "valeurPtsOdj": "1",
+      "titre": "Discussion des articles (suite)",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 9,
+          "texte": "Cet après-midi, l’Assemblée a commencé la discussion des articles de la proposition de loi, s’arrêtant aux amendements no 3 et identique à l’article unique."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4241196",
+      "valeurPtsOdj": "1",
+      "titre": "Article unique (suite)",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 11,
+          "texte": "La parole est à M. Nicolas Ray, rapporteur de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République."
+        },
+        {
+          "orateur": "M. Nicolas Ray",
+          "fonction": "rapporteur de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République",
+          "role": null,
+          "idActeur": "PA793094",
+          "ordre": 12,
+          "texte": "À la reprise de nos débats, je souhaiterais rappeler que l’article unique s’inscrit dans un esprit d’équilibre – de nombreuses garanties ont été apportées –, qu’il est utile pour préserver les ressources de notre modèle social, qui sont aujourd’hui détournées par les techniques de fraude, et qu’il est cohérent. De la même manière qu’un auteur de fraude fiscale peut être condamné à une peine complémentaire de privation de ses crédits d’impôt et qu’un employeur coupable de travail dissimulé peut être condamné à une peine complémentaire d’interdiction d’exercer, par cet article, nous proposons de créer une peine complémentaire pour un fraudeur qui a récidivé.\nBeaucoup de mes concitoyens, quand ils ont pris connaissance de cette proposition de loi, pensaient que cette peine existait déjà. Il n’y a rien de honteux à prévoir qu’une personne qui a déjà rompu par deux fois notre contrat social en fraudant ne peut plus bénéficier de la solidarité nationale dans les mêmes conditions que ceux qui respectent les règles. (Applaudissements sur quelques bancs du groupe DR.)"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 14,
+          "texte": "Je ne sais pas si Nicolas Sarkozy serait d’accord avec ça !"
+        },
+        {
+          "orateur": "M. Nicolas Ray",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA793094",
+          "ordre": 15,
+          "texte": "Je vous rappelle également, chers collègues de gauche, que la gauche espagnole, qui a instauré un revenu minimum vital, a prévu des suspensions en cas de fraude, pendant deux ans, voire cinq ans. (M. Iñaki Echaniz s’exclame.) Je ne sais pas de quoi vous avez peur dans ce débat ni ce qui vous motive à faire de l’obstruction."
+        },
+        {
+          "orateur": "Un député du groupe DR",
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 16,
+          "texte": "Bravo !"
+        },
+        {
+          "orateur": "M. Nicolas Ray",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA793094",
+          "ordre": 17,
+          "texte": "Peut-être est-ce de voter et de dire clairement aux Français que vous ne voulez pas sanctionner les fraudes, en particulier les fraudes en récidive."
+        },
+        {
+          "orateur": "M. Vincent Descoeur",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA330909",
+          "ordre": 18,
+          "texte": "Eh oui !"
+        },
+        {
+          "orateur": "M. Nicolas Ray",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA793094",
+          "ordre": 19,
+          "texte": "Bref, plutôt que de préserver les ressources de notre modèle social, vous préférez ce soir préserver les fraudeurs récidivistes."
+        },
+        {
+          "orateur": "Un député du groupe DR",
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 20,
+          "texte": "Vous fermez les yeux !"
+        },
+        {
+          "orateur": "M. Vincent Descoeur",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA330909",
+          "ordre": 21,
+          "texte": "Très bien !"
+        },
+        {
+          "orateur": "M. Nicolas Ray",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA793094",
+          "ordre": 22,
+          "texte": "Je le regrette, tout comme je regrette cette obstruction, mais je suis contraint de retirer ce texte (Applaudissements sur les bancs du groupe LFI-NFP. – M. Romain Eskenazi applaudit également), même si le combat contre la fraude sociale reste d’actualité pour préserver notre modèle social, auquel nous, nous sommes attachés. (Applaudissements sur les bancs du groupe DR.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 23,
+          "texte": "Il est donc pris acte du retrait de la proposition de loi par son auteur, en application de l’article 84, alinéa 2, du règlement.\n En conséquence, il n’y a pas lieu de poursuivre la discussion du texte."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 24,
+          "texte": "(La séance, suspendue quelques instants, est immédiatement reprise.)"
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4241209",
+      "valeurPtsOdj": "1",
+      "titre": "Rappels au règlement",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 26,
+          "texte": "La parole est à M. Benjamin Lucas-Lundy, pour un rappel au règlement."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 27,
+          "texte": "J’ai deux rappels au règlement à faire, mais je m’efforcerai d’être bref. Le premier se fonde sur l’article 70, alinéa 3. Tout à l’heure, un collègue a tenu des propos menaçants et blessants à mon égard.\nIl ne s’est toujours pas excusé. Ce serait le minimum de correction ; nous sommes ici dans une enceinte parlementaire, nous pouvons nous parler avec courtoisie. (Applaudissements sur les bancs du groupe LFI-NFP.)\nLe second se fonde sur l’article 100. Nous nous réjouissons d’avoir fait obstacle à un texte profondément antirépublicain et antisocial, qui stigmatise les personnes les plus précaires. Nous nous félicitons que vous ayez capitulé en rase campagne."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 30,
+          "texte": "Ce que vous présentez comme un second rappel au règlement n’en est pas un.\nLa parole est à M. Iñaki Echaniz, pour un rappel au règlement."
+        },
+        {
+          "orateur": "M. Iñaki Echaniz",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794854",
+          "ordre": 32,
+          "texte": "Il se fonde sur l’article relatif aux mises en cause personnelles. Je m’exprime en ma qualité de secrétaire du bureau. Il serait de bon ton que le collègue de la Droite républicaine, M. François-Xavier Ceccoli, présente des excuses à notre collègue Benjamin Lucas-Lundy. (Applaudissements sur quelques bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. Lionel Duparay",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA870009",
+          "ordre": 33,
+          "texte": "Elles ont déjà été faites !"
+        },
+        {
+          "orateur": "M. Iñaki Echaniz",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794854",
+          "ordre": 34,
+          "texte": "Le rapporteur du texte précédent a cité l’Espagne. Je profite d’avoir le micro pour apporter tout notre soutien à Pedro Sánchez, qui va lui aussi battre la droite, laquelle se rapproche dangereusement… (Mme la présidente coupe le micro de l’orateur. – Les députés du groupe Socialistes et apparentés applaudissent ce dernier.)"
+        },
+        {
+          "orateur": "M. Pierre Pribetich",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840955",
+          "ordre": 35,
+          "texte": "Bravo !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 36,
+          "texte": "La parole est à M. Manuel Bompard, pour un rappel au règlement."
+        },
+        {
+          "orateur": "M. Manuel Bompard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA793444",
+          "ordre": 37,
+          "texte": "Il se fonde sur l’article 70, qui dispose que « peut faire l’objet de peines disciplinaires tout membre de l’Assemblée 1o qui se livre à des manifestations troublant l’ordre ou qui provoque une scène tumultueuse ; 2o qui se livre à une mise en cause personnelle, qui interpelle un autre député ou qui adresse à un ou plusieurs de ses collègues des injures, provocations ou menaces ».\nMadame la présidente, vous ne présidiez pas la séance précédente, qui s’est terminée par une mise en cause extrêmement violente de la part d’un député du groupe DR. (« Oh ! » sur les bancs du groupe DR. – Applaudissements sur les bancs du groupe LFI-NFP.) C’était il y a une heure et demie et personnellement, je suis toujours sous le choc et abasourdi par la violence de cette mise en cause. (Rires et exclamations sur les bancs des groupes RN et DR.)"
+        },
+        {
+          "orateur": "M. Lionel Duparay",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA870009",
+          "ordre": 39,
+          "texte": "C’était à la séance précédente !"
+        },
+        {
+          "orateur": "M. Manuel Bompard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA793444",
+          "ordre": 40,
+          "texte": "Ce serait la moindre des choses que ce parlementaire, qui a eu une heure et demie pour réfléchir, prenne la parole et présente ses excuses aux collègues qui ont été insultés. (Applaudissements sur les bancs du groupe LFI-NFP. – M. François-Xavier Ceccoli sourit.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 41,
+          "texte": "Messieurs les députés, je prends acte de vos rappels au règlement. Si le député concerné souhaite s’excuser, il le fera, mais je n’ai pas le pouvoir de l’y obliger. La parole des parlementaires est libre dans l’hémicycle. C’est une question de registre, je n’y peux rien."
+        },
+        {
+          "orateur": "M. Lionel Duparay",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA870009",
+          "ordre": 42,
+          "texte": "Pedro Sánchez, la corruption, tout ça, on en parle ?"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 43,
+          "texte": "La parole est à M. Frédéric Weber, pour un rappel au règlement."
+        },
+        {
+          "orateur": "M. Frédéric Weber",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841479",
+          "ordre": 44,
+          "texte": "Nous vivons des événements lunaires."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 45,
+          "texte": "Sur quel fondement faites-vous ce rappel au règlement, monsieur le député ?"
+        },
+        {
+          "orateur": "M. Frédéric Weber",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841479",
+          "ordre": 46,
+          "texte": "L’article 100, relatif à la bonne tenue de nos débats. Je viens de comprendre que dans cet hémicycle, traiter les gens de nazi ou de fasciste, c’était du langage soutenu pour la gauche, mais que par contre, « crotte, zut ! » était une insulte. C’est pitoyable !"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 47,
+          "texte": "C’est parce que vous êtes bien des fascistes, alors que moi je ne suis pas un charlot !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 48,
+          "texte": "Je rappelle que la parole des parlementaires est libre, tout comme les qualifications politiques. Pour le reste, c’est une question de registre. Nous allons passer à la suite.\nLa parole est à M. Iñaki Echaniz, pour un rappel au règlement."
+        },
+        {
+          "orateur": "M. Iñaki Echaniz",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794854",
+          "ordre": 50,
+          "texte": "Il s’agit là encore d’une mise en cause personnelle de la part d’un collègue de la Droite républicaine, qui a accusé Pedro Sánchez de corruption. Ce dernier n’a jamais été condamné pour corruption, à la différence de certains des élus qui siègent sur les bancs des Républicains. (Mme Ayda Hadizadeh applaudit.) Il mettra aussi une défaite électorale… (Mme la présidente coupe le micro de l’orateur.)"
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 51,
+          "texte": "Ils n’ont pas été condamnés !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 52,
+          "texte": "Monsieur Echaniz, vous n’êtes pas encore Pedro Sánchez, vous n’avez donc pas été mis en cause. (Sourires.)"
+        },
+        {
+          "orateur": "M. Iñaki Echaniz",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794854",
+          "ordre": 53,
+          "texte": "Echaniz et Sánchez, c’est proche !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 54,
+          "texte": "La parole est à M. Paul Vannier, pour un rappel au règlement – ce sera le dernier."
+        },
+        {
+          "orateur": "M. Paul Vannier",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795596",
+          "ordre": 55,
+          "texte": "Il se fonde sur l’article 70, alinéa 3. Notre collègue qui est l’auteur d’insultes, de menaces et de tentatives d’intimidation sur les parlementaires refuse de s’excuser. (« Ah ! » sur les bancs du groupe DR.) Madame la présidente, je vous demande de réunir le bureau de l’Assemblée nationale, pour envisager éventuellement des sanctions. (Applaudissements sur les bancs du groupe LFI-NFP et sur quelques bancs du groupe SOC.) Il n’est pas tolérable de devoir supporter pareilles mises en cause, accusations et intimidations alors que nous débattons et que nous légiférons."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 56,
+          "texte": "Monsieur Vannier, je ne suis pas en mesure de convoquer le bureau. C’est une prérogative de la présidente de l’Assemblée nationale. (M. Benjamin Lucas-Lundy s’exclame.)"
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 57,
+          "texte": "Respectez la présidente !"
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4241244",
+      "valeurPtsOdj": "2",
+      "titre": "Discussion d’une proposition de loi",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 61,
+          "texte": "L’ordre du jour appelle la discussion de la proposition de loi de M. Patrick Hetzel et plusieurs de ses collègues visant à garantir l’exécution effective d’une peine minimale dès la première condamnation pour violences volontaires (nos 3335, 3476)."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4241246",
+      "valeurPtsOdj": "2",
+      "titre": "Présentation",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 63,
+          "texte": "La parole est à M. Patrick Hetzel, rapporteur de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République."
+        },
+        {
+          "orateur": "M. Patrick Hetzel",
+          "fonction": "rapporteur de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République",
+          "role": null,
+          "idActeur": "PA608416",
+          "ordre": 64,
+          "texte": "Il est des textes qui portent une ambition technique, et puis il en est qui posent une question beaucoup plus fondamentale, celle de la confiance que nos concitoyens peuvent encore accorder à leur justice. La proposition de loi que mon groupe soumet aujourd’hui à la représentation nationale appartient à cette seconde catégorie.\nDerrière ce texte, il y a une question simple que nous devons avoir le courage de regarder en face. À quoi sert de prononcer une peine si, au bout du compte, elle n’est pas réellement exécutée ? À quoi sert de condamner un auteur de violences à une peine d’emprisonnement ferme si cette peine est immédiatement aménagée, suspendue, fractionnée ou réduite, au point que la sanction effectivement exécutée ne correspond plus à la gravité des faits commis ? À quoi sert de proclamer notre attachement à la protection des victimes si notre système pénal donne parfois le sentiment que la sanction demeure théorique ?\nCette question n’est ni idéologique ni partisane ; elle est au cœur de notre pacte républicain. C’est précisément pour répondre à cette exigence que cette proposition de loi a été déposée par le groupe Droite républicaine. Notre responsabilité de législateur est de faire en sorte que la justice prononcée soit aussi une justice effectivement exécutée.\nDepuis 2020, le nombre de victimes de violences physiques hors du cadre familial a augmenté de près de 22 %. Le nombre de victimes d’homicides a progressé de près de 20 %. Quant aux tentatives d’homicide, elles ont augmenté de près de 44 %. Ces chiffres ne sont pas de simples statistiques. Derrière chacun d’eux, il y a des femmes et des hommes agressés, parfois mutilés, parfois durablement traumatisés, il y a des familles brisées, et des victimes qui doivent reconstruire leur vie après avoir subi une violence qu’elles n’auraient jamais dû connaître.\nIl y a aussi ces femmes et ces hommes qui exercent une mission de service public, nos policiers, nos gendarmes, nos sapeurs-pompiers, nos personnels de santé, nos agents publics, qui doivent pouvoir exercer leurs fonctions sans être exposés à des violences devenues trop souvent insupportables. Face à cette réalité, nous ne pouvons pas nous contenter de discours ; nous devons agir, ce qui signifie aussi accepter de regarder les faiblesses de notre système pénal.\nAu fil des réformes, nous avons multiplié les mécanismes d’aménagement, de conversion, de fractionnement et de réduction des peines. Bien entendu, certains de ces dispositifs ont leur utilité, et la réinsertion doit rester un objectif de notre politique pénale. Mais nous avons progressivement créé un système dans lequel la peine prononcée et la peine réellement exécutée peuvent être considérablement éloignées. Cette situation nourrit une incompréhension profonde chez la plupart de nos concitoyens.\nLa fermeté affichée dans les textes ne peut pas durablement masquer la faiblesse de leur application. Il ne s’agit pas ici de remettre en cause l’indépendance de l’autorité judiciaire. Il ne s’agit pas davantage de prétendre que l’emprisonnement constitue la réponse à toutes les formes de délinquance. Il s’agit de rappeler une évidence : lorsque des violences volontaires d’une particulière gravité sont commises, la réponse pénale doit être à la hauteur de cette gravité. Notre ambition est claire : instaurer des seuils minimaux d’emprisonnement ferme pour certaines infractions criminelles et délictuelles de violences volontaires, dès la première condamnation, et garantir que cette fraction minimale soit effectivement exécutée en détention.\nLa première condamnation ne doit pas être synonyme d’une première réponse pénale insuffisante. C’est un point essentiel de ce texte. Nous devons sortir de l’idée selon laquelle la fermeté ne serait légitime qu’à partir du moment où une personne a déjà été condamnée. Une victime qui subit une agression particulièrement grave ne souffre pas moins parce que son agresseur n’a jamais été condamné auparavant. La gravité des faits ne disparaît pas avec le bulletin no 1 du casier judiciaire de leur auteur. La première condamnation doit donc pouvoir entraîner une véritable sanction, proportionnée aux faits commis.\nJe veux également insister sur un élément fondamental. Cette proposition de loi ne supprime pas le pouvoir d’appréciation des juridictions. Elle ne transforme pas le juge en simple exécutant d’un barème automatique. Le magistrat conserve la possibilité de déroger aux seuils. Nous fixons un principe de fermeté, tout en maintenant une capacité d’appréciation judiciaire. L’individualisation de la peine ne signifie pas l’absence de toute règle. Elle ne signifie pas davantage que le législateur devrait renoncer à fixer des orientations claires en matière de politique pénale.\nLe Conseil constitutionnel a d’ailleurs déjà reconnu, dans sa jurisprudence relative aux précédentes peines minimales, que le principe d’individualisation des peines ne faisait pas obstacle à ce que le législateur fixe des règles destinées à assurer une répression effective des infractions. Notre démarche s’inscrit dans cette recherche d’équilibre."
+        },
+        {
+          "orateur": "M. Antoine Léaument",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795746",
+          "ordre": 74,
+          "texte": "Vous êtes de droite !"
+        },
+        {
+          "orateur": "M. Patrick Hetzel",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA608416",
+          "ordre": 75,
+          "texte": "Je souhaite également répondre à une objection que nous entendrons certainement au cours de nos débats, celle du précédent des peines planchers instaurées en 2007 et supprimées en 2014. Certains diront que ce dispositif n’aurait pas fait la preuve de son efficacité. Mais regardons les choses avec honnêteté. D’abord, le dispositif de 2007 était principalement fondé sur la récidive. La présente proposition de loi fait un autre choix : elle concerne certaines violences volontaires particulièrement graves, indépendamment de toute condamnation antérieure.\nLes travaux de l’Institut des politiques publiques (IPP) publiés en 2024 méritent d’être examinés dans leur intégralité. Ils documentent notamment une diminution ultérieure de certaines infractions chez les personnes concernées par les peines planchers. Il est donc intellectuellement malhonnête de prétendre que le bilan de ce dispositif serait uniformément négatif.\nL’article 130-1 du code pénal dispose qu’une « peine a pour fonctions : 1o de sanctionner l’auteur de l’infraction ; 2o de favoriser son amendement, son insertion ou sa réinsertion. » Nous devons tenir ensemble ces deux exigences.\nLa réinsertion est indispensable, mais elle ne saurait effacer la sanction. La prévention de la récidive est nécessaire, mais elle ne saurait faire oublier les victimes. La justice pénale doit protéger, prévenir et réinsérer, mais elle doit aussi sanctionner. Je refuse que nous opposions systématiquement ses différentes missions.\nJe veux également évoquer la question des mineurs, car elle mérite un débat sérieux et responsable. Le texte prévoit une réponse adaptée selon les tranches d’âge.\nDans les deux situations, que ce soit des mineurs de plus de 16 ans ou des mineurs de 13 à 16 ans, le juge conserve une faculté d’appréciation et doit prendre en considération la personnalité, la situation et l’évolution du mineur, ainsi que les exigences de son relèvement éducatif et moral.\nJe veux être très clair sur ce point : la justice des mineurs conservera sa spécificité,…"
+        },
+        {
+          "orateur": "Mme Marianne Maximi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794686",
+          "ordre": 82,
+          "texte": "Vous l’avez déjà détruite !"
+        },
+        {
+          "orateur": "M. Patrick Hetzel",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA608416",
+          "ordre": 83,
+          "texte": "…mais cette spécificité ne doit pas conduire à ignorer la gravité de certains actes. Nous devons protéger les victimes, tout en conservant une justice adaptée aux mineurs. C’est également cet équilibre que recherche le texte.\nPar ailleurs, il faut aussi le dire clairement, ce dispositif aura des conséquences sur le nombre de personnes incarcérées. Je pose une question à ceux qui invoqueront la surpopulation carcérale pour s’opposer à ce texte : depuis quand les insuffisances de notre administration pénitentiaire devraient-elles déterminer à elles seules le niveau de protection que nous sommes capables d’assurer à nos concitoyens ?"
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 85,
+          "texte": "Il a raison !"
+        },
+        {
+          "orateur": "M. Patrick Hetzel",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA608416",
+          "ordre": 86,
+          "texte": "Depuis quand devrions-nous renoncer à une politique pénale cohérente au motif que nous n’avons pas suffisamment anticipé les moyens nécessaires ?"
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 87,
+          "texte": "Il a encore raison !"
+        },
+        {
+          "orateur": "M. Patrick Hetzel",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA608416",
+          "ordre": 88,
+          "texte": "Ce n’est pas à la politique pénale de s’adapter aux carences de nos infrastructures, c’est à l’État de se donner les moyens d’appliquer les choix que nous faisons."
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 89,
+          "texte": "Encore une fois !"
+        },
+        {
+          "orateur": "M. Patrick Hetzel",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA608416",
+          "ordre": 90,
+          "texte": "La fermeté pénale n’est pas une formule, c’est une responsabilité politique, budgétaire et administrative."
+        },
+        {
+          "orateur": "M. Antoine Vermorel",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794118",
+          "ordre": 91,
+          "texte": "Il a toujours raison !"
+        },
+        {
+          "orateur": "M. Patrick Hetzel",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA608416",
+          "ordre": 92,
+          "texte": "Enfin, je voudrais revenir à la raison profonde de notre débat. Nous parlons beaucoup des droits des personnes condamnées – et c’est normal dans un État de droit –, mais nous devons aussi parler des droits des victimes, que nous oublions trop souvent. La confiance dans la justice ne se décrète pas, elle se construit. C’est bien cette confiance que nous devons restaurer.\nCette proposition de loi n’est pas un texte contre les magistrats, c’est un texte pour une justice plus lisible, plus cohérente et plus effective. C’est un texte qui rappelle que la protection des victimes doit être une priorité de notre politique pénale. Nous avons trop souvent légiféré en affichant des principes de fermeté, tout en laissant à l’autorité judiciaire et à l’administration pénitentiaire le soin de gérer les contradictions de nos propres décisions.\nIl est temps de mettre fin à cette incohérence. Nous ne prétendons pas que l’emprisonnement résoudra à lui seul toutes les difficultés de notre société, mais, au sein de notre groupe, nous avons une conviction : la sanction pénale doit retrouver toute sa crédibilité et la protection des victimes doit redevenir une exigence pleinement assumée par le législateur.\nC’est pourquoi je vous invite, mes chers collègues, à dépasser les postures et les réflexes partisans. Ce texte mérite un débat exigeant, mais il mérite surtout notre soutien, pour les victimes, pour la sécurité de nos concitoyens, pour la crédibilité de notre justice et pour que la parole de la République, lorsqu’elle prononce une condamnation, soit une parole qui engage réellement. Une peine prononcée doit être une peine qui compte. La justice doit être respectée autant dans ses décisions que dans leur exécution et la protection des victimes ne doit en aucun cas devenir une option.\nCela dit, je déplore le mécanisme d’obstruction qui a été mis en place par les collègues de la gauche et de l’extrême gauche."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 97,
+          "texte": "Il n’y a pas d’extrême gauche !"
+        },
+        {
+          "orateur": "M. Antoine Léaument",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795746",
+          "ordre": 98,
+          "texte": "Oh, ça va !"
+        },
+        {
+          "orateur": "M. Patrick Hetzel",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA608416",
+          "ordre": 99,
+          "texte": "Pour cette raison, et en accord avec le gouvernement, nous avons décidé de retirer ce texte. (Applaudissements sur les bancs du groupe DR.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 100,
+          "texte": "Il est donc pris acte du retrait de la proposition de loi par son auteur, en application de l’article 84, alinéa 2, du règlement.\n En conséquence, il n’y a pas lieu de poursuivre la discussion du texte."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4242212",
+      "valeurPtsOdj": "2",
+      "titre": "Rappel au règlement",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 102,
+          "texte": "La parole est à M. Benjamin Lucas-Lundy, pour un rappel au règlement."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 103,
+          "texte": "Il se fonde sur l’article 100.\nIl n’y a pas eu d’obstruction, puisque nous n’avons pas pu débattre d’un seul amendement. (Mme Sandra Regol et M. Antoine Léaument applaudissent.) Nous aurions très bien pu retirer nos amendements, après avoir été convaincus par vos arguments, même si, jusqu’à présent, nous ne l’avons pas été.\nJ’en profite pour me réjouir de notre victoire par forfait, par peur devant une force organisée et puissante de parlementaires prêts à répondre aux attaques de la droite. Nous avons gagné ! (Applaudissements sur plusieurs bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. Jean-Yves Bony",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA266793",
+          "ordre": 106,
+          "texte": "Ce n’est pas un rappel au règlement !"
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4242220",
+      "valeurPtsOdj": "3",
+      "titre": "Discussion d’une proposition de loi",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 110,
+          "texte": "L’ordre du jour appelle la discussion de la proposition de loi de M. Corentin Le Fur et plusieurs de ses collègues visant à suspendre les droits aux prestations et aux aides publiques pour les personnes reconnues coupables d’exactions lors de rassemblements ou de manifestations (nos 1550, 2336)."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4242222",
+      "valeurPtsOdj": "3",
+      "titre": "Présentation",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 112,
+          "texte": "La parole est à M. Corentin Le Fur, rapporteur de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 113,
+          "texte": "Où est M. Wauquiez ? Toujours au restaurant ? (Sourires.)"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 114,
+          "texte": "Je me bats depuis deux ans pour faire adopter une loi « casseur-payeur » que j’ai été le premier à proposer, avec ma famille politique, en juin 2025. (Exclamations sur les bancs des groupes LFI-NFP et EcoS.)"
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 115,
+          "texte": "Quel courage !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 116,
+          "texte": "Cette proposition de loi part d’un triste constat, devenu malheureusement récurrent à chaque grande manifestation sociale, à chaque grand rassemblement collectif, à chaque grand événement populaire ou festif : quelques individus profitent de la foule pour casser, piller, incendier, défier l’autorité de l’État et s’en prendre aux forces de l’ordre."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 117,
+          "texte": "Même Caroline est montée sur les voitures !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 118,
+          "texte": "Les violences survenues après les deux titres décrochés avec brio par le Paris Saint-Germain en Ligue des champions en ont été la triste illustration : deux victoires magnifiques, deux exploits sportifs qui font notre fierté, suivis, hélas, d’une nuit de chaos dans les rues de Paris."
+        },
+        {
+          "orateur": "M. Antoine Vermorel",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794118",
+          "ordre": 119,
+          "texte": "Toujours les mêmes !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 120,
+          "texte": "Nous pensions avoir tout vu. Nous pensions avoir atteint les sommets en matière de violence et nous pensions avoir touché le fond en matière d’impunité. Mais non ! Avec les événements du 17 octobre dernier, nous avons passé un nouveau cap dans la violence. De Paris à Rennes, de Marseille à Limoges, de Lyon à Brest, aucune région n’a été épargnée.\nJusqu’à présent, ces scènes de guérilla sporadiques se cantonnaient à la capitale ou à quelques très grandes villes. Mais le 17 octobre, la France des territoires, celle de nos préfectures et sous-préfectures, a elle aussi été touchée. En ce tragique 17 octobre, l’anarchie a gagné l’ensemble du pays et nos jeunes, qui avaient des revendications légitimes, sont devenus les otages de barbares qui ne respectent plus rien. (Exclamations sur les bancs du groupe EcoS.) L’autorité de l’État a failli, la République a été attaquée et des milliers de commerçants ont vu le travail de toute une vie être réduit à néant. Enfin et surtout, les images désolantes de ce déferlement de haine ont fait le tour du monde, portant un coup terrible à l’image de notre pays."
+        },
+        {
+          "orateur": "Mme Sandrine Rousseau",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795076",
+          "ordre": 122,
+          "texte": "Rejoignez donc Le Pen !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 123,
+          "texte": "Le bilan fut particulièrement lourd : plus de 1 000 policiers et gendarmes blessés, dont 7 grièvement, plus de 2 000 départs de feu volontaires et près de 2 000 commerces pillés."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 124,
+          "texte": "Et Sarkozy condamné !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 125,
+          "texte": "Je veux avoir ici une pensée pour nos forces de l’ordre, nos pompiers et tous ceux qui ont été pris pour cible alors qu’ils accomplissaient simplement leur travail. (Applaudissements sur les bancs du groupe DR.) Eux qui sont les garants de notre liberté et de l’ordre républicain. Eux qui nous protègent, parfois au péril de leur vie. Eux qui sont quotidiennement attaqués et qui ne sourcillent jamais. Sans eux, la République serait à terre. Ils méritent donc notre soutien et des moyens pour mieux protéger les personnes comme les biens.\nAu-delà du bilan humain, le 17 octobre a aussi été marqué par des dégâts matériels considérables. Selon les dernières estimations, les violences du 17 et du 18 octobre pourraient représenter 207 millions d’euros de dommages, pour plus de 5 000 sinistres. Pour vous donner un ordre de grandeur, c’est pratiquement autant que lors des émeutes de 2005, qui avaient pourtant duré quatre semaines.\nDerrière ces chiffres, il y a des commerçants qui ont vu leurs magasins, parfois le travail de toute une vie, être saccagés et détruits en quelques heures. À l’approche de Noël et de la période de l’Avent, si importante pour eux, je veux aussi leur dire notre soutien. (Mme Élisabeth de Maistre applaudit.)\nDerrière ces chiffres, il y a aussi les collectivités qui doivent réparer les équipements publics et les contribuables qui, directement ou indirectement, en supportent le coût.\nComme je l’ai dit au gouvernement le 20 octobre dernier, il doit y avoir un avant et un après 17 octobre. Nous ne pouvons pas, à chaque nouvelle flambée de violence, nous contenter de déplorer les dégâts et de promettre que cela ne se reproduira plus. Nous ne pouvons pas nous résoudre à l’impuissance et au fatalisme."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 130,
+          "texte": "Quel rapport ?"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 131,
+          "texte": "Cette proposition de loi entend changer de paradigme en frappant les casseurs au portefeuille, en les forçant à payer les réparations des dégâts qu’ils ont commis. S’ils ne sont pas solvables, le texte prévoit de ponctionner directement les sommes sur leurs prestations sociales ou celles de leurs parents s’ils sont mineurs."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 132,
+          "texte": "Et pourquoi pas sur les pensions de retraite des grands-parents ? Vous mollissez !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 133,
+          "texte": "La solidarité nationale est l’honneur de la France. Mais ceux qui pillent, qui cassent, qui brûlent ne peuvent plus prétendre à en bénéficier. C’est un principe de responsabilité et d’exemplarité. C’est aussi un principe d’équité très simple, car il est hors de question que ce soit aux contribuables français de payer les réparations de dégradations qu’ils n’ont pas commises."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 134,
+          "texte": "On croirait entendre Gabriel Attal !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 135,
+          "texte": "Il serait encore plus choquant que les commerçants qui ont tout perdu subissent la double peine en devant payer une prime d’assurance qui augmente pour payer le coût de la casse qu’ils ont pourtant subie."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 136,
+          "texte": "On veut des faits, des chiffres !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 137,
+          "texte": "Cette proposition de loi « casseur-payeur » est donc une proposition de loi de justice pour les commerçants et pour les contribuables respectueux de la loi.\nC’est aussi une proposition de loi de liberté."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 139,
+          "texte": "Non !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 140,
+          "texte": "Je la défends avant tout pour tous ceux qui ont peur de manifester et qui n’osent plus le faire à cause des casseurs. Je la défends pour les citoyens qui renoncent à rejoindre un rassemblement parce qu’ils ne veulent pas prendre le risque de se retrouver au milieu d’affrontements.\nJe la défends pour toutes ces familles, pour tous ces jeunes qui, après le deuxième sacre européen du PSG, ont eu peur de simplement laisser libre cours à leur joie, à leur bonheur, en marchant dans les rues de la capitale."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 142,
+          "texte": "C’est l’inverse, vous défendez une loi antifamille !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 143,
+          "texte": "Ce plaisir simple de faire la fête avec des inconnus, de participer à une liesse collective est en train, hélas, de disparaître dans notre pays. Nous ne pouvons pas l’accepter.\nJe la défends pour nos jeunes, pour les lycéens, pour les manifestants contre la vie chère et pour tous ceux qui aimeraient pouvoir défendre des causes justes (M. Benjamin Lucas-Lundy rit),…"
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 145,
+          "texte": "Mais oui, bien sûr !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 146,
+          "texte": "…parfois vertement, mais dont les revendications sont prises en otage par quelques casseurs. Je la défends pour tous ceux dont les combats respectables sont discrédités par une minorité venue uniquement pour en découdre. Ces casseurs salissent tout : les rues et les magasins, mais aussi des causes nobles. Surtout, ils salissent notre pays.\nCette proposition de loi « casseur-payeur » est donc avant tout une grande loi de liberté,…"
+        },
+        {
+          "orateur": "Mme Sandrine Rousseau",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795076",
+          "ordre": 148,
+          "texte": "Vous avez une bizarre conception de la liberté !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 149,
+          "texte": "…cette liberté à laquelle notre famille politique est profondément attachée et qui est systématiquement entachée par les exactions de quelques-uns. La liberté de manifester est fondamentale, elle est le bien le plus précieux de notre démocratie, mais encore faut-il pouvoir l’exercer sans craindre pour sa sécurité."
+        },
+        {
+          "orateur": "M. Jean-Yves Bony",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA266793",
+          "ordre": 150,
+          "texte": "Très bien !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 151,
+          "texte": "Depuis le premier examen en commission, le gouvernement s’est lui aussi engagé sur cette voie, en présentant un projet de loi « casseur-payeur » très inspiré de ce que je propose. Je l’en remercie. Ce projet de loi a été adopté par le Sénat à la fin du mois d’octobre, ce dont je me réjouis."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 152,
+          "texte": "Sénateurs-payeurs !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 153,
+          "texte": "Il prévoit notamment un régime de responsabilité civile solidaire pour les personnes qui participent sciemment à un groupement violent ou qui se maintiennent dans un attroupement après sommation en ayant connaissance des violences commises."
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 154,
+          "texte": "Et l’individualisation des peines défendue par M. Hetzel ? Un peu de cohérence !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 155,
+          "texte": "Nos deux textes ont la même finalité : ils ont un caractère dissuasif et visent à faciliter la réparation des dommages. Nous devons désormais avancer, c’est plus indispensable que jamais. Le Sénat a adopté le projet de loi du gouvernement. Monsieur le ministre, pouvez-vous nous garantir qu’il sera rapidement examiné par notre assemblée et que nous pourrons faire aboutir cette réforme avant la fin de la session parlementaire ? C’est indispensable. Il y a urgence, nous avons perdu suffisamment de temps et nous ne pouvons pas attendre de nouvelles violences pour nous décider à agir.\nLa France des casseurs ne doit pas faire oublier la France des bâtisseurs, cette France qui travaille, qui entreprend, qui respecte les règles et qui aspire simplement à vivre en paix."
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 157,
+          "texte": "Mais qui n’a pas le droit de faire des études !"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 158,
+          "texte": "C’est beau comme du Gabriel Attal !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 159,
+          "texte": "Cette France des bâtisseurs, de gens souvent modestes que je côtoie toute l’année, fait notre fierté. C’est aussi pour elle que nous devons renforcer notre droit. Je compte sur vous. (Applaudissements sur les bancs du groupe DR.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 160,
+          "texte": "La parole est à M. le ministre délégué auprès du ministre de l’intérieur."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 161,
+          "texte": "M. Wauquiez a-t-il terminé son deuxième dessert ? (Sourires.)"
+        },
+        {
+          "orateur": "M. Jean-Didier Berger",
+          "fonction": "ministre délégué auprès du ministre de l’intérieur",
+          "role": null,
+          "idActeur": "PA408578",
+          "ordre": 162,
+          "texte": "Monsieur le député, votre texte est utile,…"
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 163,
+          "texte": "Non, il est futile !"
+        },
+        {
+          "orateur": "M. Jean-Didier Berger",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA408578",
+          "ordre": 164,
+          "texte": "…parce que nos compatriotes en ont assez de voir les soirées de sacre du PSG dégénérer, les 31 décembre ou les 14 juillet donner lieu à des exactions, alors que ces fêtes devraient être les plus belles que notre nation connaît, ou des manifestations qui devaient être pacifiques tourner à la catastrophe pour beaucoup de nos compatriotes et de nos commerçants."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 165,
+          "texte": "Quel rapport avec le texte ?"
+        },
+        {
+          "orateur": "M. Jean-Didier Berger",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA408578",
+          "ordre": 166,
+          "texte": "Il est nécessaire de sanctionner les casseurs car, lorsque des abribus brûlent, des commerces sont pillés ou des équipements publics sont dégradés, nos compatriotes n’ont pas envie de payer à la place des casseurs."
+        },
+        {
+          "orateur": "Mme Mathilde Feld",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841251",
+          "ordre": 167,
+          "texte": "Et pour les mains arrachées, qui va payer ?"
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 168,
+          "texte": "Donnez-nous des faits, donnez-nous des chiffres, monsieur le ministre ! Nous ne sommes pas sur CNews !"
+        },
+        {
+          "orateur": "M. Jean-Didier Berger",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA408578",
+          "ordre": 169,
+          "texte": "Je vous remercie donc d’avoir défendu avec une grande constance cette proposition de loi (Applaudissements sur plusieurs bancs du groupe DR), qui vise à instaurer une peine complémentaire de suspension pendant un an du RSA, des aides personnelles au logement (APL), des allocations familiales et de toutes les aides attribuables en fonction du revenu fiscal de référence."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 170,
+          "texte": "Des chiffres ! Nous ne sommes pas chez Pascal Praud !"
+        },
+        {
+          "orateur": "M. Jean-Didier Berger",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA408578",
+          "ordre": 171,
+          "texte": "La mesure inclut également les bourses, l’aide juridictionnelle, et MaPrimeRénov’. Pour certaines infractions liées aux attroupements, cette peine serait obligatoire."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 172,
+          "texte": "C’est honteux !"
+        },
+        {
+          "orateur": "M. Jean-Didier Berger",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA408578",
+          "ordre": 173,
+          "texte": "Le gouvernement y voit trois réserves, qu’il sera possible de lever lors de l’examen du projet de loi que j’ai présenté il y a quelques semaines au Conseil des ministres, que le Sénat a déjà adopté et sur lequel votre assemblée sera amenée à se prononcer aussi rapidement que possible."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 174,
+          "texte": "Comptez sur nous pour nous y opposer !"
+        },
+        {
+          "orateur": "M. Jean-Didier Berger",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA408578",
+          "ordre": 175,
+          "texte": "La première réserve du gouvernement est juridique. Vous prévoyez une peine automatique, sans appréciation du juge, ce qui s’accorde mal avec le principe d’individualisation des peines. Mais le Sénat a d’ores et déjà trouvé les pistes qui permettront de lever cet obstacle.\nLa deuxième réserve concerne le ciblage des aides, car le bloc constitutionnel nous impose de préserver un certain niveau de reste à vivre. L’examen au Sénat a, là encore, fait progresser la rédaction de la mesure."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 177,
+          "texte": "Le ciblage est clair : ce sont les pauvres qui sont visés !"
+        },
+        {
+          "orateur": "M. Jean-Didier Berger",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA408578",
+          "ordre": 178,
+          "texte": "La troisième réserve porte sur la portée de la sanction. Il est nécessaire de sanctionner l’auteur, mais je sais que vous avez aussi à cœur de favoriser la réparation auprès des victimes. Or le projet de loi du gouvernement permet aux victimes de percevoir une réparation issue du prélèvement des allocations sociales, en évitant l’insaisissabilité absolue des aides concernées."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 179,
+          "texte": "Quel est le niveau d’insolvabilité réelle ? Donnez des faits ! Êtes-vous ministre ou commentateur chez CNews ?"
+        },
+        {
+          "orateur": "M. Jean-Didier Berger",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA408578",
+          "ordre": 180,
+          "texte": "Le gouvernement soutient le principe de la proposition de loi. Comme vous, nous pensons que nos compatriotes n’en peuvent plus de subir ces exactions et qu’il est absolument nécessaire de les régler rapidement. C’est toute l’utilité du débat que nous avons ce soir. (Applaudissements sur plusieurs bancs du groupe DR.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 181,
+          "texte": "La parole est à M. le rapporteur."
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 182,
+          "texte": "J’entends dans les propos de M. le ministre la confirmation que le projet de loi sera examiné à l’Assemblée nationale avant la fin de la session ordinaire, ce qui est indispensable. Cette promesse nous rassure ; je compte sur le gouvernement pour y donner suite. Je vous prends au mot et ai pris note de vos observations ; en conséquence,…"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 183,
+          "texte": "Quel acteur !"
+        },
+        {
+          "orateur": "M. Corentin Le Fur",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840979",
+          "ordre": 184,
+          "texte": "…je retire la proposition de loi. Nous nous rallierons au texte du gouvernement. (Applaudissements sur les bancs du groupe DR. – Plusieurs députés du groupe LFI-NFP applaudissent également.)"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 185,
+          "texte": "Bravo !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 186,
+          "texte": "Il est donc pris acte du retrait de la proposition de loi par son auteur, en application de l’article 84, alinéa 2, du règlement.\n En conséquence, il n’y a pas lieu de poursuivre la discussion de ce texte."
+        },
+        {
+          "orateur": "M. Pierre Pribetich",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840955",
+          "ordre": 187,
+          "texte": "Et un, et deux, et trois zéro !"
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4242605",
+      "valeurPtsOdj": "4",
+      "titre": "Discussion d’une proposition de loi",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 191,
+          "texte": "L’ordre du jour appelle la discussion de la proposition de loi de M. Éric Pauget et plusieurs de ses collègues instaurant la responsabilité pénale des mineurs à 16 ans et renforçant la responsabilité pénale des parents (nos 2561, 3482)."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4242607",
+      "valeurPtsOdj": "4",
+      "titre": "Présentation",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 193,
+          "texte": "La parole est à M. Éric Pauget, rapporteur de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 194,
+          "texte": "Commencez par la fin : dites pourquoi vous allez retirer le texte !"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur de la commission des lois constitutionnelles, de la législation et de l’administration générale de la République",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 195,
+          "texte": "La délinquance des mineurs constitue un fléau majeur pour notre société. Nos concitoyens constatent au quotidien cette réalité dramatique où les délinquants sont de plus en plus jeunes et de plus en plus violents. (Exclamations sur les bancs du groupe LFI-NFP.) Les mineurs sont impliqués non seulement dans la délinquance sur la voie publique, mais également dans la criminalité organisée ; ils sont employés non seulement comme petites mains des trafics mais aussi, de plus en plus souvent, pour commettre des homicides dans le cadre de règlements de comptes, sur fond de narcotrafic ;…"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 196,
+          "texte": "Pourquoi ne pas instaurer la responsabilité pénale à 6 ans ?"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 197,
+          "texte": "…ils jouent un rôle considérable dans les émeutes qui ravagent désormais, à intervalles réguliers, les villes de notre pays. Cette réalité dramatique, nos concitoyens la voient et la subissent chaque jour. Il faut être totalement déconnecté du terrain pour ne pas la reconnaître – permettez-moi de vous le dire, chers collègues qui siègent à la gauche de cet hémicycle."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 198,
+          "texte": "À la giga-gauche !"
+        },
+        {
+          "orateur": "Mme Karine Lebon",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA774962",
+          "ordre": 199,
+          "texte": "Question déconnexion, vous pouvez parler…"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 200,
+          "texte": "Votre déni en matière de délinquance des mineurs me fait penser à cette belle phrase de Péguy (MM. Pierre Pribetich et Alexis Corbière s’exclament) : « Il faut toujours dire ce que l’on voit ; surtout il faut toujours, ce qui est plus difficile, voir ce que l’on voit. » (Applaudissements sur quelques bancs du groupe DR.) Oui, vous refusez de voir ce que vous voyez, du simple fait que la délinquance des mineurs ne correspond pas à votre grille de lecture idéologique selon laquelle un mineur ne peut être qu’une victime de la société. C’est la définition même du déni de réalité."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 201,
+          "texte": "Il n’y a jamais eu autant de mineurs condamnés ni de mineurs en prison !"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 202,
+          "texte": "Pour tous ceux qui seraient tentés de faire la politique de l’autruche et qui m’ont accusé en commission de dramatiser l’ampleur de cette délinquance, voici quelques données factuelles qui démontrent l’aggravation considérable des infractions commises par les mineurs."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 203,
+          "texte": "M. Sarkozy n’est pas très grand, mais ce n’est pas une raison pour le considérer comme un mineur !"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 204,
+          "texte": "Le nombre de mineurs mis en cause pour meurtre ou pour tentative d’homicide a augmenté de 136 % entre 2016 et 2023."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 205,
+          "texte": "Et ils sont condamnés !"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 206,
+          "texte": "Les mineurs de 13 à 17 ans représentent près de 39 % des mis en cause en matière de vol violent et 37 % des mis en cause pour violences avec arme blanche, alors qu’ils ne représentent que 6 % de la population ; en Île-de-France, près de la moitié des cambriolages violents, dits home-jackings, sont commis par des mineurs. Quant aux émeutes qui ont frappé notre pays, les mineurs y ont, là encore, joué un rôle édifiant. Ils représentaient près de 30 % des personnes placées en garde à vue lors des émeutes de l’été 2023, et une proportion similaire des personnes placées en garde à vue pour les pillages du 17 octobre 2026 qui ont ravagé nos villes."
+        },
+        {
+          "orateur": "Mme Sandrine Rousseau",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795076",
+          "ordre": 207,
+          "texte": "Les propos que vous tenez sur les jeunes sont effarants !"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 208,
+          "texte": "Il faut également garder à l’esprit que les premières victimes de cette violence désinhibée sont bien souvent nos enfants eux-mêmes : le nombre de mineurs mis en cause pour coups et blessures volontaires sur personne de moins de quinze ans a augmenté de 350 % entre 2002 et 2019. À force de vouloir protéger les mineurs délinquants, on a renoncé à protéger nos enfants, victimes de ces mêmes délinquants."
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 209,
+          "texte": "Mais de quoi parlez-vous ?"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 210,
+          "texte": "Le défi sécuritaire et social que représente cette délinquance exige des réponses fortes."
+        },
+        {
+          "orateur": "Mme Ayda Hadizadeh",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA842263",
+          "ordre": 211,
+          "texte": "Quand on n’a qu’un marteau, tout ressemble à un clou !"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 212,
+          "texte": "Comme je l’ai dit en commission, je partage le constat, rappelé par certains d’entre vous, du manque de moyens de la protection judiciaire de la jeunesse, du manque de places dans les établissements qui prennent en charge ces jeunes et du manque de personnels pour les accompagner. Un tel déficit de personnels et de places obère l’exécution et l’efficacité des mesures judiciaires prononcées par les juridictions pour enfants. Il faut donc indéniablement augmenter les moyens de la protection judiciaire de la jeunesse."
+        },
+        {
+          "orateur": "Mme Ayda Hadizadeh",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA842263",
+          "ordre": 213,
+          "texte": "Vous ne les augmentez pas !"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 214,
+          "texte": "Mais l’augmentation des moyens n’est qu’une partie de la solution. L’explosion de la délinquance des mineurs est aussi et surtout le fruit de la défaillance de son traitement judiciaire. En dépit de l’aggravation des infractions, la réponse pénale à la délinquance des mineurs ne cesse de s’affaiblir. Je ne cherche pas à vous abreuver de statistiques,…"
+        },
+        {
+          "orateur": "M. Pierre Pribetich",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840955",
+          "ordre": 215,
+          "texte": "Ah non !"
+        },
+        {
+          "orateur": "M. Alexis Corbière",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 216,
+          "texte": "Il suffit d’écouter CNews !"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 217,
+          "texte": "…mais permettez-moi de vous donner quelques chiffres qui démontrent mon propos. Le nombre des peines d’emprisonnement ferme prononcées par les juridictions pour enfants a baissé de 38 % entre 2017 et 2025. Le taux de réponse pénale, quant à lui, a baissé de 41 % sur la même période, du fait de l’augmentation des décisions de classement ; le nombre d’affaires classées pour absence de discernement du mineur a quasiment doublé entre 2022 et 2025. Enfin, la dérogation à l’excuse de minorité n’est jamais appliquée : seulement 0,24 % des condamnations sont assorties d’une telle décision. Cet affaiblissement de la réponse pénale ne peut que contribuer à enraciner les mineurs dans la délinquance. Il faut donc revoir notre politique pénale des mineurs de fond en comble. Si la présente proposition de loi, présentée dans le cadre d’une niche parlementaire, ne peut être le véhicule d’une telle ambition, elle s’attache à activer des leviers qui peuvent contribuer à rendre la réponse pénale plus efficace."
+        },
+        {
+          "orateur": "Mme Élisa Martin",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA342384",
+          "ordre": 218,
+          "texte": "Un pays qui a peur de ses enfants est un pays mort !"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 219,
+          "texte": "Pour mettre un terme à cette dynamique inquiétante et renforcer l’efficacité de la réponse pénale, le texte promeut trois réformes ciblées et pragmatiques de la justice des mineurs. L’article 1er, malheureusement supprimé en commission, institue la reconnaissance par principe du discernement du mineur âgé d’au moins 16 ans. Il s’agit d’envoyer un message de fermeté aux mineurs concernés : à 16 ans, on doit systématiquement être reconnu comme pénalement responsable. (Exclamations sur les bancs du groupe SOC.)"
+        },
+        {
+          "orateur": "Mme Élisa Martin",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA342384",
+          "ordre": 220,
+          "texte": "C’est une honte !"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 221,
+          "texte": "Sauf cas exceptionnel, la question du discernement ne doit plus se poser à 16 ans : le discernement doit être reconnu par principe, non par simple présomption. Si le juge décide de ne pas retenir ce discernement, il devra motiver sa décision. Je précise, pour lever toute ambiguïté, que cet article ne porte que sur les mineurs âgés d’au moins 16 ans ; il ne modifie aucunement la présomption de non-discernement des moins de 13 ans ni la présomption de discernement des mineurs de 13 à 15 ans. (Exclamations sur plusieurs bancs des groupes LFI-NFP, SOC et EcoS.)\nL’article 2, modifié en commission à mon initiative par un amendement de réécriture générale, vise à élargir la possibilité pour les juges de déroger à l’excuse de minorité, qui se traduit par la diminution de moitié des peines encourues. Si un tel principe est compréhensible pour les mineurs de moins de 16 ans, il me paraît moins légitime pour les mineurs les plus âgés, a fortiori quand ils ont commis, en état de récidive, des crimes et délits particulièrement graves. Je propose donc de permettre au juge de déroger à l’excuse de minorité pour les mineurs âgés d’au moins 16 ans qui ont commis plusieurs crimes et délits d’une particulière gravité. Une telle réforme est nécessaire étant donné que la dérogation à l’excuse de minorité n’est pas appliquée, ce qui alimente un sentiment d’impunité chez les mineurs délinquants."
+        },
+        {
+          "orateur": "Mme Élisa Martin",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA342384",
+          "ordre": 223,
+          "texte": "Dans les faits, l’excuse de minorité n’existe pas !"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 224,
+          "texte": "Enfin, l’article 3 aggrave les peines encourues par les parents lorsqu’ils se sont soustraits à leurs obligations légales et ont ainsi causé la délinquance de l’enfant mineur. Cette mesure s’inscrit dans le prolongement du dispositif créé par la loi Attal du 23 juin 2025 et vise à en renforcer les effets."
+        },
+        {
+          "orateur": "M. Pierre Pribetich",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840955",
+          "ordre": 225,
+          "texte": "Où est M. Attal, d’ailleurs ?"
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 226,
+          "texte": "Entendons-nous bien : il ne s’agit pas de sanctionner un parent de bonne foi qui serait dépassé par son enfant en raison de difficultés matérielles ou sociales. Il va de soi que de tels parents ont plutôt besoin d’un accompagnement social et éducatif. Les parents concernés par cet article sont ceux qui mettent sciemment en danger la santé, la sécurité, la moralité ou l’éducation de leur enfant (Exclamations sur plusieurs bancs des groupes SOC et EcoS) et qui conduisent de ce fait l’enfant mineur à commettre des actes de délinquance.\nEn somme, cette proposition de loi ne constitue pas le grand soir de la politique pénale des mineurs, mais comporte des mesures ciblées et pragmatiques qui peuvent contribuer à endiguer un phénomène qui mine la vie de nos concitoyens. (Applaudissements sur les bancs du groupe DR.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 228,
+          "texte": "La parole est à M. le ministre délégué auprès du ministre de l’intérieur."
+        },
+        {
+          "orateur": "M. Jean-Didier Berger",
+          "fonction": "ministre délégué auprès du ministre de l’intérieur",
+          "role": null,
+          "idActeur": "PA408578",
+          "ordre": 229,
+          "texte": "Je laisse la parole à M. le rapporteur, qui souhaite s’exprimer."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 230,
+          "texte": "Dans ce cas, la parole est à nouveau à M. le rapporteur."
+        },
+        {
+          "orateur": "M. Éric Pauget",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA718784",
+          "ordre": 231,
+          "texte": "Vous l’aurez remarqué, plus de 150 amendements et sous-amendements ont été déposés sur ce texte. (Applaudissements sur quelques bancs des groupes LFI-NFP, SOC et EcoS.) Ils sont l’expression d’une volonté d’obstruction qui s’est déjà manifestée en commission, même si elle n’a pu empêcher l’adoption du texte. Ne souhaitant pas recommencer l’exercice, je retire la proposition de loi."
+        },
+        {
+          "orateur": "M. Pierre Pribetich",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840955",
+          "ordre": 232,
+          "texte": "Courage, fuyons !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 233,
+          "texte": "Il est donc pris acte du retrait de la proposition de loi par son auteur, en application de l’article 84, alinéa 2, du règlement.\n En conséquence, il n’y a pas lieu de poursuivre la discussion de ce texte."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4242649",
+      "valeurPtsOdj": "4",
+      "titre": "Rappels au règlement",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 235,
+          "texte": "La parole est à M. Paul Vannier, pour un rappel au règlement."
+        },
+        {
+          "orateur": "M. Paul Vannier",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795596",
+          "ordre": 236,
+          "texte": "Il se fonde sur l’article 100, relatif à la bonne tenue de nos débats. En voyant les orateurs du groupe Droite républicaine retirer successivement leurs textes, je me pose une question : sommes-nous dans une journée de niche parlementaire ou dans une journée de tournage de capsules vidéo à la tribune de l’Assemblée nationale ? (Applaudissements sur plusieurs bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. Vincent Descoeur",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA330909",
+          "ordre": 237,
+          "texte": "Dans une journée d’obstruction !"
+        },
+        {
+          "orateur": "M. Paul Vannier",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795596",
+          "ordre": 238,
+          "texte": "Des députés se succèdent à la tribune pour déblatérer le fond puant de leur idéologie sans laisser l’Assemblée nationale faire son travail… (Mme la présidente coupe le micro de l’orateur. – Plusieurs députés du groupe LFI-NFP applaudissent ce dernier.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 239,
+          "texte": "Les groupes sont libres de faire ce qu’ils veulent de leurs propres textes."
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 240,
+          "texte": "Nous ne sommes pas encore au Venezuela !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 241,
+          "texte": "La parole est à M. Benjamin Lucas-Lundy, pour un rappel au règlement."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 242,
+          "texte": "Il se fonde sur l’article 100. J’ai la réponse à la question que vient de poser mon collègue : nous sommes dans un meeting anti-pauvres, un meeting contre l’État de droit, un meeting contre les valeurs de la République, un meeting de M. Retailleau, qui recueille 2 % des intentions de vote ! (Mme la présidente coupe le micro de l’orateur. – Ce dernier est applaudi par plusieurs députés du groupe LFI-NFP, dont certains se lèvent.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 243,
+          "texte": "Ce n’est pas un rappel au règlement."
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 244,
+          "texte": "C’est cela qu’on appelle une capsule !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 245,
+          "texte": "Nos débats s’étant accélérés, je me vois obligée de suspendre la séance pour attendre l’arrivée du ministre qui représentera le gouvernement lors de l’examen du texte suivant."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 247,
+          "texte": "La séance est suspendue."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 248,
+          "texte": "(La séance, suspendue à vingt-deux heures quinze, est reprise à vingt-deux heures vingt.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 249,
+          "texte": "La séance est reprise."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4242945",
+      "valeurPtsOdj": "5",
+      "titre": "Discussion d’une proposition de loi",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 253,
+          "texte": "L’ordre du jour appelle la discussion de la proposition de loi visant à lever les contraintes pesant sur le foncier (nos 3332, 3477)."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4242947",
+      "valeurPtsOdj": "5",
+      "titre": "Rappel au règlement",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 255,
+          "texte": "La parole est à M. Benjamin Lucas-Lundy, pour un rappel au règlement."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 256,
+          "texte": "Sur le fondement des articles 61 et 62. Je m’inquiète que le président Wauquiez soit retenu au restaurant (Sourires sur les bancs du groupe EcoS), car nous ne l’avons pas vu depuis tout à l’heure et comme nous connaissons ses pratiques… (Mme la présidente coupe le micro de l’orateur.)"
+        },
+        {
+          "orateur": "Plusieurs députés du groupe DR",
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 257,
+          "texte": "Ce n’est pas un rappel au règlement !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 258,
+          "texte": "C’est pour cela que j’ai coupé le micro."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4242952",
+      "valeurPtsOdj": "5",
+      "titre": "Présentation",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 260,
+          "texte": "La parole est à Mme Emeline Rey-Rinchet, rapporteure de la commission du développement durable et de l’aménagement du territoire."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 261,
+          "texte": "Pourquoi est-ce le ministre du travail qui est au banc ? C’est curieux ! Où est Mme Barbut ?"
+        },
+        {
+          "orateur": "Mme Emeline Rey-Rinchet",
+          "fonction": "rapporteure de la commission du développement durable et de l’aménagement du territoire",
+          "role": null,
+          "idActeur": "PA841377",
+          "ordre": 262,
+          "texte": "La proposition de loi que nous examinons part d’un constat simple : notre pays a besoin de préserver ses sols. Personne ici ne conteste cet impératif environnemental. (« Si, vous ! » sur les bancs du groupe EcoS.) La loi « climat et résilience » de 2021 a fixé l’objectif zéro artificialisation nette (ZAN) en 2050 et celui d’une réduction de moitié du rythme de consommation des espaces naturels, agricoles et forestiers (Enaf) sur la décennie 2021-2031. Cinq ans après son adoption, il est nécessaire de tirer un premier bilan du ZAN. Le dispositif actuel est-il réellement efficace ?"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 263,
+          "texte": "Vraiment, personne ne sait pourquoi Mme Barbut n’est pas là ?"
+        },
+        {
+          "orateur": "Mme Emeline Rey-Rinchet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA841377",
+          "ordre": 264,
+          "texte": "La question mérite d’être posée en s’appuyant sur cinq constats.\nPremièrement, le ZAN est un dispositif particulièrement complexe, voire illisible, pour les collectivités. Depuis 2021, les règles ont été modifiées à plusieurs reprises. La loi « 3DS », la loi « ZAN 2 » de juillet 2023, plusieurs décrets, des circulaires et différentes évolutions jurisprudentielles sont venus corriger ou aménager le dispositif initial."
+        },
+        {
+          "orateur": "Mme Lisa Belluco",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795362",
+          "ordre": 266,
+          "texte": "Qui les a votés ? C’est vous !"
+        },
+        {
+          "orateur": "Mme Emeline Rey-Rinchet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA841377",
+          "ordre": 267,
+          "texte": "Les échéances d’application ont elles-mêmes été reportées à plusieurs reprises.\nNous avons donc progressivement construit un système dans lequel les élus doivent comprendre des règles de comptabilisation complexes, négocier des enveloppes foncières, articuler plusieurs documents de planification et intégrer au fil de l’eau une succession de dérogations parfois difficiles à comprendre et à appliquer sur le terrain.\nLe résultat est préoccupant. L’enquête menée par l’Association des maires de France et des présidents d’intercommunalité (AMF) en 2024 auprès de 4 754 maires montre que plus de 81 % des élus interrogés ne connaissaient pas le décret relatif à la nomenclature des sols artificialisés. Plus de 31 % s’estimaient insuffisamment informés sur le cadre législatif. Ce constat est particulièrement préoccupant pour les petites communes rurales, qui ne disposent pas nécessairement des services techniques et des moyens financiers pour maîtriser une réglementation aussi complexe. Il ne s’agit pas de remettre en cause leur volonté de préserver leur environnement, mais de reconnaître qu’on ne peut pas demander aux collectivités d’appliquer correctement un dispositif qu’elles ont autant de difficultés à comprendre.\nDeuxièmement, le ZAN entre en contradiction avec les ambitions économiques et sociales de notre pays."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 271,
+          "texte": "Quel obscurantisme !"
+        },
+        {
+          "orateur": "Mme Emeline Rey-Rinchet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA841377",
+          "ordre": 272,
+          "texte": "Nous voulons relancer la construction de logements. Le gouvernement affiche un objectif de 2 millions de logements d’ici 2030. Nous voulons réindustrialiser la France, relocaliser notre production et renforcer notre souveraineté économique. Comment atteindre ces objectifs si, dans le même temps, nous raréfions les terrains disponibles pour construire des logements, accueillir des entreprises et développer des activités industrielles ?\nLa production de logements neufs se situe actuellement autour de 300 000 unités par an. Si ce rythme se maintient, nous serons très loin de l’objectif affiché pour 2030. En matière industrielle, France Stratégie estime que l’objectif de porter la part de la valeur ajoutée manufacturière à 12 % du PIB en 2035 pourrait nécessiter entre 23 000 et 30 000 hectares supplémentaires.\nIl ne s’agit évidemment pas de consommer du foncier sans discernement, mais il faut accepter de regarder cette contradiction en face : nous ne pouvons pas demander aux collectivités de construire davantage, de réindustrialiser leurs territoires et de développer leurs infrastructures, tout en réduisant toujours davantage leurs possibilités foncières.\nTroisièmement, le ZAN ne tient pas suffisamment compte de la diversité des territoires. Les réalités d’une métropole, d’une ville moyenne, d’un bassin industriel ou d’une commune rurale ne sont pas les mêmes.\nLe ZAN repose sur une logique de réduction calculée à partir de la consommation foncière passée. Cela peut conduire à des situations paradoxales : les territoires qui ont historiquement beaucoup consommé disposent encore de marges, tandis que certaines communes rurales, qui ont toujours géré leur foncier avec sobriété, se retrouvent avec des possibilités de développement extrêmement limitées."
+        },
+        {
+          "orateur": "Mme Justine Gruet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794058",
+          "ordre": 277,
+          "texte": "Elle a raison !"
+        },
+        {
+          "orateur": "M. Vincent Descoeur",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA330909",
+          "ordre": 278,
+          "texte": "C’est là que le bât blesse !"
+        },
+        {
+          "orateur": "Mme Emeline Rey-Rinchet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA841377",
+          "ordre": 279,
+          "texte": "Les données du Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema) montrent que 30 % des communes ont réalisé 80 % de la consommation d’espaces naturels, agricoles et forestiers entre 2011 et 2025. Cette opposition entre territoires urbains et ruraux mérite d’être prise au sérieux. Nous devons faire confiance aux élus locaux, qui connaissent les besoins de leurs populations et les perspectives de développement de leurs territoires.\nQuatrièmement, le ZAN n’est pas l’instrument de la préservation des terres agricoles et ses conséquences sur l’activité agricole elle-même peuvent être délétères. La protection du foncier agricole est évidemment indispensable, mais elle ne peut pas reposer exclusivement sur le ZAN.\nNous disposons déjà de nombreux outils : les sociétés d’aménagement foncier et d’établissement rural (Safer), les documents d’urbanisme, les zones agricoles protégées, les commissions départementales de préservation des espaces naturels, agricoles et forestiers (CDPENAF) et la compensation collective agricole, qui a été renforcée par la loi d’urgence d’août dernier, qui l’a assortie d’amendes.\nPar ailleurs, le ZAN pourrait produire un effet paradoxal à partir de 2031 : avec le changement de méthode de comptabilisation, les bâtiments agricoles entreront dans le décompte de l’artificialisation. Comment défendre notre souveraineté alimentaire si nous rendons plus difficile la construction des bâtiments nécessaires au développement des exploitations ? Il faut donc distinguer la protection des terres agricoles de la pénalisation des outils indispensables à leur exploitation."
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 283,
+          "texte": "Eh oui !"
+        },
+        {
+          "orateur": "Mme Emeline Rey-Rinchet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA841377",
+          "ordre": 284,
+          "texte": "Cinquièmement, il faut poser la question des friches. Je veux être très claire : la réhabilitation des friches constitue un levier important de sobriété foncière. Elle doit être encouragée, mais ne peut pas devenir une obligation systématique et déconnectée.\nLe Cerema identifie environ 140 000 hectares de friches. Cela ne signifie pas que toutes ces surfaces sont immédiatement disponibles pour accueillir un projet. Il faut regarder leur localisation, leur taille, leur desserte et les contraintes qui peuvent peser sur leur réhabilitation. Un outil de recensement comme Cartofriches ne suffit pas, à lui seul, à établir qu’une friche est effectivement mobilisable pour un projet donné.\nLes coûts sont considérables : la réhabilitation peut représenter plusieurs centaines de milliers d’euros par hectare, auxquels s’ajoutent parfois des dépenses de dépollution très importantes. Les petites communes rencontrent aussi des difficultés qui tiennent à l’ingénierie : elles n’ont pas toujours les compétences techniques nécessaires pour monter ces opérations. Notre priorité devrait donc être de renforcer l’accompagnement financier et technique des collectivités plutôt que de leur imposer des obligations supplémentaires. C’est précisément le sens de notre proposition : maintenir la possibilité de privilégier les friches et la densification, mais redonner aux élus la capacité d’apprécier ce qui est réalisable sur leur territoire.\nJ’en viens à la question de la stabilité juridique, qui a été soulevée par plusieurs défenseurs du dispositif. Nous devons entendre cet argument. Les collectivités qui ont déjà engagé des procédures de révision de leurs documents d’urbanisme ont consacré du temps, de l’argent et des moyens humains à cette mise en conformité.\nMais il faut également regarder la situation dans son ensemble. Depuis 2021, le cadre juridique du ZAN a été modifié à plusieurs reprises. Les échéances ont été reportées deux fois et une nouvelle proposition de report a été adoptée au Sénat dans le cadre de la proposition de loi « Trace », visant à instaurer une trajectoire de réduction de l’artificialisation concertée avec les élus locaux. Les règles, les modalités d’application et le calendrier du dispositif ont donc régulièrement évolué.\nOn avance régulièrement que 87 % des schémas de cohérence territoriale (Scot) intègrent le ZAN, cependant ce chiffre doit être relativisé, car il concerne uniquement les collectivités adhérentes à la Fédération nationale des Scot. À l’échelle de l’ensemble des Scot français qui ne représentent pas 100 % mais 73 % des communes, seuls 27 % sont modifiés en intégrant l’objectif ZAN et opposables. Nous sommes donc loin d’une application achevée et généralisée.\nLa proposition de loi ne consiste pas à laisser les collectivités dans l’incertitude. Au contraire, je vous propose d’accompagner juridiquement la sortie du ZAN.\nL’objectif est double : éviter que les collectivités restent soumises à des objectifs qui seront supprimés par la loi, tout en leur donnant un calendrier sécurisé pour adapter leurs documents.\nEnfin, je veux insister sur un point essentiel : cette proposition de loi ne signifie pas que nous renonçons à la sobriété foncière."
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 293,
+          "texte": "Loin de là !"
+        },
+        {
+          "orateur": "Mme Emeline Rey-Rinchet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA841377",
+          "ordre": 294,
+          "texte": "Elle ne signifie pas que nous souhaitons artificialiser sans limite, ni que nous remettons en cause la nécessité de protéger les espaces naturels et agricoles. Nous refusons de considérer qu’un objectif national uniforme, décliné à travers une succession de contraintes et de dérogations, constitue à lui seul une politique d’aménagement du territoire. C’est la position de Départements de France, qui nous a fait part de sa totale opposition au ZAN.\nLa sobriété foncière doit reposer sur des outils adaptés, sur des moyens financiers et techniques, sur une véritable stratégie de réhabilitation et surtout sur la responsabilité des élus locaux. Notre ambition est finalement assez simple : permettre à la France de protéger ses sols sans renoncer à construire, à produire, à loger et à entreprendre. C’est cet équilibre que nous devons retrouver ; tel est le sens de cette proposition de loi. (Applaudissements sur les bancs du groupe DR.)\nJ’aurais vraiment souhaité que nous examinions cette proposition de loi, mais au vu de l’obstruction de nos collègues de gauche,…"
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 297,
+          "texte": "Quelle honte !"
+        },
+        {
+          "orateur": "Mme Emeline Rey-Rinchet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA841377",
+          "ordre": 298,
+          "texte": "…je retire le texte. (Applaudissements sur les bancs du groupe DR.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 299,
+          "texte": "Il est donc pris acte du retrait de la proposition de loi par son auteure, en application de l’article 84, alinéa 2, du règlement.\n En conséquence, il n’y a pas lieu de poursuivre la discussion de ce texte."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4241796",
+      "valeurPtsOdj": "5",
+      "titre": "Rappel au règlement",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 301,
+          "texte": "La parole est à M. Benjamin Lucas-Lundy, pour un rappel au règlement."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 302,
+          "texte": "Il s’inscrit dans un registre plus sérieux que celui de tout à l’heure, même si je continue la liste des introuvables. Il se fonde sur l’article 56. Nous venons d’évoquer des questions d’écologie, avec le ZAN, et nous n’avons pas entendu Mme Barbut prendre la parole ici depuis des mois."
+        },
+        {
+          "orateur": "M. Lionel Duparay",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA870009",
+          "ordre": 303,
+          "texte": "Mais si, elle était là hier !"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 304,
+          "texte": "C’est pourquoi nous voulions demander au ministre du travail, venu parler d’écologie avant de parler de sujets relevant de sa compétence, s’il avait des nouvelles de Mme Barbut, si elle était toujours membre du gouvernement et si elle servait à quelque chose."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 305,
+          "texte": "Je vous remercie, cher collègue, mais il me semble que le ministre n’est pas habilité à répondre à ce type de questions."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4241804",
+      "valeurPtsOdj": "6",
+      "titre": "Discussion d’une proposition de loi",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 309,
+          "texte": "L’ordre du jour appelle la discussion de la proposition de loi de M. Laurent Wauquiez, dans le texte de la commission, visant à précariser les familles monoparentales (nos 2227, 3479)."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4241806",
+      "valeurPtsOdj": "6",
+      "titre": "Présentation",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 311,
+          "texte": "La parole est à Mme Justine Gruet, rapporteure de la commission des affaires sociales."
+        },
+        {
+          "orateur": "Mme Justine Gruet",
+          "fonction": "rapporteure de la commission des affaires sociales",
+          "role": null,
+          "idActeur": "PA794058",
+          "ordre": 312,
+          "texte": "Nous allons débattre d’une proposition de loi visant à limiter à deux ans le versement du revenu de solidarité active pour les personnes aptes à travailler. En créant le RSA en 2008, le législateur avait pris deux engagements, indissociables et complémentaires : garantir à chacun des moyens convenables d’existence et ramener vers l’emploi ceux qui en sont le plus éloignés. Tout était dit dans cette ambition initiale : il s’agissait de faire de la solidarité un tremplin vers le travail et l’autonomie, et non un mécanisme de compensation durable de la pauvreté.\nPrès de vingt ans plus tard, nous devons pourtant avoir le courage de regarder la réalité en face : ces deux objectifs n’ont pas été atteints et les résultats ne sont pas à la hauteur des enjeux de notre société. Le RSA a été conçu comme un passage ; or il est devenu une situation durable pour la très grande majorité des allocataires. En effet, sept foyers allocataires sur dix perçoivent le RSA depuis au moins deux ans ; la moitié des bénéficiaires le perçoivent depuis au moins cinq ans, et un quart, soit près de 450 000 foyers, depuis plus de dix ans. Le RSA concerne aujourd’hui 1 860 000 foyers, soit, en comptant les conjoints et les enfants, 3,6 millions de personnes.\nPlus de la moitié des allocataires sont des personnes seules, qui perçoivent à ce titre jusqu’à 650 euros par mois."
+        },
+        {
+          "orateur": "Mme Élisa Martin",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA342384",
+          "ordre": 315,
+          "texte": "Oh, c’est beaucoup !"
+        },
+        {
+          "orateur": "Mme Justine Gruet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA794058",
+          "ordre": 316,
+          "texte": "Un tiers sont des familles monoparentales, soit près de 593 000 foyers, dont l’allocation est inférieure à 1 000 euros avec un enfant à charge.\nCes montants peuvent sembler bien faibles pour vivre, mais ils peuvent aussi nourrir un sentiment d’injustice chez nos concitoyens. Un récent sondage OpinionWay conforte l’attachement des Français à la solidarité, tout en soulignant qu’ils attendent que les bénéficiaires fassent du volontariat. Rappelons que les allocataires du RSA sont pour l’essentiel des personnes en âge d’être actives : près de six allocataires sur dix ont entre 25 et 45 ans.\nPlus la durée de bénéfice du dispositif s’allonge, plus le retour à l’emploi devient improbable. La Cour des comptes l’a établi dès 2022 : sept ans après leur entrée dans le dispositif, un tiers seulement des allocataires occupent un emploi et à peine un sur dix occupe un emploi stable.\nJe le dis clairement : ce constat est celui d’un échec collectif compte tenu des objectifs initiaux. Le dispositif mobilise plus de 12 milliards d’euros par an, il fragilise les finances des départements et il ne parvient pas à remettre sur la voie de l’insertion des personnes seules qui, pour beaucoup, ont moins de 45 ans."
+        },
+        {
+          "orateur": "Mme Anna Pic",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794270",
+          "ordre": 320,
+          "texte": "Et alors ?"
+        },
+        {
+          "orateur": "Mme Lisa Belluco",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795362",
+          "ordre": 321,
+          "texte": "Leur retirer leurs moyens de subsistance, ça les remettra sur la bonne voie ?"
+        },
+        {
+          "orateur": "Mme Justine Gruet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA794058",
+          "ordre": 322,
+          "texte": "En 2023, la loi pour le plein emploi a tenté d’apporter des réponses en posant des principes justes : l’inscription de tous à France Travail, un diagnostic préalable complet, un référent unique, un contrat d’engagement définissant des droits et des devoirs et quinze heures d’activité hebdomadaire."
+        },
+        {
+          "orateur": "Mme Anna Pic",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794270",
+          "ordre": 323,
+          "texte": "On l’a déjà entendu vingt fois, ce truc !"
+        },
+        {
+          "orateur": "Mme Justine Gruet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA794058",
+          "ordre": 324,
+          "texte": "Le RN s’était d’ailleurs opposé à cette disposition, qui visait pourtant à favoriser une meilleure insertion et à lutter contre l’assistanat."
+        },
+        {
+          "orateur": "M. Antoine Vermorel",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794118",
+          "ordre": 325,
+          "texte": "Les alliés de l’assistanat !"
+        },
+        {
+          "orateur": "Mme Justine Gruet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA794058",
+          "ordre": 326,
+          "texte": "Où en sommes-nous près de deux ans après son entrée en vigueur ? Selon les chiffres que France Travail nous a transmis, à peine plus d’un allocataire inscrit sur deux a signé un contrat d’engagement. Le contenu des contrats, lorsqu’ils existent, appelle les mêmes réserves : fin 2023, un quart seulement prévoyait un parcours de recherche d’emploi, un sur dix une formation ou un stage et seulement deux sur cent une insertion par l’activité économique.\nLes retours du terrain font également ressortir le poids de l’état de santé des allocataires et des freins périphériques, qui peuvent persister – la mobilité, la garde d’enfants, la séparation, les addictions. Nous versons donc une même allocation à des personnes dont les besoins n’ont parfois rien de commun et qui, trop souvent, ne sont pas en mesure de trouver seules le parcours qui leur correspond.\nPourtant, nous savons ce qui fonctionne. L’évaluation conduite par la direction de l’animation de la recherche, des études et des statistiques (Dares) et l’Institut des politiques publiques le montre : les allocataires ayant bénéficié d’un accompagnement renforcé et précoce ont vu leur taux d’emploi augmenter de près d’un quart en six mois. Cette hausse s’explique aux deux tiers par un recours aux contrats aidés, principalement dans le cadre de l’insertion par l’activité économique.\nNous savons également quand il faut agir. À mesure que le bénéfice du dispositif se prolonge, la probabilité d’en sortir diminue drastiquement : à moins d’un an d’ancienneté, elle est de 45 % ; à six ans, elle n’est plus que de 15 %. Les deux premières années sont donc décisives. Or ce sont précisément celles que nous laissons trop souvent passer, alors qu’elles devraient mobiliser chacun d’entre nous.\nUn point me semble crucial. Il existe aujourd’hui un très large consensus pour reconnaître que le dispositif actuel ne fonctionne pas suffisamment bien : les résultats sont insuffisants, les dépenses augmentent, les départements sont sous pression et les parcours d’insertion ne produisent pas les effets attendus. Pourtant, dès qu’il s’agit d’envisager des évolutions, les positions se figent. Les critiques sont nombreuses, mais la volonté d’agir semble beaucoup plus limitée. C’est consternant."
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 331,
+          "texte": "Consternant, à l’image de cette journée !"
+        },
+        {
+          "orateur": "Mme Justine Gruet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA794058",
+          "ordre": 332,
+          "texte": "Notre responsabilité en tant qu’élus de la nation n’est pas de défendre par principe des postures politiques ou des dispositifs. Elle est de rechercher l’intérêt général et d’apporter des réponses concrètes à nos concitoyens. On peut crier, agiter les bras – comme vous l’avez fait toute la journée –, multiplier les petites phrases et les postures, faire de l’obstruction, mais je crois que les Français, en particulier les plus précaires, ont besoin de solutions.\nLa proposition de loi dont j’ai l’honneur d’être la rapporteure en tire les conséquences. Elle tient en un article et son principe est simple : le versement du RSA ne pourra plus être maintenu au-delà de vingt-quatre mois continus sans qu’une décision soit prise. Il s’agit de la durée nécessaire pour établir un diagnostic, identifier les freins périphériques et commencer un parcours.\nCe principe est assorti de deux garanties nécessaires. La première concerne les personnes reconnues inaptes à exercer une activité professionnelle en raison d’un handicap, d’une affection de longue durée ou d’une incapacité médicalement constatée. Elles conserveront leurs droits : la solidarité nationale ne se négocie pas pour celles et ceux qui ne peuvent pas travailler."
+        },
+        {
+          "orateur": "M. Christophe Bex",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA793772",
+          "ordre": 335,
+          "texte": "Quelle blague, ne parlez pas de solidarité s’il vous plaît !"
+        },
+        {
+          "orateur": "Mme Justine Gruet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA794058",
+          "ordre": 336,
+          "texte": "Le préambule de la Constitution de 1946 nous y oblige et ce texte le respecte.\nLa seconde garantie concerne les personnes engagées volontairement dans un parcours d’insertion et d’accompagnement vers l’emploi. Ce texte ne retire donc rien à celui qui ne peut pas travailler ni à celui qui s’engage dans une démarche d’insertion.\nEn fixant simplement une échéance, nous plaçons l’allocataire devant ses responsabilités et nous invitons les administrations à concentrer tous leurs efforts sur un accompagnement intense pendant les vingt-quatre premiers mois. Nous devons à celles et ceux qui perçoivent le RSA autre chose qu’un versement mensuel : une perspective.\nJe reviendrai, pour conclure, à l’ambition qui avait présidé à la création du RSA. L’idée initiale était profondément généreuse : permettre à des personnes en situation de précarité de retrouver par le travail une place dans la société, leur dignité et leur autonomie. Sur le papier, le scénario était cohérent : il s’agissait de faire de la solidarité un levier pour retrouver le chemin de l’emploi et sortir durablement de la pauvreté.\nForce est cependant de constater que, dans les faits, le taux de retour à l’emploi n’est pas à la hauteur des ambitions initiales et que la pauvreté n’a cessé de progresser. Nous devons donc avoir le courage de nous interroger sur l’organisation même de notre modèle. Peut-être est-il temps de distinguer plus clairement ces deux objectifs, alors qu’ils sont complémentaires et qu’ils n’appellent pas nécessairement les mêmes réponses : l’accompagnement vers l’emploi et la protection contre la pauvreté.\nLe retour à l’emploi ne gagnerait-il pas à relever davantage des départements ? Ce sont des acteurs de proximité qui connaissent leur territoire, leurs bassins d’emploi, leurs entreprises et leurs spécificités. Nous pourrions même envisager de renforcer leurs prérogatives et leurs moyens pour leur permettre d’assurer pleinement cette mission d’insertion.\nDans le même temps, la protection contre la pauvreté ne relève-t-elle pas d’abord de la responsabilité de l’État ? Les départements assument des charges considérables et nous leur transférons trop souvent de nouvelles responsabilités sans leur donner les moyens correspondants.\nCette réflexion mérite d’être ouverte. Elle ne remet pas en cause notre solidarité, bien au contraire. Elle vise à la rendre plus efficace, plus juste et mieux adaptée aux réalités de chacun. En effet, la dignité ne consiste pas seulement à disposer d’un revenu minimum pour vivre, mais également à pouvoir envisager un avenir, à retrouver une place dans la société et à construire son autonomie.\nProtéger les plus fragiles est une nécessité. Leur donner les moyens de sortir durablement de la pauvreté est un devoir. C’est l’ambition qui avait présidé à la création du RSA et c’est celle que nous devons désormais retrouver, en acceptant de faire évoluer un dispositif qui n’a pas tenu toutes ses promesses."
+        },
+        {
+          "orateur": "Mme Léa Balage El Mariky",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841701",
+          "ordre": 345,
+          "texte": "C’est vous qui n’en tenez aucune, de promesse !"
+        },
+        {
+          "orateur": "Mme Justine Gruet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA794058",
+          "ordre": 346,
+          "texte": "C’est le sens de cette proposition de loi, parce que la solidarité ne doit jamais être une promesse sans lendemain. (Applaudissements sur les bancs du groupe DR.)"
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 347,
+          "texte": "Excellent !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 348,
+          "texte": "La parole est à M. le ministre du travail et des solidarités."
+        },
+        {
+          "orateur": "Mme Léa Balage El Mariky",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841701",
+          "ordre": 349,
+          "texte": "Au moins il ne sera pas venu pour rien !"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 350,
+          "texte": "Avez-vous des nouvelles de Mme Barbut ?"
+        },
+        {
+          "orateur": "Mme Élisa Martin",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA342384",
+          "ordre": 351,
+          "texte": "J’ai une photo, si vous voulez, pour la reconnaître !"
+        },
+        {
+          "orateur": "M. Jean-Pierre Farandou",
+          "fonction": "ministre du travail et des solidarités",
+          "role": null,
+          "idActeur": "PA873624",
+          "ordre": 352,
+          "texte": "Nous terminons la journée consacrée à la niche parlementaire du groupe Droite républicaine par l’examen d’une proposition de loi visant, dans sa rédaction initiale, à limiter à deux ans le versement du revenu de solidarité active – avec des dérogations possibles pour les personnes inaptes à travailler ou engagées dans un parcours d’insertion vers l’emploi.\nCette initiative parlementaire pose sur le fond une question essentielle : comment concilier l’exigence de solidarité avec l’objectif de retour à l’emploi ? Comment s’assurer que ces deux objectifs assignés au RSA sont bien remplis ?\nLe RSA est un filet de sécurité face aux imprévus de la vie et aux parcours parfois compliqués de nos compatriotes : il leur garantit des ressources minimales. Mais le RSA doit également être un levier d’accompagnement vers l’emploi, car le travail reste le meilleur moyen de sortir durablement de la précarité.\nLes nombreuses initiatives et débats concernant les prestations sociales traduisent les fortes attentes et la lucidité des Français à l’égard de ces dernières. Le dernier rapport du Secours catholique l’a bien montré : 82 % des Français jugent les minima sociaux indispensables, mais 63 % estiment qu’ils n’incitent pas à l’activité. (Bruit de conversations sur les bancs des groupes LFI-NFP, SOC et EcoS.)\nDerrière ces chiffres, se trouve une double conviction que je partage : notre système de solidarité est précieux, il incarne la promesse républicaine et la fraternité de notre devise, et nous devons le protéger ; le plus protecteur reste ce qui permet le retour au travail, car je crois profondément à la valeur travail,…"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 357,
+          "texte": "Ce n’est pas une valeur !"
+        },
+        {
+          "orateur": "M. Jean-Pierre Farandou",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA873624",
+          "ordre": 358,
+          "texte": "…parce qu’il procure un revenu, mais également parce qu’il offre une place dans la société, permet de se sentir utile et constitue un puissant levier de réalisation personnelle.\nLa conclusion est claire : le RSA doit garantir un minimum de ressources tout en favorisant le retour à l’emploi. Le RSA est une protection essentielle qui s’inscrit dans le principe de solidarité nationale consacré par le préambule de la Constitution de 1946. Il n’a jamais été exclusivement pensé comme une prestation de subsistance. Dès sa création, il avait une ambition complémentaire : faire en sorte que la reprise d’une activité professionnelle soit toujours financièrement avantageuse et que chacun puisse retrouver le chemin de l’emploi. Aucun filet de sécurité n’a vocation à devenir une situation durable voire permanente.\nCela étant posé, il faut aussi regarder la réalité des situations des bénéficiaires du RSA. Ces derniers rencontrent des obstacles que la seule suppression de l’allocation ne fera pas disparaître. Je refuse d’opposer ceux qui travaillent à ceux qui bénéficient de la solidarité nationale. Personne ne vit confortablement avec le RSA. Beaucoup de ses bénéficiaires ont déjà travaillé et aspirent à retrouver un emploi, et plus d’un quart des foyers qui perçoivent cette prestation exercent en fait une activité. C’est dans cet esprit que nous avons fait le choix, dans le cadre du budget pour 2027, d’indexer sur l’inflation les trois principaux minima sociaux, dont le RSA. Malgré les contraintes budgétaires, nous avons choisi de protéger les ménages les plus modestes."
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 361,
+          "texte": "Le gouvernement qui parle des plus modestes après dix ans de macronisme, c’est fort de café !"
+        },
+        {
+          "orateur": "M. Jean-Pierre Farandou",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA873624",
+          "ordre": 362,
+          "texte": "Une précision importante : celui qui respecte les règles doit être protégé ; celui qui fraude doit être contrôlé et sanctionné. La contrepartie de la solidarité, c’est le respect des règles qui la régissent."
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 363,
+          "texte": "Macron, c’est 1,2 million de pauvres en plus !"
+        },
+        {
+          "orateur": "M. Jean-Pierre Farandou",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA873624",
+          "ordre": 364,
+          "texte": "C’est le sens de la loi du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales, que j’ai défendue ici même. Cette loi renforce les moyens de contrôle et les échanges d’informations et supprime, par exemple, la dérogation à la recherche d’emploi pour les micro-entrepreneurs bénéficiaires du RSA depuis plus de quatre ans."
+        },
+        {
+          "orateur": "M. Antoine Léaument",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795746",
+          "ordre": 365,
+          "texte": "Qu’avez-vous mangé, monsieur Wauquiez ?"
+        },
+        {
+          "orateur": "M. Jean-Pierre Farandou",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA873624",
+          "ordre": 366,
+          "texte": "La meilleure prise en compte des revenus dissimulés, y compris ceux issus d’activités illicites, s’est aussi imposée comme une priorité. La rédaction des textes d’application est sur le point d’être achevée et ils seront publiés d’ici à la fin de l’année."
+        },
+        {
+          "orateur": "M. Antoine Léaument",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795746",
+          "ordre": 367,
+          "texte": "Mettez fin à ce supplice !"
+        },
+        {
+          "orateur": "M. Jean-Pierre Farandou",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA873624",
+          "ordre": 368,
+          "texte": "Pour mieux accompagner les allocataires du RSA vers l’emploi, la loi pour le plein emploi a fixé un nouveau cap dont nous devons maintenant mesurer les résultats. Depuis le 1er janvier 2025, le RSA repose sur une logique de droits et de devoirs renforcée. Les bénéficiaires sont inscrits à France Travail…"
+        },
+        {
+          "orateur": "M. Antoine Léaument",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795746",
+          "ordre": 369,
+          "texte": "France Chômage !"
+        },
+        {
+          "orateur": "M. Jean-Pierre Farandou",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA873624",
+          "ordre": 370,
+          "texte": "…et doivent signer un contrat d’engagement qui définit un parcours vers l’emploi."
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 371,
+          "texte": "Ça, c’est une honte !"
+        },
+        {
+          "orateur": "M. Jean-Pierre Farandou",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA873624",
+          "ordre": 372,
+          "texte": "Ce contrat prévoit des activités adaptées à leur situation, avec une durée de référence de quinze heures par semaine, modulable selon les difficultés rencontrées."
+        },
+        {
+          "orateur": "M. Antoine Léaument",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795746",
+          "ordre": 373,
+          "texte": "Vous êtes de droite !"
+        },
+        {
+          "orateur": "M. Jean-Pierre Farandou",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA873624",
+          "ordre": 374,
+          "texte": "Je suis attaché à cette exigence de responsabilité réciproque. France Travail et les départements proposent un accompagnement renforcé. En contrepartie, les bénéficiaires doivent respecter les engagements qu’ils ont pris. Il existe déjà un dispositif de sanction en cas de manquement à ces obligations. Lorsque celui-ci n’est pas justifié par un motif légitime, le versement du RSA peut être réduit, voire suspendu.\nMa priorité est de mettre en œuvre pleinement cette réforme plutôt que de modifier à nouveau les règles avant d’en avoir tiré tous les enseignements. Les premières évaluations de l’expérimentation qui porte sur les années 2023 et 2024 montrent les effets positifs de l’accompagnement renforcé. Pour les bénéficiaires du RSA ayant participé à l’expérimentation, la présence en emploi augmente de 25 % un an après leur entrée dans le dispositif, par rapport à celle d’allocataires présentant les mêmes caractéristiques, mais qui n’auraient pas bénéficié de cet accompagnement rénové. Les résultats de la généralisation engagée en 2025 doivent encore être évalués pour perfectionner le dispositif. Toute réforme est perfectible et met un peu de temps à atteindre son rythme de croisière.\nModifier à nouveau les règles sans même avoir tiré les enseignements d’une réforme récente risquerait de complexifier le dispositif sans en améliorer l’efficacité. Je comprends l’intention des auteurs de la proposition de loi :…"
+        },
+        {
+          "orateur": "M. Antoine Léaument",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795746",
+          "ordre": 377,
+          "texte": "Pas nous !"
+        },
+        {
+          "orateur": "M. Jean-Pierre Farandou",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA873624",
+          "ordre": 378,
+          "texte": "…éviter qu’une personne reste durablement au RSA sans perspective de retour à l’emploi. C’est une préoccupation légitime et je la partage. Mais si nous sommes d’accord concernant cet objectif, nos approches diffèrent sur les moyens de l’atteindre. Je citerai deux raisons."
+        },
+        {
+          "orateur": "Mme Anaïs Belouassa-Cherifi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841657",
+          "ordre": 379,
+          "texte": "Plus personne ne vous croit !"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 380,
+          "texte": "C’est la haine des pauvres !"
+        },
+        {
+          "orateur": "M. Jean-Pierre Farandou",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA873624",
+          "ordre": 381,
+          "texte": "La première difficulté tient aux exceptions prévues par le texte initial. La proposition distingue les personnes inaptes au travail de celles engagées dans un parcours d’insertion. L’inaptitude au travail est une notion délicate à apprécier. Une personne peut être capable d’exercer certaines activités sans pouvoir immédiatement occuper un emploi. Les problèmes de santé ou de handicap appellent des réponses adaptées et non pas une distinction rigide. Quant à l’engagement dans un parcours d’insertion, c’est précisément ce que prévoit déjà la loi pour le plein emploi pour les bénéficiaires du RSA.\nLa seconde difficulté, peut-être plus fondamentale encore, tient aux conséquences d’une interruption du versement du RSA. Au-delà des interrogations que soulève une telle mesure au regard du principe constitutionnel de garantie d’un revenu minimum d’existence, elle pose une question très concrète. Prenons le cas d’une personne qui respecte son contrat d’engagement, suit une formation, recherche activement un emploi, mais qui ne parvient pas à retrouver une activité au bout de deux ans. Faut-il lui retirer son dernier moyen de subsistance ? Je ne crois pas que l’on puisse accélérer le retour à l’emploi en aggravant la précarité de celles et ceux qui rencontrent déjà le plus de difficultés, dès lors qu’ils démontrent les efforts nécessaires pour retrouver un emploi.\nNotre objectif commun doit être de permettre au plus grand nombre de bénéficiaires du RSA de sortir de ce RSA par le travail."
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 384,
+          "texte": "Ce n’est pas ce que vous avez fait au gouvernement !"
+        },
+        {
+          "orateur": "M. Jean-Pierre Farandou",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA873624",
+          "ordre": 385,
+          "texte": "Cela demande un accompagnement exigeant, des engagements respectés et une action résolue contre la fraude. Je crois à une solidarité qui protège sans pour autant installer durablement les bénéficiaires dans l’inactivité, à une solidarité qui responsabilise sans abandonner ceux qui rencontrent des difficultés réelles et qu’ils ont du mal à surmonter. Au fond, la solidarité au travail, c’est tout le sens de mon ministère et je crois que le RSA et ses prolongements vers la recherche de l’emploi concrétisent pleinement les missions de ce ministère. (Applaudissements sur les bancs du groupe DR.)"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 386,
+          "texte": "Et applaudissements nourris sur les bancs du groupe EPR ! Il est le seul macroniste dans l’hémicycle !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 387,
+          "texte": "Souhaitez-vous faire un rappel au règlement, madame Panot ?"
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 388,
+          "texte": "Je demande une suspension de séance."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 390,
+          "texte": "Elle est de droit. La séance est suspendue pour deux minutes."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 391,
+          "texte": "(La séance, suspendue à vingt-deux heures cinquante, est reprise à vingt-deux heures cinquante-deux.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 392,
+          "texte": "La séance est reprise.\nLa parole est à M. Pierre Pribetich."
+        },
+        {
+          "orateur": "M. Pierre Pribetich",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840955",
+          "ordre": 394,
+          "texte": "En application de l’article 58, alinéa 5, du règlement, je demande, à titre personnel, une suspension de séance. (Applaudissements sur les bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 395,
+          "texte": "Voilà un démocrate !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 396,
+          "texte": "Je mets aux voix la demande de suspension de séance."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 397,
+          "texte": "(Le vote à main levée n’ayant pas été concluant, il est procédé à un scrutin public.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 398,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        77\n        Nombre de suffrages exprimés                77\n        Majorité absolue                        39\n                Pour l’adoption                40\n                Contre                37",
+          "scrutinDetecte": {
+            "ordre": 398,
+            "votants": 77,
+            "exprimes": 77,
+            "majoriteAbsolue": 39,
+            "pour": 40,
+            "contre": 37,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 399,
+          "texte": "(La demande de suspension de séance est adoptée.)\n (Vifs applaudissements sur les bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 401,
+          "texte": "La séance est suspendue pour deux minutes."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 402,
+          "texte": "(La séance, suspendue à vingt-deux heures cinquante-quatre, est reprise à vingt-deux heures cinquante-six.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 403,
+          "texte": "La séance est reprise.\nDemandez-vous la parole pour faire un rappel au règlement, monsieur Pribetich ?"
+        },
+        {
+          "orateur": "M. Pierre Pribetich",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840955",
+          "ordre": 405,
+          "texte": "Ayant reçu la délégation de l’ensemble du groupe Socialistes et apparentés, je demande une suspension de séance. (Vifs applaudissements sur les bancs des groupes SOC, LFI-NFP et EcoS.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 407,
+          "texte": "La séance est suspendue pour deux minutes."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 408,
+          "texte": "(La séance, suspendue à vingt-deux heures cinquante-huit, est reprise à vingt-trois heures.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 409,
+          "texte": "La séance est reprise.\nLa parole est à M. Antoine Léaument. (Applaudissements sur les bancs du groupe LFI-NFP.) Est-ce pour un rappel au règlement ?"
+        },
+        {
+          "orateur": "M. Antoine Léaument",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795746",
+          "ordre": 411,
+          "texte": "Tout à l’heure, lorsque nous avons voté une suspension de séance, nous étions majoritaires à nous tout seuls. Je souhaite donc demander une nouvelle suspension de séance, si possible, pour vous permettre (L’orateur s’adresse aux députés du groupe DR) de rattraper le collègue qui est parti fâché. (Rires sur les bancs du groupe LFI-NFP.) Sinon, vous allez perdre le vote avec un écart trop important. Il s’appelle Jean-Luc, je crois ; comme Jean-Luc est parti, nous ne souhaitons pas…"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 412,
+          "texte": "Monsieur Léaument, je ne suis pas sûre d’avoir compris. Que voulez-vous ?"
+        },
+        {
+          "orateur": "M. Antoine Léaument",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795746",
+          "ordre": 413,
+          "texte": "Comme nos collègues commencent à être très minoritaires alors qu’il s’agit de leur niche, je souhaite que nous votions une suspension pour leur permettre d’aller chercher leur collègue afin d’être moins minoritaires. (Applaudissements et exclamations sur les bancs des groupes LFI-NFP et EcoS.)"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 414,
+          "texte": "Voilà quelqu’un de constructif !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 415,
+          "texte": "Je mets aux voix la demande de suspension de séance formulée par M. Léaument."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 416,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "Un député du groupe LFI-NFP",
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 417,
+          "texte": "Il est revenu ! (Rires.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 418,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        79\n        Nombre de suffrages exprimés                79\n        Majorité absolue                        40\n                Pour l’adoption                46\n                Contre                33",
+          "scrutinDetecte": {
+            "ordre": 418,
+            "votants": 79,
+            "exprimes": 79,
+            "majoriteAbsolue": 40,
+            "pour": 46,
+            "contre": 33,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 419,
+          "texte": "(La demande de suspension est adoptée.)\n (Rires et applaudissements sur les bancs du groupe LFI-NFP. – Mme Sandrine Rousseau applaudit également.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 421,
+          "texte": "La séance est suspendue pour deux minutes."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 422,
+          "texte": "(La séance, suspendue à vingt-trois heures, est reprise à vingt-trois heures deux.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 423,
+          "texte": "La séance est reprise."
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10173,
+          "id": "VTANR5L17V10173",
+          "sort": "adopté",
+          "titreVote": "la demande de suspension de séance formulée par M. Pribetich en application de l'article 58 du Règlement de l'Assemblée nationale (proposition de loi visant à limiter à deux ans le versement du RSA pour les personnes aptes à travailler) (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 77,
+          "exprimes": 77,
+          "pour": 40,
+          "contre": 37,
+          "abstention": 0,
+          "ordre": 398
+        },
+        {
+          "numero": 10174,
+          "id": "VTANR5L17V10174",
+          "sort": "adopté",
+          "titreVote": "la demande de suspension de séance formulée par M. Léaument en application de l'article 58 du Règlement de l'Assemblée nationale (proposition de loi visant à limiter à deux ans le versement du RSA pour les personnes aptes à travailler) (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 79,
+          "exprimes": 79,
+          "pour": 46,
+          "contre": 33,
+          "abstention": 0,
+          "ordre": 418
+        }
+      ]
+    },
+    {
+      "idSyceron": "4242360",
+      "valeurPtsOdj": "6",
+      "titre": "Rappel au règlement",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 425,
+          "texte": "La parole est à M. Iñaki Echaniz, pour un rappel au règlement."
+        },
+        {
+          "orateur": "M. Iñaki Echaniz",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794854",
+          "ordre": 426,
+          "texte": "Il se fonde sur l’article 100, relatif à la bonne tenue des débats, et sur l’article concernant l’organisation des journées réservées."
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 427,
+          "texte": "Elles sont mortes ! Il faut en faire l’acte de décès."
+        },
+        {
+          "orateur": "M. Iñaki Echaniz",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794854",
+          "ordre": 428,
+          "texte": "J’ai une question pour vous, madame la présidente : est-il normal que le groupe concerné par cette journée réservée soit minoritaire vis-à-vis des autres groupes d’opposition ? (MM. Paul Vannier, Pierre-Yves Cadalen et Benjamin Lucas-Lundy applaudissent.) On constate, au fur et à mesure des votes, que le groupe LR est moins nombreux que les groupes… (Mme la présidente coupe le micro de l’orateur.)"
+        },
+        {
+          "orateur": "M. Benjamin Lucas-Lundy",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795636",
+          "ordre": 429,
+          "texte": "Il y a une soirée chez Lisnard, ou quoi ?"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 430,
+          "texte": "Merci, monsieur Echaniz.\n La parole est à Mme la rapporteure."
+        },
+        {
+          "orateur": "Mme Justine Gruet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA794058",
+          "ordre": 431,
+          "texte": "Pensez-vous qu’il soit acceptable que des députés de la nation aient cette attitude, mes chers collègues ? (« Oui ! », rires et exclamations sur les bancs du groupe LFI-NFP. – M. Louis Boyard applaudit.) Débattons du fond ! Déjà, en commission, vous nous avez interdit…. Vous hurliez dans tous les sens pour que nous ne puissions pas nous exprimer. (Les exclamations s’intensifient.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 432,
+          "texte": "S’il vous plaît, chut !"
+        },
+        {
+          "orateur": "Mme Justine Gruet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA794058",
+          "ordre": 433,
+          "texte": "Voter une suspension de séance, à moins que ce ne soit voter pour un droit à la paresse, chose qu’ a priori vous adorez… (Vives exclamations sur les bancs du groupe LFI-NFP, lesquelles couvrent la voix de l’oratrice.) Nous aimerions au moins pouvoir continuer à débattre, mes chers collègues."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 434,
+          "texte": "Chut, s’il vous plaît ! Madame la rapporteure, continuez."
+        },
+        {
+          "orateur": "Mme Justine Gruet",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA794058",
+          "ordre": 435,
+          "texte": "Monsieur Pribetich, vous avez dit que vous aviez un texte. Je propose que vous nous le présentiez pour que nous puissions connaître votre avis sur cette proposition de loi. Allons-y, enchaînons. (Mme Emeline Rey-Rinchet applaudit.)"
+        },
+        {
+          "orateur": "Mme Sabrina Sebaihi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795808",
+          "ordre": 436,
+          "texte": "C’était sur le texte d’avant !"
+        },
+        {
+          "orateur": "M. Pierre Pribetich",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840955",
+          "ordre": 437,
+          "texte": "C’était sur le ZAN !"
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4242555",
+      "valeurPtsOdj": "6",
+      "titre": "Présentation (suite)",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 439,
+          "texte": "La parole est à M. Louis Boyard."
+        },
+        {
+          "orateur": "M. Louis Boyard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795318",
+          "ordre": 440,
+          "texte": "Je demande une suspension à titre individuel sur le fondement de l’article 58, alinéa 5. J’ai besoin de revisionner les bandes vidéo de la proposition de réforme des retraites que nous avions défendue dans notre niche. (Applaudissements sur quelques bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 441,
+          "texte": "Ce sera le dernier vote sur une suspension de séance.\n Je mets aux voix la demande de suspension de séance formulée par M. Boyard."
+        },
+        {
+          "orateur": "M. Vincent Descoeur",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA330909",
+          "ordre": 442,
+          "texte": "J’espère que le public apprécie le cirque !"
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 443,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 444,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        76\n        Nombre de suffrages exprimés                76\n        Majorité absolue                        39\n                Pour l’adoption                45\n                Contre                31",
+          "scrutinDetecte": {
+            "ordre": 444,
+            "votants": 76,
+            "exprimes": 76,
+            "majoriteAbsolue": 39,
+            "pour": 45,
+            "contre": 31,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 445,
+          "texte": "(La demande de suspension de séance est adoptée.)\n (Applaudissements sur les bancs du groupe LFI-NFP et sur quelques bancs du groupe EcoS.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 447,
+          "texte": "La séance est suspendue pour deux minutes."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 448,
+          "texte": "(La séance, suspendue à vingt-trois heures six, est reprise à vingt-trois heures huit.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 449,
+          "texte": "La séance est reprise."
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10175,
+          "id": "VTANR5L17V10175",
+          "sort": "adopté",
+          "titreVote": "la demande de suspension de séance formulée par M. Boyard en application de l'article 58 du Règlement de l'Assemblée nationale (proposition de loi visant à limiter à deux ans le versement du RSA pour les personnes aptes à travailler) (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 76,
+          "exprimes": 76,
+          "pour": 45,
+          "contre": 31,
+          "abstention": 0,
+          "ordre": 444
+        }
+      ]
+    },
+    {
+      "idSyceron": "4242386",
+      "valeurPtsOdj": "6",
+      "titre": "Discussion générale",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 451,
+          "texte": "Dans la discussion générale, la parole est à Mme Sylvie Bonnet."
+        },
+        {
+          "orateur": "M. Louis Boyard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795318",
+          "ordre": 452,
+          "texte": "Qui imagine le général de Gaulle n’avoir que la moitié de son groupe ?"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet (DR)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 453,
+          "texte": "Il y a une question que nous devons avoir le courage de poser dans cet hémicycle : dans notre pays, voulons-nous encore faire du travail la première voie de la promotion sociale ? (Exclamations sur les bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 454,
+          "texte": "Vous ne travaillez pas beaucoup, ce soir, dans votre groupe !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 455,
+          "texte": "Pour nous, députés de la Droite républicaine, la réponse est sans ambiguïté. Nous croyons à une France qui récompense l’effort,…"
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 456,
+          "texte": "Mais où sont les députés LR ?"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 457,
+          "texte": "…qui reconnaît le mérite, qui protège ceux qui ne peuvent pas travailler, mais qui exige de ceux qui le peuvent qu’ils prennent leur part de l’effort collectif."
+        },
+        {
+          "orateur": "M. Louis Boyard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795318",
+          "ordre": 458,
+          "texte": "Vous parlez des députés LR ?"
+        },
+        {
+          "orateur": "Mme Sabrina Sebaihi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795808",
+          "ordre": 459,
+          "texte": "C’est ça, votre France ?"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 460,
+          "texte": "Nous croyons à la solidarité, mais nous refusons l’assistanat (Exclamations sur les bancs du groupe LFI-NFP) et nous refusons que, par facilité idéologique, certains entretiennent la confusion entre les deux."
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 461,
+          "texte": "Comme les députés qui ne siègent pas !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 462,
+          "texte": "C’est tout le sens de la proposition de loi de Laurent Wauquiez, dont je tiens à saluer l’engagement (« Oh ! » et rires sur les bancs du groupe LFI-NFP. –  Applaudissements sur plusieurs bancs du groupe DR),…"
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 463,
+          "texte": "Et les factures !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 464,
+          "texte": "…comme je salue le travail de notre rapporteure Justine Gruet. (Brouhaha.)\nS’il vous plaît, madame la présidente, on ne s’entend plus ! (Exclamations renouvelées sur les bancs du groupe LFI-NFP.) Lorsque le RSA a été créé, son ambition était claire : protéger les Français confrontés aux accidents de la vie et leur permettre de retrouver le chemin de l’emploi."
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 466,
+          "texte": "Et de l’hémicycle !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 467,
+          "texte": "Près de vingt ans plus tard, où en sommes-nous ? Le RSA concerne près de 1,9 million de foyers et représente une dépense de plus de 12 milliards d’euros par an. (Mêmes mouvements.) La moitié des foyers allocataires en bénéficie depuis au moins cinq ans. Près de 450 000 foyers en bénéficient depuis plus de dix ans. Dix ans, mes chers collègues ! Peut-on encore parler d’une politique d’insertion lorsque des centaines de milliers de personnes restent aussi longtemps dans le dispositif ?"
+        },
+        {
+          "orateur": "M. Antoine Vermorel",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794118",
+          "ordre": 468,
+          "texte": "Eh oui ! C’est le RSA intergénérationnel !"
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 469,
+          "texte": "C’est comme les députés LR !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 470,
+          "texte": "Sept ans après leur entrée dans le RSA, seuls 11 % des allocataires occupent un emploi stable. Ce qui devait être un dispositif de transition est devenu pour beaucoup une situation permanente. Ce n’est pas une réussite sociale, c’est un échec politique. (Vives exclamations sur les bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 471,
+          "texte": "S’il vous plaît !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 472,
+          "texte": "Face à cet échec, que nous propose la gauche ? De ne surtout rien changer."
+        },
+        {
+          "orateur": "M. Louis Boyard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795318",
+          "ordre": 473,
+          "texte": "Et de siéger dans l’hémicycle !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 474,
+          "texte": "En commission, vous avez supprimé notre dispositif (Applaudissements et exclamations sur les bancs du groupe LFI-NFP. –  M. Benjamin Lucas-Lundy applaudit également), ajouté trois demandes de rapport et, comble du ridicule, renommé notre proposition de loi en prétendant qu’elle visait en priorité les familles monoparentales."
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 475,
+          "texte": "C’est vrai !"
+        },
+        {
+          "orateur": "M. Antoine Vermorel",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794118",
+          "ordre": 476,
+          "texte": "C’est faux !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 477,
+          "texte": "Vous avez préféré caricaturer notre texte plutôt que débattre de son contenu. (Nouvelles exclamations sur les bancs du groupe LFI-NFP.) Trois rapports, une provocation et aucune solution : voilà votre contribution à la lutte contre la précarité."
+        },
+        {
+          "orateur": "M. Antoine Vermorel",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794118",
+          "ordre": 478,
+          "texte": "Très bien !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 479,
+          "texte": "Revenons-en aux faits : nous proposons de limiter à vingt-quatre mois consécutifs le versement du RSA,…"
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 480,
+          "texte": "C’est une idée de M. Wauquiez !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 481,
+          "texte": "S’il vous plaît ! Il y a trop de bruit, stop !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 482,
+          "texte": "…avec des possibilités de prolongement pour les personnes reconnues inaptes au travail (Exclamations sur les bancs du groupe LFI-NFP), notamment en raison d’une maladie ou d’un handicap, ainsi que pour celles engagées dans un parcours d’insertion ou d’accompagnement vers l’emploi."
+        },
+        {
+          "orateur": "Mme Sabrina Sebaihi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795808",
+          "ordre": 483,
+          "texte": "Le dîner des sommets, c’est vingt-trois années de RSA pour une seule personne !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 484,
+          "texte": "Nous faisons donc une distinction parfaitement légitime entre ceux qui ne peuvent pas travailler,…"
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 485,
+          "texte": "Comme vous ce soir !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 486,
+          "texte": "…ceux qui rencontrent de réelles difficultés pour retrouver un emploi et ceux qui refusent de s’engager dans une démarche de réinsertion. Nous devons également prendre en compte les difficultés de garde d’enfants, de mobilité, de logement ou encore de formation. Mais reconnaître ces difficultés ne signifie pas renoncer à toute exigence.\nLa responsabilité est d’ailleurs partagée. Comment accepter que près de 280 000 bénéficiaires du RSA soient encore en attente d’un premier entretien d’orientation auprès de France Travail ? Nous devons être exigeants envers les bénéficiaires, mais aussi envers les administrations chargées de leur accompagnement. La solidarité nationale crée des droits. Elle impose aussi des devoirs. Cela vaut autant pour celui qui reçoit que pour l’État qui accompagne.\nJe veux également que nous pensions à ces millions de Français dont on parle trop peu dans cet hémicycle."
+        },
+        {
+          "orateur": "M. Paul Vannier",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795596",
+          "ordre": 489,
+          "texte": "À cause de vous !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 490,
+          "texte": "Ces Français qui se lèvent tôt, qui travaillent parfois dans des conditions difficiles, qui prennent leur voiture tous les matins, qui paient leurs impôts et leurs cotisations (Exclamations sur les bancs du groupe LFI-NFP) et qui, malgré tous leurs efforts, peinent à boucler leurs fins de mois. (Mme Mathilde Panot s’exclame.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 491,
+          "texte": "Stop !"
+        },
+        {
+          "orateur": "M. Antoine Vermorel",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794118",
+          "ordre": 492,
+          "texte": "C’est vrai !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 493,
+          "texte": "Ces Français ne demandent pas de privilèges. (Nouvelles exclamations sur les bancs du groupe LFI-NFP.) Ils demandent simplement que leur travail soit reconnu et récompensé. (Mêmes mouvements.)"
+        },
+        {
+          "orateur": "M. Antoine Vermorel",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794118",
+          "ordre": 494,
+          "texte": "Bravo !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 495,
+          "texte": "À force de parler exclusivement de redistribution, certains en oublient une réalité élémentaire : avant de redistribuer la richesse, encore faut-il la produire. (Nouvelles exclamations sur les bancs du groupe LFI-NFP.) Notre modèle social ne repose pas sur une source d’argent inépuisable. Il repose sur le travail des Français."
+        },
+        {
+          "orateur": "M. Louis Boyard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795318",
+          "ordre": 496,
+          "texte": "Madame la présidente, ça fait cinq minutes ! C’est de l’obstruction !"
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 497,
+          "texte": "Mme Bonnet dispose de dix minutes ! Souffrez d’écouter une femme !"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 498,
+          "texte": "Quelle bande de machistes !"
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 499,
+          "texte": "En effet, ils ne diraient pas ça si c’était un homme à la tribune !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 500,
+          "texte": "Chut !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 501,
+          "texte": "Le meilleur moyen de préserver leur adhésion à notre système de solidarité, c’est de leur garantir que celui-ci est juste, responsable et exigeant.\nNotre ambition n’est pas de réduire la pauvreté en supprimant les allocations, elle est de réduire la dépendance aux allocations en favorisant le retour au travail. (Les exclamations sur les bancs du groupe LFI-NFP se multiplient au point de couvrir partiellement la voix de l’oratrice.)"
+        },
+        {
+          "orateur": "M. Christophe Bex",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA793772",
+          "ordre": 503,
+          "texte": "Vous voulez détruire la sécurité sociale !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 504,
+          "texte": "La véritable justice sociale, ce n’est pas se satisfaire qu’une personne puisse vivre dix ou quinze ans avec le RSA, c’est tout mettre en œuvre pour qu’elle puisse un jour s’en passer. Mes chers collègues, nous assumons notre différence avec la gauche. (M. Antoine Léaument applaudit.)"
+        },
+        {
+          "orateur": "Mme Anaïs Belouassa-Cherifi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841657",
+          "ordre": 505,
+          "texte": "Tant mieux ! On ne veut pas vous ressembler !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 506,
+          "texte": "Nous ne voulons pas d’une société qui organise la dépendance. Nous voulons une société qui encourage l’indépendance. Nous voulons que la solidarité protège, que le travail émancipe et que l’effort paie. C’est cette conception de la justice sociale que défend la droite républicaine."
+        },
+        {
+          "orateur": "M. Antoine Vermorel",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794118",
+          "ordre": 507,
+          "texte": "Eh oui !"
+        },
+        {
+          "orateur": "Mme Sylvie Bonnet",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719968",
+          "ordre": 508,
+          "texte": "C’est pourquoi nous demandons le rétablissement de notre proposition de loi, que nous soutiendrons. (Applaudissements sur les bancs du groupe DR.)"
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4242661",
+      "valeurPtsOdj": "6",
+      "titre": "Rappel au règlement",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 510,
+          "texte": "La parole est à M. Laurent Wauquiez, pour un rappel au règlement."
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 511,
+          "texte": "Il se fonde sur l’article 84, alinéa 2, mais, d’abord, je tiens à remercier tous nos collègues qui ont participé à cette journée de débats, car une journée de débats démocratiques est toujours une bonne journée pour l’Assemblée nationale. (Exclamations sur les bancs du groupe LFI-NFP. – M. Benjamin Lucas-Lundy s’exclame également.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 512,
+          "texte": "Un peu de calme, s’il vous plaît."
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 513,
+          "texte": "Je remercie également les députés de mon groupe. Le travail de parlementaires dignes de ce nom est de partir des réalités de terrain et des valeurs pour les traduire en propositions législatives. (Mêmes mouvements.)\nMadame la présidente, s’il vous était possible de faire preuve d’un tout petit peu d’autorité afin qu’on puisse simplement s’entendre en cette fin de journée d’initiative parlementaire, nous vous en serions reconnaissants. (Applaudissements sur les bancs du groupe DR. – Vives exclamations sur les bancs du groupe LFI-NFP.) Après le vacarme que nous avons subi avec…"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 515,
+          "texte": "Je vous remercie, monsieur le président Wauquiez, mais je n’ai pas besoin de vos leçons sur l’autorité. (Applaudissements sur les bancs des groupes LFI-NFP, SOC, EcoS et GDR.)"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 516,
+          "texte": "Nous, nous avons besoin de pouvoir nous entendre !"
+        },
+        {
+          "orateur": "Un député du groupe DR",
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 517,
+          "texte": "Faites-les taire !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 518,
+          "texte": "Votre remarque est profondément sexiste : évidemment, pour vous, les femmes n’ont jamais d’autorité. Je vous demande de poursuivre sans remettre en cause la présidence."
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 519,
+          "texte": "Je ne vous ai pas mise en cause : j’ai demandé un peu de calme à nos collègues."
+        },
+        {
+          "orateur": "M. Antoine Vermorel",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794118",
+          "ordre": 520,
+          "texte": "Exactement !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 521,
+          "texte": "Si : vous avez mis en cause mon autorité, et je vous interdis de le faire. (Les députés du groupe LFI-NFP, ainsi que M. Benjamin Lucas-Lundy, se lèvent et applaudissent. – Applaudissements sur plusieurs bancs des groupes SOC et EcoS.)"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 522,
+          "texte": "J’ai seulement fait remarquer qu’on ne s’entendait pas, dans l’hémicycle. (Applaudissements sur plusieurs bancs du groupe DR.)"
+        },
+        {
+          "orateur": "M. Xavier Breton",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA330008",
+          "ordre": 523,
+          "texte": "C’est vrai : on ne s’entend pas !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 524,
+          "texte": "Je refuse que vous mettiez en cause ma présidence ! (Applaudissements sur les bancs du groupe LFI-NFP, dont les députés se lèvent, et sur quelques bancs des groupes SOC et EcoS.) Vous auriez dû remarquer que j’ai tenté de ramener le calme."
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 525,
+          "texte": "Notre travail a permis de faire avancer des textes, mais j’eusse aimé, madame la présidente, qu’il y eût le même type de rappels et d’invectives à l’encontre des députés de votre groupe qu’à mon encontre. (« Bravo ! » et applaudissements sur quelques bancs du groupe DR.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 526,
+          "texte": "C’est encore une remise en cause de la présidence, monsieur Wauquiez !"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 527,
+          "texte": "Ce n’est pas une mise en cause de la présidence,…"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 528,
+          "texte": "Si, vous remettez en cause une nouvelle fois ma présidence et vous allez arrêter !"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 529,
+          "texte": "…mais du comportement des députés LFI."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 530,
+          "texte": "Vous pouvez qualifier le comportement de nos collègues,…"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 531,
+          "texte": "C’est ce que je fais !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 532,
+          "texte": "…mais pas le mien ! Vous remettez en cause ma présidence et je le refuse – c’est la dernière fois que je le dis ! (Applaudissements sur les bancs des groupes LFI-NFP, dont plusieurs députés se lèvent, SOC, EcoS et GDR.)"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 533,
+          "texte": "Madame la présidente, vous savez très bien que c’est le comportement des députés LFI que je mets en cause."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 534,
+          "texte": "Vous avez laissé entendre que je ferais preuve de partialité."
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 535,
+          "texte": "Je n’ai pas utilisé ce mot."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 536,
+          "texte": "Vous avez évoqué ma partialité en disant que je n’ai pas le même comportement envers tous nos collègues. Donc arrêtez s’il vous plaît !"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 537,
+          "texte": "Madame la présidente, je n’ai fait que constater que les membres de mon groupe ont parlé sous les sarcasmes de députés LFI qui ont eu un comportement lamentable, que l’extrême gauche a donné une image pitoyable de l’Assemblée nationale (Applaudissements sur les bancs du groupe DR. – Mme Béatrice Roullaud applaudit également. – Exclamations sur les bancs des groupes LFI-NFP et EcoS) et que nous aurions apprécié de pouvoir nous exprimer dans un hémicycle un peu plus calme."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 538,
+          "texte": "Considérer les choses ainsi est votre droit, mais c’est la vie de l’Assemblée. Continuons ! (Applaudissements sur plusieurs bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 539,
+          "texte": "Ce n’est pas notre conception de la vie de l’Assemblée."
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 540,
+          "texte": "Tant mieux."
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 541,
+          "texte": "La conception des députés de la Droite républicaine, ce n’est pas les injures,…"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 542,
+          "texte": "Il n’y a pas eu d’injures !"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 543,
+          "texte": "…l’abaissement de la démocratie…"
+        },
+        {
+          "orateur": "Mme Sabrina Sebaihi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795808",
+          "ordre": 544,
+          "texte": "Un de vos députés a parlé six heures durant pendant une niche !"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 545,
+          "texte": "…et l’obstruction. (Exclamations vives et prolongées sur les bancs des groupes LFI-NFP, SOC, EcoS et GDR.)"
+        },
+        {
+          "orateur": "Mme Sandra Regol",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794778",
+          "ordre": 546,
+          "texte": "Vous avez fait de l’obstruction sur tous les textes de la gauche ! Ayez un peu de dignité !"
+        },
+        {
+          "orateur": "M. Emeric Salmon",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794954",
+          "ordre": 547,
+          "texte": "Tu vas la fermer, un peu ?"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 548,
+          "texte": "Ce n’est pas notre conception de la République. (Applaudissements sur les bancs du groupe DR.)\nPour le reste, notre travail a permis de faire adopter à l’unanimité une proposition de loi sur les pharmacies rurales et de faire adopter une proposition de résolution sur la ruralité et l’aménagement du territoire. Je remercie à nouveau les députés de mon groupe, qui ont essayé jusqu’au bout de défendre leurs convictions. Nous avons également tenté d’aborder des questions importantes pour les Français : comment rétablir l’ordre face à l’explosion de la violence et comment revaloriser le travail face à la fraude ?\nMoi qui ai siégé ici à une époque que M. Peu, par exemple, a connue et où nous avions de vrais débats, sans obstruction, et de vraies confrontations, marquées par un respect mutuel quelle que soit la profondeur de nos divergences (M. Peu opine du chef), je ne peux qu’être triste de voir les députés LFI ne cesser d’essayer d’éviter le débat et de fuir le vote, de les voir s’adonner exclusivement aux invectives et aux attaques personnelles. Vous humiliez l’Assemblée nationale, vous sabordez cette institution (Applaudissements sur les bancs du groupe DR), ce qui aboutit à fragiliser la démocratie."
+        },
+        {
+          "orateur": "M. Ian Boucard",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721816",
+          "ordre": 551,
+          "texte": "Quelle honte !"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 552,
+          "texte": "Dans quelques mois, les Français seront amenés à s’interroger sur les personnes auxquelles ils peuvent faire confiance et pour lesquelles ils peuvent voter."
+        },
+        {
+          "orateur": "Mme Sabrina Sebaihi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795808",
+          "ordre": 553,
+          "texte": "Ce ne sera pas pour vous !"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 554,
+          "texte": "Tout ce que vous avez fait ici contribuera à les éloigner de la pensée funeste selon laquelle LFI pourrait présider au destin de la nation française. (« Bravo ! » et applaudissements sur les bancs du groupe DR.)"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 555,
+          "texte": "Je vous remercie, monsieur le président Wauquiez, mais je précise qu’il n’y a pas eu d’injures entendues au cours de la séance de ce soir. (Les députés du groupe LFI-NFP se lèvent et applaudissent.)"
+        },
+        {
+          "orateur": "Mme Mathilde Panot",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720892",
+          "ordre": 556,
+          "texte": "Bravo, madame la présidente !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 557,
+          "texte": "Le texte est-il retiré ?"
+        },
+        {
+          "orateur": "M. Laurent Wauquiez",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA267285",
+          "ordre": 558,
+          "texte": "Oui, je viens de le dire !"
+        },
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795228",
+          "ordre": 559,
+          "texte": "Vous ne l’avez pas dit au micro. Il est donc pris acte du retrait de la proposition de loi, en application de l’article 84, alinéa 2, du règlement. (Applaudissements sur les bancs du groupe LFI-NFP.) En conséquence, il n’y a pas lieu de poursuivre la discussion."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4242709",
+      "valeurPtsOdj": "7",
+      "titre": "Ordre du jour de la prochaine séance",
+      "interventions": [
+        {
+          "orateur": "Mme la présidente",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA795228",
+          "ordre": 562,
+          "texte": "Prochaine séance, lundi 30 novembre, à seize heures :\n Discussion de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement ;\n Discussion de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle ;\n Discussion de la proposition de loi visant à favoriser le travail en journée et à réduire le fractionnement des horaires dans les marchés publics de nettoyage des locaux ;\n Discussion de la proposition de loi visant à moderniser les communications d’urgence.\n La séance est levée."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 563,
+          "texte": "(La séance est levée à vingt-trois heures vingt.)"
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 564,
+          "texte": "La directrice des comptes rendus\n Pascale Mesnier"
+        }
+      ],
+      "scrutins": []
+    }
+  ]
+}
