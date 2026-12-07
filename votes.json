@@ -1,5 +1,1251 @@
 [
   {
+    "id": "VTANR5L17V10362",
+    "numero": 10362,
+    "titre": "l'ensemble de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 16,
+      "contre": 7,
+      "abstention": 4,
+      "total": 27
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10361",
+    "numero": 10361,
+    "titre": "l'article 3 ter de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 18,
+      "contre": 7,
+      "abstention": 2,
+      "total": 27
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10360",
+    "numero": 10360,
+    "titre": "l'article 3 bis A de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 25,
+      "contre": 0,
+      "abstention": 2,
+      "total": 27
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10359",
+    "numero": 10359,
+    "titre": "l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 17,
+      "contre": 6,
+      "abstention": 2,
+      "total": 25
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 6,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10358",
+    "numero": 10358,
+    "titre": "l'amendement n° 2 de M. Fernandes à l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 9,
+      "contre": 16,
+      "abstention": 2,
+      "total": 27
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10357",
+    "numero": 10357,
+    "titre": "l'amendement n° 14 de M. Fernandes à l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 10,
+      "contre": 13,
+      "abstention": 2,
+      "total": 25
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10356",
+    "numero": 10356,
+    "titre": "l'article 2 bis de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 18,
+      "contre": 0,
+      "abstention": 8,
+      "total": 26
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 6
+      },
+      {
+        "sigle": "SOC",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10355",
+    "numero": 10355,
+    "titre": "l'article 2 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "adopté",
+    "demandeur": "Président de séance",
+    "syntheseVote": {
+      "pour": 16,
+      "contre": 1,
+      "abstention": 8,
+      "total": 25
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 6
+      },
+      {
+        "sigle": "SOC",
+        "pour": 6,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 1,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10354",
+    "numero": 10354,
+    "titre": "l'article premier bis de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 18,
+      "contre": 0,
+      "abstention": 6,
+      "total": 24
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 4
+      },
+      {
+        "sigle": "SOC",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10353",
+    "numero": 10353,
+    "titre": "l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 18,
+      "contre": 4,
+      "abstention": 2,
+      "total": 24
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 3,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 4,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 7,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10352",
+    "numero": 10352,
+    "titre": "l'amendement n° 7 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 4,
+      "contre": 14,
+      "abstention": 4,
+      "total": 22
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 2
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10351",
+    "numero": 10351,
+    "titre": "l'amendement n° 9 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 4,
+      "contre": 16,
+      "abstention": 2,
+      "total": 22
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 3,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10350",
+    "numero": 10350,
+    "titre": "l'amendement n° 5 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "rejeté",
+    "demandeur": "Président du groupe \"Socialistes et apparentés\"",
+    "syntheseVote": {
+      "pour": 4,
+      "contre": 14,
+      "abstention": 2,
+      "total": 20
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 0,
+        "contre": 1,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "SOC",
+        "pour": 0,
+        "contre": 7,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 0,
+        "contre": 2,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
+    "id": "VTANR5L17V10349",
+    "numero": 10349,
+    "titre": "l'ensemble de la proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique (première lecture).",
+    "date": "2026-12-04",
+    "seanceRef": "RUANR5L17S2027IDS31138",
+    "sort": "adopté",
+    "demandeur": "Président du groupe \"Ensemble pour la République\"",
+    "syntheseVote": {
+      "pour": 11,
+      "contre": 0,
+      "abstention": 3,
+      "total": 14
+    },
+    "groupes": [
+      {
+        "sigle": "RN",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "EPR",
+        "pour": 4,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "LFI-NFP",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 1
+      },
+      {
+        "sigle": "SOC",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "DR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "EcoS",
+        "pour": 1,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "Dem",
+        "pour": 2,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "HOR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "LIOT",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "GDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "UDR",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      },
+      {
+        "sigle": "NI",
+        "pour": 0,
+        "contre": 0,
+        "abstention": 0
+      }
+    ]
+  },
+  {
     "id": "VTANR5L17V10348",
     "numero": 10348,
     "titre": "l'amendement n° 72 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture).",
@@ -5609,7 +6855,7 @@
   {
     "id": "VTANR5L17V10285",
     "numero": 10285,
-    "titre": "l'ensemble de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31107",
     "sort": "adopté",
@@ -5698,7 +6944,7 @@
   {
     "id": "VTANR5L17V10284",
     "numero": 10284,
-    "titre": "l'article 5 de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31107",
     "sort": "adopté",
@@ -5787,7 +7033,7 @@
   {
     "id": "VTANR5L17V10283",
     "numero": 10283,
-    "titre": "l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31107",
     "sort": "adopté",
@@ -5876,7 +7122,7 @@
   {
     "id": "VTANR5L17V10282",
     "numero": 10282,
-    "titre": "l'amendement n° 2 de Mme Gruet et l'amendement identique suivant à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'amendement n° 2 de Mme Gruet et l'amendement identique suivant à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31107",
     "sort": "rejeté",
@@ -5965,7 +7211,7 @@
   {
     "id": "VTANR5L17V10281",
     "numero": 10281,
-    "titre": "l'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31107",
     "sort": "rejeté",
@@ -6054,7 +7300,7 @@
   {
     "id": "VTANR5L17V10280",
     "numero": 10280,
-    "titre": "l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31107",
     "sort": "rejeté",
@@ -6143,7 +7389,7 @@
   {
     "id": "VTANR5L17V10279",
     "numero": 10279,
-    "titre": "l'amendement n° 81 de Mme Lorho à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'amendement n° 81 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31107",
     "sort": "rejeté",
@@ -6232,7 +7478,7 @@
   {
     "id": "VTANR5L17V10278",
     "numero": 10278,
-    "titre": "l'amendement n° 7 de M. Simion et l'amendement identique suivant à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'amendement n° 7 de M. Simion et l'amendement identique suivant à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31107",
     "sort": "adopté",
@@ -6321,7 +7567,7 @@
   {
     "id": "VTANR5L17V10277",
     "numero": 10277,
-    "titre": "l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31106",
     "sort": "rejeté",
@@ -6410,7 +7656,7 @@
   {
     "id": "VTANR5L17V10276",
     "numero": 10276,
-    "titre": "l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31106",
     "sort": "rejeté",
@@ -6499,7 +7745,7 @@
   {
     "id": "VTANR5L17V10275",
     "numero": 10275,
-    "titre": "l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31106",
     "sort": "rejeté",
@@ -6588,7 +7834,7 @@
   {
     "id": "VTANR5L17V10274",
     "numero": 10274,
-    "titre": "l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31106",
     "sort": "rejeté",
@@ -6677,7 +7923,7 @@
   {
     "id": "VTANR5L17V10273",
     "numero": 10273,
-    "titre": "l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31106",
     "sort": "rejeté",
@@ -6766,7 +8012,7 @@
   {
     "id": "VTANR5L17V10272",
     "numero": 10272,
-    "titre": "l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
+    "titre": "l'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture).",
     "date": "2026-12-02",
     "seanceRef": "RUANR5L17S2027IDS31106",
     "sort": "rejeté",
@@ -12729,7 +13975,7 @@
   {
     "id": "VTANR5L17V10205",
     "numero": 10205,
-    "titre": "l'ensemble de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'ensemble de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31100",
     "sort": "adopté",
@@ -12818,7 +14064,7 @@
   {
     "id": "VTANR5L17V10204",
     "numero": 10204,
-    "titre": "l'amendement n° 22 de M. Courbon après l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 22 de M. Courbon après l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31100",
     "sort": "rejeté",
@@ -12907,7 +14153,7 @@
   {
     "id": "VTANR5L17V10203",
     "numero": 10203,
-    "titre": "l'amendement n° 21 de M. Courbon après l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 21 de M. Courbon après l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31100",
     "sort": "rejeté",
@@ -12996,7 +14242,7 @@
   {
     "id": "VTANR5L17V10202",
     "numero": 10202,
-    "titre": "l'amendement n° 11 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 11 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -13085,7 +14331,7 @@
   {
     "id": "VTANR5L17V10201",
     "numero": 10201,
-    "titre": "l'amendement n° 10 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 10 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -13174,7 +14420,7 @@
   {
     "id": "VTANR5L17V10200",
     "numero": 10200,
-    "titre": "l'amendement n° 17 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 17 de M. Dufosset à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -13263,7 +14509,7 @@
   {
     "id": "VTANR5L17V10199",
     "numero": 10199,
-    "titre": "l'amendement n° 26 de M. Caron et l'amendement identique suivant à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 26 de M. Caron et l'amendement identique suivant à l'article 2 de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -13352,7 +14598,7 @@
   {
     "id": "VTANR5L17V10198",
     "numero": 10198,
-    "titre": "l'amendement n° 16 de M. Dufosset après l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 16 de M. Dufosset après l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -13441,7 +14687,7 @@
   {
     "id": "VTANR5L17V10197",
     "numero": 10197,
-    "titre": "l'amendement n° 45 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 45 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle national (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -13530,7 +14776,7 @@
   {
     "id": "VTANR5L17V10196",
     "numero": 10196,
-    "titre": "l'amendement n° 9 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 9 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -13619,7 +14865,7 @@
   {
     "id": "VTANR5L17V10195",
     "numero": 10195,
-    "titre": "l'amendement n° 15 de Mme Soudais à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 15 de Mme Soudais à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -13708,7 +14954,7 @@
   {
     "id": "VTANR5L17V10194",
     "numero": 10194,
-    "titre": "l'amendement n° 7 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 7 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -13797,7 +15043,7 @@
   {
     "id": "VTANR5L17V10193",
     "numero": 10193,
-    "titre": "l'amendement n° 42 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 42 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -13886,7 +15132,7 @@
   {
     "id": "VTANR5L17V10192",
     "numero": 10192,
-    "titre": "l'amendement n° 46 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 46 de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -13975,7 +15221,7 @@
   {
     "id": "VTANR5L17V10191",
     "numero": 10191,
-    "titre": "l'amendement n° 35 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 35 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -14064,7 +15310,7 @@
   {
     "id": "VTANR5L17V10190",
     "numero": 10190,
-    "titre": "l'amendement n° 19 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 19 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -14153,7 +15399,7 @@
   {
     "id": "VTANR5L17V10189",
     "numero": 10189,
-    "titre": "l'amendement n° 8 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 8 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -14242,7 +15488,7 @@
   {
     "id": "VTANR5L17V10188",
     "numero": 10188,
-    "titre": "l'amendement n° 27 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 27 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -14331,7 +15577,7 @@
   {
     "id": "VTANR5L17V10187",
     "numero": 10187,
-    "titre": "l'amendement n° 14 de Mme Stambach-Terrenoir à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 14 de Mme Stambach-Terrenoir à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -14420,7 +15666,7 @@
   {
     "id": "VTANR5L17V10186",
     "numero": 10186,
-    "titre": "l'amendement n° 18 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 18 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "adopté",
@@ -14509,7 +15755,7 @@
   {
     "id": "VTANR5L17V10185",
     "numero": 10185,
-    "titre": "l'amendement n° 29 (rect.) de M. Vignon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 29 (rect.) de M. Vignon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -14598,7 +15844,7 @@
   {
     "id": "VTANR5L17V10184",
     "numero": 10184,
-    "titre": "l'amendement n° 12 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 12 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -14687,7 +15933,7 @@
   {
     "id": "VTANR5L17V10183",
     "numero": 10183,
-    "titre": "l'amendement n° 1 de M. Fait à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 1 de M. Fait à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -14776,7 +16022,7 @@
   {
     "id": "VTANR5L17V10182",
     "numero": 10182,
-    "titre": "l'amendement n° 41 (rect.) de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture).",
+    "titre": "l'amendement n° 41 (rect.) de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal et à garantir leur contrôle (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "rejeté",
@@ -14865,7 +16111,7 @@
   {
     "id": "VTANR5L17V10181",
     "numero": 10181,
-    "titre": "l'ensemble la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
+    "titre": "l'ensemble de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture).",
     "date": "2026-11-30",
     "seanceRef": "RUANR5L17S2027IDS31099",
     "sort": "adopté",

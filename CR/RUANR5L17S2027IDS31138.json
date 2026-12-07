@@ -1,0 +1,2176 @@
+{
+  "uid": "CRSANR5L17S2027O1N089",
+  "seanceRef": "RUANR5L17S2027IDS31138",
+  "sessionRef": "SCR5A2027O1",
+  "date": "2026-12-04",
+  "dateLisible": "vendredi 04 décembre 2026",
+  "session": "Session ordinaire 2026-2027",
+  "legislature": "17",
+  "sujets": [
+    {
+      "idSyceron": "4249978",
+      "valeurPtsOdj": "1",
+      "titre": "Suite de la discussion d’une proposition de loi",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 7,
+          "texte": "L’ordre du jour appelle la suite de la discussion de la proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique (nos 109, 3497)."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4249981",
+      "valeurPtsOdj": "1",
+      "titre": "Discussion générale (suite)",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 9,
+          "texte": "Mercredi 2 décembre au soir, l’Assemblée a commencé d’entendre les orateurs inscrits dans la discussion générale.\n La parole est à Mme Dorine Bregman."
+        },
+        {
+          "orateur": "Mme Dorine Bregman (SOC)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840175",
+          "ordre": 10,
+          "texte": "À la fin du XIXe siècle, le succès de certains peintres était une aubaine pour les faussaires. Après la mort de Camille Corot, sa cote s’envola et ses œuvres furent particulièrement recherchées. Les faux se multiplièrent. L’affaire d’un paysage acquis par Alexandre Dumas fils, signé Corot mais peint en réalité par Paul-Désiré Trouillebert, illustra alors les limites du droit. L’usurpation de signature échappait aux mécanismes de protection du droit d’auteur. C’est pour répondre à cette lacune que le Parlement adopta, en 1895, la loi Bardoux. Cette loi visait à protéger les artistes contre l’usurpation de leur nom et de leur signature.\nPlus d’un siècle après son adoption, elle ne permet plus d’appréhender la diversité des fraudes qui affectent le monde de l’art. Les pratiques de falsification et les circuits de commercialisation se sont complexifiés. Ces fraudes portent atteinte aux droits des artistes et aux intérêts des acquéreurs. Elles fragilisent aussi la confiance dans le marché de l’art et dans nos institutions patrimoniales. Elles constituent, plus largement, une menace pour la création.\nLes fondations sont en première ligne. La fondation Giacometti, par exemple, appelée à s’installer à proximité de nos locaux, doit lutter contre la prolifération d’œuvres faussement attribuées à Alberto Giacometti, notamment sur les plateformes de vente en ligne. Elle s’est mobilisée pour fédérer les ayants droit et sensibiliser les pouvoirs publics à l’ampleur du problème. Le phénomène est loin d’être anecdotique : le commerce illicite engendre des milliards d’euros à l’échelle mondiale. Des faux ont même été exposés dans des musées. Pour les fondations, l’authentification, la défense de l’œuvre et le retrait des faux constituent un travail considérable. Leur engagement est essentiel à la protection des artistes et de notre patrimoine, mais celle-ci ne peut reposer uniquement sur leur vigilance.\nUne réforme de la loi Bardoux était donc nécessaire. Elle était attendue par les artistes et leurs ayants droit, les professionnels du marché de l’art, les praticiens du droit et les services enquêteurs. Nous saluons l’élargissement du champ des infractions. Il couvre désormais les tromperies sur l’identité du créateur, l’origine, la datation, la nature, la composition ou encore la provenance d’une œuvre. Le renforcement des sanctions est également indispensable pour rendre la législation véritablement dissuasive.\nToutefois, la protection des artistes doit aussi tenir compte des transformations technologiques en cours. Comme le souligne le rapport de 2024 du Conseil supérieur de la propriété littéraire et artistique (CSPLA) sur les faux artistiques, les évolutions numériques bouleversent les conditions de diffusion et de protection des œuvres. Celles-ci sont photographiées, numérisées et diffusées sur internet. Leur circulation massive rend plus difficile le contrôle de leur utilisation, de leur attribution et de leur provenance, et facilite la diffusion de contenus frauduleux.\nLe développement de l’intelligence artificielle générative accentue encore cette difficulté. Elle permet de produire des images imitant le style d’un artiste ou reprenant les caractéristiques de ses œuvres. Se pose également la question de l’utilisation des œuvres existantes pour entraîner ces systèmes, sans autorisation ni rémunération des artistes. La reproduction et la circulation des œuvres sont nécessaires à leur diffusion et à leur partage, mais elles ne peuvent se faire au mépris des droits de celles et ceux qui les ont créées. Les artistes doivent rester maîtres des conditions d’utilisation et de reproduction de leurs œuvres.\nL’adoption de ce texte constitue une étape nécessaire. Nous saluons le travail conduit par les deux assemblées. Je remercie les rapporteurs et l’ensemble des parlementaires qui ont contribué à renforcer le dispositif. Il nous faudra néanmoins poursuivre le travail engagé. Cela suppose de renforcer le volet civil de cette réforme, de mieux adapter aux usages numériques les moyens de preuve et les procédures de retrait, mais aussi de clarifier les responsabilités des acteurs de la diffusion en ligne.\nC’est dans cet esprit que le groupe Socialistes et apparentés votera en faveur de la proposition de loi."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 18,
+          "texte": "La parole est à M. Alexis Corbière."
+        },
+        {
+          "orateur": "M. Alexis Corbière (EcoS)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA721210",
+          "ordre": 19,
+          "texte": "Avez-vous entendu parler des six chaises royales achetées par le château de Versailles pour plus de 1,5 million d’euros ? Elles étaient censées avoir été commandées par Marie-Antoinette elle-même, ou par Mme du Barry, mais il s’agissait en réalité de six faux, fabriqués par un expert, qui a été condamné en juin 2025. Ce n’est malheureusement pas un cas isolé. En 2016, le Louvre Abu Dhabi, né d’un accord entre la France et les Émirats, achetait une stèle en granit rose au nom de Toutânkhamon et quatre autres antiquités égyptiennes, pour plusieurs millions d’euros. Deux marchands parisiens ont reconnu avoir falsifié les certificats de provenance. Au total, ce réseau aura vendu pour près de 60 millions d’euros d’antiquités au Louvre Abo Dhabi et au Metropolitan Museum of Art de New York. De nos jours, la fraude ne touche pas seulement les fausses œuvres, mais aussi les faux documents, qui transforment un objet pillé en pièce de collection digne des plus grands musées du monde.\nLa fraude artistique, c’est une perte d’argent public, mais c’est aussi une atteinte à la crédibilité de nos musées et à la confiance du public dans son propre patrimoine. Pour y remédier, de quels outils disposons-nous ? D’une loi qui date de 1895, la loi Bardoux. Notre collègue a évoqué la célèbre histoire des tableaux de Corot : les journalistes s’amusaient à dire que ce peintre était l’auteur de 3000 tableaux, dont 10 000 avaient été vendus aux États-Unis – c’est dire combien ce problème était déjà significatif. Cette loi de la Belle Époque, qui ignore le faux sans signature et ne connaît que les problèmes de son temps, punit de deux ans de prison seulement des réseaux qui, aujourd’hui, brassent des centaines de millions d’euros. Il y a deux ans, le démantèlement d’un seul réseau impliquant la France avait produit plus de 2 000 faux et 500 faux certificats, pour un préjudice potentiel estimé à 200 millions d’euros.\nLe groupe Écologiste et social votera pour ce texte qui opère un premier renversement essentiel : il ne protège plus seulement l’acheteur, mais aussi l’œuvre. Il affirme qu’une œuvre n’est pas une marchandise comme les autres. Néanmoins, nous ne renonçons pas à avancer sur trois thèmes.\nNotre première exigence concerne les artistes. On parle beaucoup du marché, des collectionneurs, des maisons de vente, mais la première victime d’un faux, c’est l’artiste dont on vole le nom, qui voit sa signature galvaudée et sa cote dégradée, et qui perd des ventes. Aujourd’hui, 60 % des artistes-auteurs gagnent moins que le smic et 43 % vivent sous le seuil de pauvreté. Comment un plasticien précaire pourrait-il attaquer tout seul un réseau de faussaires, quand une seule expertise peut coûter 15 000 euros ? Cette réforme doit donc armer les artistes pour leur permettre de se défendre, en ouvrant aux victimes le chemin de la réparation et en donnant aux syndicats d’artistes, comme le Snap – Syndicat national des artistes plasticiens – CGT, et aux sociétés d’auteurs, les moyens d’agir à leurs côtés.\nEnsuite, le faux ne se vend plus seulement dans les arrière-boutiques de pseudo-galeristes. Aujourd’hui, vous pouvez trouver des faux partout sur internet, en quelques clics, y compris sur des plateformes grand public affichant des chartes anticontrefaçon. Le marché de l’art en ligne pèse près de 11 milliards de dollars, soit environ 16 % des ventes mondiales d’œuvres d’art. Selon le Financial Times, les faussaires se sont adaptés et utilisent des agents conversationnels pour produire factures, estimations et certificats d’authenticité. Nous demandons donc que cette proposition de loi vise explicitement l’intelligence artificielle et les faux documents, et qu’elle sanctionne plus sévèrement la fraude commise sur internet. Une loi votée en 2026 qui ne dirait rien des plateformes ni de l’IA serait déjà un peu obsolète.\nÀ l’occasion de la soirée de remise des Grands prix de la Sacem – Société des auteurs, compositeurs et éditeurs de musique –, à laquelle vous avez peut-être assisté, madame la ministre, sa directrice générale, Cécile Rap-Veber, a tenu des propos que j’ai trouvés pertinents. Elle a cité un passage de la déclaration du président Macron du 18 octobre dernier – ce qui était une façon de l’interpeller : « Ceux qui ont détruit doivent payer. Ceux qui ont pillé doivent rembourser ». Elle a noté qu’étonnement, on ne retrouvait nullement cette ambition s’agissant de nos start-up d’intelligence artificielle et qu’on voulait nous faire croire que la réussite de l’innovation française légitimait le vol de nos biens culturels. La phrase est sévère, mais elle est assez pertinente.\nEnfin, nous exigeons que l’on ne confonde pas la fraude et la création. Quand Marcel Duchamp dessine une moustache à la Joconde ou quand Romain Gary obtient un second Goncourt sous le nom d’Émile Ajar, ce n’est pas vraiment de la fraude. C’est de l’art pur, qu’il soit considéré comme du pastiche, comme un hommage ou encore comme du détournement. De même, le pseudonyme fait partie de l’histoire de la création. La loi doit donc punir l’usurpation, et seulement l’usurpation.\nBeaucoup de choses restent à faire, mais cette proposition de loi est un premier pas. C’est la raison pour laquelle nous la soutiendrons."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 27,
+          "texte": "La parole est à Mme Sophie Mette."
+        },
+        {
+          "orateur": "Mme Sophie Mette (Dem)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA719640",
+          "ordre": 28,
+          "texte": "À la fin du XIXe siècle, Alexandre Dumas fils achète un tableau de Corot, qui se révèle être un faux. De cette mésaventure naît la loi Bardoux de 1895. Une boutade célèbre résume alors l’ampleur du phénomène : Corot aurait peint 3 000 tableaux, dont 10 000 se trouveraient en Amérique. Plus d’un siècle plus tard, le faux n’a rien perdu de son actualité. La loi chargée de le combattre, elle, a beaucoup vieilli. Notre modèle culturel s’effondre et peine à sortir la tête de l’eau face aux bouleversements sociétaux, aux coupes budgétaires qui se succèdent et à la numérisation des pratiques. Face à ces défis, l’adoption de cette proposition de loi, attendue depuis 2023, ne serait pas seulement une avancée juridique ; elle réaffirmerait le rôle essentiel de l’art, de l’artiste et de la création dans notre société.\nFalsifier une œuvre revient à désinformer les esprits, à déformer l’histoire et à fragiliser la transmission des savoirs. Tout comme celle instaurant une présomption d’utilisation des contenus culturels par les fournisseurs d’intelligence artificielle, cette proposition de loi renforce la protection de la création. Les fraudes artistiques portent atteinte aux artistes, aux professionnels du secteur et aux acheteurs lésés. C’est l’ensemble du marché de l’art qui en souffre.\nCette réforme est devenue indispensable. Selon Interpol, le nombre d’infractions recensées en Europe en matière de faux artistiques a progressé de près de 50 % entre 2017 et 2020. Le trafic de biens culturels attire aussi les réseaux criminels, qui y trouvent un moyen lucratif et peu risqué de blanchir de l’argent. Le texte instaure un délit de fraude artistique applicable à toutes les œuvres et à tous les objets de collection. Il sanctionne le faussaire, mais aussi celui qui ment sur l’auteur, sur la date ou sur la provenance d’une œuvre, y compris en dehors de toute vente. En exigeant que soit établie l’intention de tromper, il préserve la liberté de création : la copie, le pastiche ou la parodie restent permis. Il alourdit les peines et crée un registre des faux pour éviter leur retour sur le marché.\nMadame la rapporteure, je tiens à saluer votre travail. Suivant les recommandations des professeurs Tristan Azzi et Pierre Sirinelli, la commission a considérablement enrichi ce texte. Il comporte désormais un volet civil, un mécanisme de saisie-fraude artistique et la possibilité de faire bloquer les faux vendus en ligne. L’amende pourra être proportionnée aux gains tirés de la fraude, et les enquêteurs disposeront de moyens renforcés face aux réseaux organisés. La voie civile est souvent plus rapide et plus efficace que la voie pénale. La commission a aussi veillé à ce que seule une œuvre réellement falsifiée puisse être détruite ; une œuvre authentique sur laquelle on a menti doit être préservée.\nNotre groupe se réjouit également de l’adoption de son amendement permettant aux associations et fondations qui défendent l’œuvre d’un artiste de se constituer partie civile. Ces structures, qui établissent les catalogues raisonnés, sont les premières à repérer les faux, mais elles ne pouvaient pas agir devant le juge pénal. Lorsqu’un artiste disparaissait sans ayants droit, plus personne ne pouvait défendre son œuvre. Vous proposez d’inscrire cette disposition dans le code du patrimoine, aux côtés de celle qui concerne les organismes de gestion collective. Nous y sommes favorables : réunir toutes les règles relatives à la fraude artistique dans un même code les rendra plus lisibles. Nous soutenons aussi votre précision visant les œuvres attribuées à l’artiste : elle permettra aux associations d’agir contre tous les faux, y compris ceux réalisés « à la manière de ».\nIl nous faudra néanmoins rester vigilants à l’égard des nouvelles formes de fraude. L’intelligence artificielle facilite la fabrication de faux, et les jetons non fongibles (NFT) peuvent donner à une œuvre une apparence trompeuse d’authenticité : un certificat numérique ne vaut que par la sincérité de celui qui l’émet.\nLe groupe Les Démocrates votera ce texte et salue le travail des sénateurs, qui l’ont adopté à l’unanimité. Protéger l’authenticité d’une œuvre, c’est protéger à la fois le travail des artistes, la confiance du public et notre mémoire commune.\nDumas fils a attendu plus d’un siècle que la loi soit à la hauteur de sa mésaventure. Ne le faisons plus attendre et donnons enfin au vrai les moyens de l’emporter sur le faux. Dans une société où le faux n’a jamais été aussi facile à produire et le vrai aussi difficile à établir, cette proposition de loi a une ambition très large : réhabiliter la valeur de l’authentique."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 36,
+          "texte": "La parole est à M. Bruno Clavet."
+        },
+        {
+          "orateur": "M. Bruno Clavet (RN)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840159",
+          "ordre": 37,
+          "texte": "À la fin du XIXe siècle, Alexandre Dumas fils pensait avoir fait l’acquisition d’un tableau de Camille Corot, mais il avait en réalité acheté une œuvre de Paul-Désiré Trouillebert, faussement signée du nom du célèbre peintre. Cette affaire mit en lumière une réalité : la fraude artistique n’était pas une simple tromperie commerciale, elle portait atteinte à l’authenticité des œuvres, à la confiance des acheteurs et à l’intégrité du marché de l’art. Elle contribua ainsi à l’adoption de la loi Bardoux du 9 février 1895.\nPlus de cent trente ans après, le problème demeure. Les faussaires ont changé d’époque, de méthodes et de moyens. L’envolée des prix, la mondialisation du marché, les ventes en ligne et les nouvelles technologies, notamment l’intelligence artificielle, ont considérablement transformé les possibilités de fraude, mais notre droit, lui, n’a pas évolué, il est resté figé. C’est là tout le paradoxe : les fraudeurs disposent de moyens toujours plus sophistiqués, tandis que la justice doit encore s’appuyer sur un texte conçu au XIXe siècle.\nLa loi Bardoux est largement dépassée. Son champ d’application est trop restrictif puisqu’elle ne couvre que certaines catégories d’œuvres et ne sanctionne que certaines fausses attributions d’auteur. Elle laisse ainsi de nombreuses fraudes en dehors de son champ, qu’il s’agisse de faux sans signature ou de tromperies sur la provenance, la date ou l’état de conservation des œuvres.\nLes sanctions, elles aussi, sont insuffisantes : deux ans d’emprisonnement et 75 000 euros d’amende seulement. À titre de comparaison, l’escroquerie est punie de cinq ans d’emprisonnement et de 375 000 euros d’amende et la contrefaçon de trois ans d’emprisonnement et de 300 000 euros d’amende.\nNous ne pouvons pas nous satisfaire d’un droit qui peine à appréhender la diversité des fraudes artistiques et dont les sanctions ne sont plus à la hauteur des enjeux. C’est précisément l’ambition de cette proposition de loi que de corriger cela. Elle consacre trois avancées particulièrement importantes.\nPremièrement, l’élargissement de l’infraction à l’ensemble des biens artistiques et des objets de collection. La protection de la loi ne doit plus dépendre de la catégorie à laquelle appartient une œuvre.\nDeuxièmement, l’extension de l’infraction aux tromperies portant non seulement sur l’auteur, mais aussi sur la date de réalisation, l’état de conservation ou la provenance. Falsifier une œuvre, en effet, ce n’est pas uniquement lui attribuer une mauvaise signature, c’est aussi lui inventer une histoire pour en augmenter artificiellement la valeur.\nTroisièmement, le renforcement des sanctions pénales, avec une peine portée à cinq ans d’emprisonnement et 375 000 euros d’amende. Nous veillerons naturellement à ce que la définition de l’infraction soit suffisamment précise pour préserver pleinement la liberté de création, car la parodie et le pastiche ne doivent pas être confondus avec la fraude. Notre objectif est clair : sanctionner la tromperie sans entraver la création.\nCe texte répond à une demande ancienne des professionnels du marché de l’art, des juristes et des enquêteurs. Il était temps que notre assemblée s’en saisisse. Nous pouvons d’ailleurs regretter qu’il ait fallu attendre près de trois ans depuis son adoption à l’unanimité par le Sénat, en mars 2023, pour que ce texte soit enfin examiné ici.\nC’est dans ce même esprit que le groupe Rassemblement national votera en faveur de cette proposition de loi. Un faux n’est pas simplement une œuvre qui n’est pas ce qu’elle prétend être. C’est une tromperie qui fragilise la confiance, déstabilise le marché, lèse les acheteurs, trompe les financeurs publics et porte atteinte à notre patrimoine artistique.\nProtéger l’authenticité des œuvres, c’est protéger les artistes, les collectionneurs, les professionnels et tous ceux qui contribuent à faire vivre notre patrimoine. Il était temps que notre droit le reconnaisse pleinement."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 48,
+          "texte": "La parole est à Mme Catherine Ibled."
+        },
+        {
+          "orateur": "Mme Catherine Ibled (EPR)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA795954",
+          "ordre": 49,
+          "texte": "Le 9 février 1895 naissait la loi Bardoux, à la suite de l’affaire du faux Corot. Un peu plus tôt, Alexandre Dumas fils avait acheté un tableau signé Corot. Il découvrit bientôt que la toile était d’un autre peintre, Paul-Désiré Trouillebert, dont on avait effacé le nom pour y apposer celui d’un maître plus prestigieux. C’est encore cette loi qui, cent trente ans plus tard, encadre la lutte contre les faux en art.\nElle ne suffit plus. En effet, elle ne protège que la peinture, la sculpture, le dessin, la gravure et la musique. Elle ignore la photographie, le mobilier, les arts appliqués et les œuvres numériques. Elle ne vise que les œuvres qui ne sont pas encore tombées dans le domaine public. Elle ne sanctionne que la fausse signature, laissant de côté le faux « à la manière de », la fausse datation ou la provenance inventée. Elle punit tout cela de deux ans d’emprisonnement, sans aucune circonstance aggravante.\nPendant ce temps, le marché de l’art s’est mondialisé et la vente en ligne s’est développée. Les réseaux criminels y ont trouvé un terrain de blanchiment. Même nos institutions les plus prestigieuses ont été victimes de ces fraudes, comme le château de Versailles, qui a acquis de faux sièges royaux.\nJe veux saluer le travail important du sénateur Bernard Fialaire, dont le texte a été adopté à l’unanimité au Sénat, celui de la mission du Conseil supérieur de la propriété littéraire et artistique, conduite par les professeurs Azzi et Sirinelli et celui de notre rapporteure Céline Calvez, qui a mené de nombreuses auditions et a su transformer ces travaux en un dispositif complet.\nLe texte qui nous est soumis n’est plus seulement une mise à jour ; la commission l’a profondément enrichi. Elle a précisé que seule l’intention de tromper est punissable pour ne pas fragiliser les professionnels de bonne foi. Elle a permis que l’amende atteigne le double du profit tiré de la fraude. Elle a ouvert aux enquêteurs les outils de la lutte contre la criminalité organisée. Surtout, elle a créé un véritable volet civil, avec une saisie-fraude artistique sur le modèle de la saisie contrefaçon.\nJe salue aussi l’apport de nos collègues du groupe Les Démocrates, grâce auxquels les associations et les fondations pourront désormais défendre en justice l’œuvre d’un artiste disparu, même quand il n’a plus d’ayant droit.\nCe texte est également une affaire de responsabilité.\nResponsabilité envers les créateurs : quand on usurpe le nom d’un artiste, on porte atteinte à ce qu’il a de plus personnel, son œuvre.\nResponsabilité envers les acquéreurs et envers la confiance, sans laquelle aucun marché ne fonctionne. Le marché de l’art français est une force pour notre pays. Il doit être un marché sûr.\nResponsabilité envers la liberté de création. Ce texte ne touche ni à la copie, ni au pastiche, ni à la parodie, dès lors que personne n’est trompé. Seuls les faux avérés pourront être détruits.\nResponsabilité, enfin, dans notre manière de légiférer : nous aurions pu voter ce texte conforme, mais nous avons choisi de le compléter et de l’enrichir, parce que le Sénat lui-même nous y invitait. J’appelle tous nos collègues sénateurs à le reprendre rapidement pour qu’il puisse entrer en vigueur sans délai.\nEn 1895, le législateur avait su répondre à la fraude de son temps. À nous de répondre à celle du nôtre. Le groupe Ensemble pour la République votera donc pour ce texte avec conviction."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 61,
+          "texte": "La discussion générale est close."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4250216",
+      "valeurPtsOdj": "1",
+      "titre": "Discussion des articles",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 63,
+          "texte": "J’appelle maintenant, dans le texte de la commission, les articles de la proposition de loi."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4250218",
+      "valeurPtsOdj": "1",
+      "titre": "Article 1er",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 65,
+          "texte": "La parole est à Mme Céline Calvez, rapporteure de la commission des affaires culturelles et de l’éducation, pour soutenir l’amendement no 1."
+        },
+        {
+          "orateur": "Mme Céline Calvez",
+          "fonction": "rapporteure de la commission des affaires culturelles et de l’éducation",
+          "role": null,
+          "idActeur": "PA721750",
+          "ordre": 66,
+          "texte": "Il s’agit d’un amendement rédactionnel. Si vous le permettez, monsieur le président, je défendrai en même temps l’amendement no 2, également rédactionnel, et l’amendement no 3, de coordination. Il vise, à l’alinéa 34, à substituer au mot « frauduleusement » les mots « au sens du 1o  de l’article L. 112-28 du code du patrimoine »."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 67,
+          "texte": "La parole est à Mme la ministre de la culture, pour donner l’avis du gouvernement sur ces trois amendements."
+        },
+        {
+          "orateur": "Mme Catherine Pégard",
+          "fonction": "ministre de la culture",
+          "role": null,
+          "idActeur": "PA879402",
+          "ordre": 68,
+          "texte": "Favorable."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 69,
+          "texte": "(Les amendements nos 1, 2 et 3 sont successivement adoptés.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 70,
+          "texte": "La parole est à Mme la rapporteure, pour soutenir l’amendement no 4."
+        },
+        {
+          "orateur": "Mme Céline Calvez",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA721750",
+          "ordre": 71,
+          "texte": "Il vise à supprimer une disposition adoptée en commission.\nL’alinéa 40 prévoit que le président du tribunal judiciaire peut ordonner toute mesure permettant de faire cesser une fraude artistique occasionnée par le contenu d’un service de communication au public en ligne. Ces fraudes sont de plus en plus courantes et je suis évidemment favorable à cette mesure sur le fond.\nToutefois, nous devons prendre des précautions pour que le texte puisse être adopté conforme au Sénat. Or cette disposition s’apparente à une nouvelle règle technique imposée à des services de communication en ligne. À ce titre, elle devrait être notifiée à la Commission européenne, ce qui bloquerait toute possibilité de voir cette proposition de loi définitivement adoptée pendant trois mois.\nCertes, il s’agit peut-être là d’une occasion manquée, mais il me semble plus prudent de supprimer cette disposition pour nous assurer que ce texte, qui enrichit déjà grandement le droit, pourra être adopté avant la fin de la session parlementaire."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 75,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Catherine Pégard",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA879402",
+          "ordre": 76,
+          "texte": "J’insiste sur ce que vient de dire Mme la rapporteure. La disposition en cause semble effectivement devoir être notifiée à la Commission européenne en tant qu’elle vise spécifiquement les services de la société de l’information. Or une telle notification imposerait de suspendre la procédure d’adoption de la proposition de loi pendant une durée minimale de trois mois. Je souhaitais attirer votre attention sur le retard que nous prendrions.\nAvis favorable."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 78,
+          "texte": "(L’amendement no 4 est adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 79,
+          "texte": "Les amendements nos 5 et 6 de Mme la rapporteure sont rédactionnels."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 80,
+          "texte": "(Les amendements nos 5 et 6, acceptés par le gouvernement, successivement mis aux voix, sont adoptés.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 81,
+          "texte": "L’amendement no 7 de Mme la rapporteure est un amendement de coordination."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 82,
+          "texte": "(L’amendement no 7, accepté par le gouvernement, est adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 83,
+          "texte": "La parole est à Mme la rapporteure, pour soutenir l’amendement no 8."
+        },
+        {
+          "orateur": "Mme Céline Calvez",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA721750",
+          "ordre": 84,
+          "texte": "Entre les travaux en commission et l’examen en séance, nous avons eu des échanges avec les professionnels. Cet amendement précise que le juge ne peut ordonner des mesures en matière de saisie-fraude artistique – procédure que nous avons introduite en commission – qu’en présence de preuves suffisantes rendant « vraisemblable l’existence de la fraude artistique ou son caractère imminent ».\nIl s’agit de sécuriser la procédure de saisie-fraude artistique, qui est susceptible de troubler les intermédiaires de vente sur le marché de l’art."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 86,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Catherine Pégard",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA879402",
+          "ordre": 87,
+          "texte": "Le gouvernement soutient les mesures permettant de sécuriser cette procédure. Avis favorable."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 88,
+          "texte": "(L’amendement no 8 est adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 89,
+          "texte": "L’amendement no 9 de Mme la rapporteure est un amendement de précision légistique."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 90,
+          "texte": "(L’amendement no 9, accepté par le gouvernement, est adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 91,
+          "texte": "La parole est à Mme la rapporteure, pour soutenir l’amendement no 10."
+        },
+        {
+          "orateur": "Mme Céline Calvez",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA721750",
+          "ordre": 92,
+          "texte": "Cet amendement, qui nous a été suggéré par les ministères, a été rédigé en concertation avec les organismes de gestion collective (OGC). Il précise que ces derniers ne peuvent agir que lorsque la tromperie porte sur des œuvres attribuées à un auteur dont ils gèrent les droits."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 93,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Catherine Pégard",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA879402",
+          "ordre": 94,
+          "texte": "Favorable, pour les mêmes raisons."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 95,
+          "texte": "(L’amendement no 10 est adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 96,
+          "texte": "Les amendements nos 11 et 18 de Mme la rapporteure sont rédactionnels."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 97,
+          "texte": "(Les amendements nos 11 et 18, acceptés par le gouvernement, successivement mis aux voix, sont adoptés.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 98,
+          "texte": "La parole est à Mme la rapporteure, pour soutenir l’amendement no 12."
+        },
+        {
+          "orateur": "Mme Céline Calvez",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA721750",
+          "ordre": 99,
+          "texte": "Il vise à supprimer l’alinéa 62, que nous avons conservé en commission alors que nous avions supprimé le précédent. L’alinéa 62 concerne les agents assermentés par les organismes de gestion collective des droits d’auteur. Ces agents sont autorisés à constater une fraude artistique mais ils ne disposent pas du droit d’accéder au registre d’objets mobiliers conservé par les opérateurs de vente. Par conséquent, il n’est pas nécessaire d’indiquer dans le texte les peines prévues pour non-présentation de ce registre."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 100,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Catherine Pégard",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA879402",
+          "ordre": 101,
+          "texte": "Cet amendement s’impose. Avis favorable."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 102,
+          "texte": "(L’amendement no 12 est adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 103,
+          "texte": "Sur le vote de la proposition de loi, je suis saisi par le groupe Ensemble pour la République d’une demande de scrutin public.\n Le scrutin est annoncé dans l’enceinte de l’Assemblée nationale.\nLa parole est à Mme la rapporteure, pour soutenir l’amendement no 13."
+        },
+        {
+          "orateur": "Mme Céline Calvez",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA721750",
+          "ordre": 105,
+          "texte": "À l’initiative du groupe Les Démocrates, la commission a introduit une disposition relative à l’intérêt à agir des associations et fondations reconnues d’utilité publique ayant pour objet la défense de l’œuvre et de la mémoire d’un artiste – c’est l’article 3. Ces structures, souvent constituées en comités d’artistes, offrent une expertise essentielle dont nous avons besoin.\nL’amendement no 13 vise à déplacer cette disposition du code de procédure pénale vers le code du patrimoine – Mme Mette en a dit un mot lors de la discussion générale. Le dispositif sera d’autant plus solide qu’il sera décliné au sein d’un code unique et qu’il placera sur le même plan les organismes de gestion collective des droits d’auteur et les associations et fondations qui forment les comités d’artistes."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 107,
+          "texte": "(L’amendement no 13, accepté par le gouvernement, est adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 108,
+          "texte": "La parole est à Mme la rapporteure, pour soutenir l’amendement no 14."
+        },
+        {
+          "orateur": "Mme Céline Calvez",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA721750",
+          "ordre": 109,
+          "texte": "Sur la base d’une recommandation de la mission sur les faux artistiques du Conseil supérieur de la propriété littéraire et artistique, j’ai proposé en commission d’intégrer le délit de fraude artistique en bande organisée à la liste des infractions ouvrant droit à une procédure d’exception.\nCette procédure autorise la poursuite de certaines infractions avec des moyens renforcés et, sans entrer dans le détail, a des conséquences sur la compétence des juridictions spécialisées, la surveillance des personnes, les opérations d’infiltration, la garde à vue et les perquisitions. D’après la Chancellerie, elle pourrait être considérée par le Conseil constitutionnel comme disproportionnée au regard des intérêts en cause. C’est pourquoi je propose, avec cet amendement, de supprimer les alinéas 63 et 64 relatifs au délit de fraude artistique en bande organisée. L’infraction d’escroquerie en bande organisée, quand elle sera caractérisée, bénéficiera néanmoins des moyens de surveillance et d’infiltration nécessaires. Je le répète, notre objectif est que ce texte emporte l’approbation de tous, parlementaires et gouvernement, et qu’il soit adopté conforme par le Sénat."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 111,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "Mme Catherine Pégard",
+          "fonction": "ministre",
+          "role": null,
+          "idActeur": "PA879402",
+          "ordre": 112,
+          "texte": "Avis favorable. Merci pour tout votre travail, madame la rapporteure !"
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 113,
+          "texte": "(L’amendement no 14 est adopté.)"
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 114,
+          "texte": "(L’article 1er, amendé, est adopté.)"
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4251012",
+      "valeurPtsOdj": "1",
+      "titre": "Article 2",
+      "interventions": [
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 116,
+          "texte": "(L’article 2 est adopté.)"
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4251014",
+      "valeurPtsOdj": "1",
+      "titre": "Article 3",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 118,
+          "texte": "La parole est à Mme la rapporteure, pour soutenir l’amendement no 17, tendant à supprimer l’article 3."
+        },
+        {
+          "orateur": "Mme Céline Calvez",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA721750",
+          "ordre": 119,
+          "texte": "Les dispositions de cet article ayant été intégrées à l’article 1er du fait de l’adoption de l’amendement no 13, je propose de le supprimer. Je rappelle qu’il s’agit du droit pour les associations et les fondations reconnues d’utilité publique de se constituer partie civile."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 120,
+          "texte": "(L’amendement no 17, accepté par le gouvernement, est adopté ; en conséquence, l’article 3 est supprimé.)"
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4251018",
+      "valeurPtsOdj": "1",
+      "titre": "Vote sur l’ensemble",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 122,
+          "texte": "Je mets aux voix l’ensemble de la proposition de loi."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 123,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 124,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        12\n        Nombre de suffrages exprimés                11\n        Majorité absolue                        6\n                Pour l’adoption                11\n                Contre                0",
+          "scrutinDetecte": {
+            "ordre": 124,
+            "votants": 12,
+            "exprimes": 11,
+            "majoriteAbsolue": 6,
+            "pour": 11,
+            "contre": 0,
+            "abstention": 1
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 125,
+          "texte": "(La proposition de loi est adoptée.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 126,
+          "texte": "La parole est à Mme la rapporteure."
+        },
+        {
+          "orateur": "Mme Céline Calvez",
+          "fonction": "rapporteure",
+          "role": null,
+          "idActeur": "PA721750",
+          "ordre": 127,
+          "texte": "Notre assemblée vient d’adopter la proposition de loi à l’unanimité ! Le texte a été enrichi par les amendements adoptés en commission et en séance et il est aujourd’hui solide.\nJe remercie le sénateur Bernard Fialaire, à l’origine de cette proposition de loi, et j’appelle nos collègues sénateurs à tout mettre en œuvre pour qu’elle soit adoptée d’ici la fin du mois de février. Je souhaite qu’elle le soit à l’unanimité, comme en première lecture, mais surtout en termes conformes, afin de permettre une promulgation rapide. Nous affirmerons ainsi la place essentielle des artistes et du marché de l’art français, le quatrième au monde. Les faux et les fraudes constituent des atteintes directes à la culture, aux arts et à notre bien commun."
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10349,
+          "id": "VTANR5L17V10349",
+          "sort": "adopté",
+          "titreVote": "l'ensemble de la proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique (première lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 12,
+          "exprimes": 11,
+          "pour": 11,
+          "contre": 0,
+          "abstention": 1,
+          "ordre": 124
+        }
+      ]
+    },
+    {
+      "idSyceron": "4251028",
+      "valeurPtsOdj": "2",
+      "titre": "Deuxième lecture",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 132,
+          "texte": "L’ordre du jour appelle la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance (nos 3352, 3499)."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4251030",
+      "valeurPtsOdj": "2",
+      "titre": "Présentation",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 134,
+          "texte": "La parole est à M. le ministre délégué chargé de la transition écologique."
+        },
+        {
+          "orateur": "M. Mathieu Lefèvre",
+          "fonction": "ministre délégué chargé de la transition écologique",
+          "role": null,
+          "idActeur": "PA795386",
+          "ordre": 135,
+          "texte": "Je veux d’emblée saluer le travail accompli par votre rapporteur, Fabrice Barusseau, ainsi que par Christine Lavarde, rapporteure au Sénat. Cette proposition de loi est le fruit d’un travail parlementaire approfondi, transpartisan et bicaméral. Elle démontre que sur des sujets aussi essentiels que la protection de nos concitoyens et l’adaptation de nos territoires au changement climatique, nous savons dépasser nos différences politiques pour construire des réponses communes. Je salue cet esprit de responsabilité, qui a permis à votre commission d’adopter sans modification le texte issu du Sénat. Il comporte de nombreuses avancées que le gouvernement souhaite voir aboutir.\nNous le savons tous ici, l’adaptation au changement climatique est devenue un impératif pour notre pays. Les vagues de chaleur s’intensifient, les sécheresses fragilisent nos bâtiments, les inondations menacent nos habitations et parfois nos vies. J’ai eu l’occasion, vendredi dernier, dans le Pas-de-Calais, de mesurer une nouvelle fois la mobilisation de nos forces de sécurité et de secours, la détresse des sinistrés, mais aussi la détermination des élus, en première ligne, et des habitants à mieux préparer leur territoire. Face à ces réalités, réduire nos émissions de gaz à effet de serre ne suffit pas. Nous devons aussi préparer, protéger et transformer nos territoires pour vivre dans un climat qui change déjà. C’est tout le sens du troisième plan national d’adaptation au changement climatique (Pnacc) publié en mars 2025.\nLa proposition de loi franchit une étape supplémentaire en donnant une assise législative au Pnacc et à la trajectoire de réchauffement de référence pour l’adaptation au changement climatique, la Tracc. C’est une avancée importante car elle inscrit notre politique d’adaptation dans la durée, au-delà des échéances politiques. Comme vous le savez, la Tracc, définie à partir des travaux du Groupe d’experts intergouvernemental sur l’évolution du climat (Giec), retient l’hypothèse d’un réchauffement de 4 degrés Celsius en France hexagonale et en Corse à l’horizon 2100. Le gouvernement a déjà inscrit cette trajectoire dans la partie réglementaire du code de l’environnement et engagé les travaux nécessaires à sa prise en compte dans les plans de prévention des risques naturels. Notre objectif est clair : disposer d’une méthodologie et d’un cadre nationaux tout en laissant aux préfets et aux élus locaux le soin de tenir compte des spécificités de chaque territoire. Nous devons faire de l’adaptation un levier de protection et d’aménagement de nos territoires, et non une source supplémentaire de complexité administrative.\nLa deuxième grande avancée de ce texte concerne notre régime d’indemnisation des catastrophes naturelles. Nous partageons tous le même constat : reconstruire à l’identique un bien sinistré, sans tenir compte de son exposition future aux risques, n’est plus tenable. Pourquoi mobiliser des moyens importants pour réparer un logement si nous savons qu’il risque de subir demain les mêmes dommages ? Cette proposition de loi permet de mieux intégrer la réparation résiliente dans notre modèle assurantiel. Elle doit permettre, à l’occasion de travaux consécutifs à un sinistre, de réduire durablement la vulnérabilité des logements. C’est du bon sens, c’est une meilleure protection pour les assurés et c’est aussi une meilleure utilisation des ressources de notre régime d’indemnisation. Le texte permet également, lorsque la succession de sinistres rend la réparation trop coûteuse ou inefficace, de mobiliser l’indemnité assurantielle pour acquérir un nouveau bien dans une zone moins risquée. Le gouvernement encadrera cette possibilité par décret, notamment pour préciser le devenir du bien sinistré. Je veux saluer les avancées introduites par le Sénat en matière de retrait-gonflement des argiles. Ce phénomène concerne plus de 12 millions de maisons individuelles exposées en France. Beaucoup ont été construites trop sommairement ou dans des zones à risques.\nLa troisième ambition de ce texte est de préserver la solidité et la pérennité du régime dit Cat nat. Je souhaite, à cet égard, revenir sur une disposition de l’article 3 qui suscite des interrogations sur les bancs de la gauche : la possibilité de différencier le taux de surprime applicable aux entreprises de celui applicable aux particuliers. Je comprends ces interrogations car nous sommes toutes et tous attachés au principe de solidarité nationale qui fonde le régime d’indemnisation des catastrophes naturelles. Cette disposition donne au pouvoir réglementaire une faculté d’ajustement destinée à préserver, dans la durée, l’équilibre et la mutualisation du régime. Aujourd’hui, les entreprises contribuent deux fois plus au régime qu’elles ne sont indemnisées. Or il faut tenir compte d’une réalité économique : la réassurance est un marché mondial, sur lequel les prix évoluent chaque année. Pour assurer la viabilité du régime, le gouvernement a augmenté fortement la surprime – 50 % sur l’auto, deux tiers pour l’immobilier. Certaines compagnies d’assurance dont le portefeuille est essentiellement composé de clients professionnels auraient tout intérêt, dans un contexte où les prix mondiaux de la réassurance seraient décorrélés des prix nationaux, à se réassurer ailleurs qu’auprès de la Caisse centrale de réassurance (CCR) pour leurs risques de catastrophes naturelles. Nous risquerions alors de voir une partie des risques sortir du périmètre de mutualisation de la CCR et, à terme, de fragiliser l’équilibre de notre régime. C’est précisément parce que nous voulons préserver la solidarité de notre modèle que nous devons nous donner les moyens d’éviter sa démutualisation.\nJe souhaite, enfin, aborder un point sur lequel le gouvernement conserve des réserves : l’élargissement du périmètre d’intervention du fonds Barnier. Le Sénat a en effet ouvert la possibilité de financer, par ce fonds, des études et des diagnostics expérimentaux relatifs aux échouages de sargasses et au retrait-gonflement des argiles. Je ne méconnais évidemment ni la gravité du phénomène des sargasses pour nos territoires ultramarins, ni la nécessité de renforcer la prévention des dommages liés au retrait-gonflement des argiles, mais des dispositifs de financement existent déjà pour répondre à ces enjeux, notamment le fonds Vert pour les études relatives aux sargasses et les dispositifs d’expérimentation en matière de prévention du retrait-gonflement des argiles. Le fonds Barnier est un outil essentiel de notre politique de prévention des risques naturels majeurs. Nous devons préserver sa capacité d’intervention et veiller à ne pas multiplier ses missions sans nous interroger sur les moyens dont il dispose pour les assumer. Élargir progressivement son périmètre sans financement supplémentaire garanti présente le risque de fragiliser les actions de prévention qu’il finance aujourd’hui. Le gouvernement partage donc les préoccupations exprimées par le fondateur de ce fonds, Michel Barnier, alors ministre de l’environnement, à travers son amendement. Mais nous devons aussi mesurer les conséquences qu’emporterait son adoption sur le devenir de la proposition de loi. Nous sommes à quelques heures de pouvoir donner une traduction législative à un travail parlementaire de plusieurs mois, qui a permis de rapprocher les positions des deux chambres et des différentes sensibilités politiques. Faut-il prendre le risque de retarder, voire de compromettre, l’adoption de l’ensemble de ces avancées ? Je crois que nous avons collectivement intérêt à préserver les acquis de la proposition de loi.\nCe texte n’est sans doute, pour aucun d’entre nous, celui que nous aurions écrit seul, mais c’est précisément ce qui fait la force d’un compromis parlementaire. Il donne une assise législative à notre politique d’adaptation, renforce la prévention des risques, améliore la réparation des biens sinistrés et contribue à préserver notre modèle assurantiel. Il apporte des réponses concrètes à des Français qui subissent déjà les conséquences du changement climatique. Ne perdons pas de vue cette ambition commune. Nous avons aujourd’hui l’occasion de faire aboutir une proposition de loi qui fait œuvre utile."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 142,
+          "texte": "La parole est à M. Fabrice Barusseau, rapporteur de la commission du développement durable et de l’aménagement du territoire."
+        },
+        {
+          "orateur": "M. Fabrice Barusseau",
+          "fonction": "rapporteur de la commission du développement durable et de l’aménagement du territoire",
+          "role": null,
+          "idActeur": "PA840829",
+          "ordre": 143,
+          "texte": "De nouvelles inondations viennent de frapper le Pas-de-Calais. Des familles ont vu leur maison envahie par les eaux, les élus locaux et les secours se sont mobilisés pour les protéger. Ces événements surviennent après un été 2026 exceptionnellement caniculaire, marqué par la sécheresse et par des incendies dévastateurs. Ils nous rappellent également la vulnérabilité des territoires ultramarins, particulièrement exposés aux cyclones, à la submersion marine et à l’érosion du littoral. D’un territoire à l’autre, les risques diffèrent, mais la même réalité s’impose : le changement climatique transforme déjà les conditions de vie de nos concitoyens et fragilise l’habitabilité des territoires. Derrière ces phénomènes, il y a des familles qui attendent une indemnisation, des propriétaires dont les réparations n’empêcheront pas un nouveau sinistre, des entreprises fragilisées et des maires qui cherchent à protéger leur commune.\nLe texte pose les premiers fondements législatifs d’une politique nationale d’adaptation visant à mieux protéger toutes celles et tous ceux qui sont confrontés au dérèglement climatique. Cette ambition ne saurait toutefois s’arrêter à l’adoption de cette proposition de loi : elle devra se traduire par des investissements publics à la hauteur des enjeux et par des solutions aux difficultés d’accès à l’assurance, notamment dans les territoires les plus exposés. Elle ne doit pas non plus nous détourner de l’indispensable réduction de nos émissions de gaz à effet de serre.\nLa transition écologique, ce n’est pas seulement réduire, c’est aussi se préparer. Il faut réduire nos émissions, bien sûr, mais aussi adapter nos logements, nos infrastructures et nos territoires aux conséquences du changement climatique. C’est tout le sens de cette proposition de loi, issue de la mission d’information, conduite par Philippe Fait et par moi-même, sur l’adaptation au changement climatique et l’aménagement des territoires. Nous avons mené un travail transpartisan et abouti à un texte construit dans l’écoute et dans la recherche du compromis, tant avec les acteurs concernés qu’avec des parlementaires de différentes sensibilités politiques. Ce texte n’est pas la proposition de loi Barusseau, il n’est ni celui de la droite ni de la gauche, ni celui d’un parti politique particulier ou encore celui du gouvernement ; c’est désormais notre texte à tous. Dans une vie parlementaire trop souvent marquée par les blocages, démontrons que le Parlement peut pleinement jouer son rôle et servir l’intérêt général.\nLe texte a évolué lors de son passage au Sénat. Certaines modifications modèrent nos ambitions initiales, mais je reconnais les améliorations apportées par nos collègues sénateurs. La proposition de loi conserve ses deux objectifs fondamentaux : faire de l’adaptation une politique publique nationale et passer d’une logique de réparation à une logique de prévention et de résilience. Elle comporte plusieurs avancées. La première d’entre elles réside dans l’établissement d’un cadre durable pour notre politique d’adaptation. L’article 1er vise à inscrire dans la loi le plan national d’adaptation au changement climatique et la trajectoire de réchauffement de référence pour l’adaptation au changement climatique. Le plan sera révisé tous les cinq ans et les investissements nécessaires réévalués ; la trajectoire éclairera la prévention et l’aménagement jusqu’à la fin du siècle. Nous ne pouvons plus aménager nos territoires en fonction du climat d’hier, nous devons anticiper celui dans lequel vivront nos enfants.\nLa deuxième avancée consiste à transformer le système assurantiel en consacrant le principe de réparation résiliente. Après une catastrophe naturelle, nous réparons trop souvent sans corriger les vulnérabilités à l’origine des dégâts ; dorénavant, grâce à l’article 2, les indemnisations pourront financer des travaux plus résistants, au-delà du coût de la réparation à l’identique. L’assureur ne pourra plus conditionner le versement de l’indemnité au choix de la réparation à l’identique ; la possibilité d’un financement dépassant la valeur du bien devra être inscrite au contrat d’assurance ; et, lorsque des sinistres répétés rendent impossible une réparation durable, l’indemnité pourra contribuer à l’acquisition d’un nouveau bien. Il s’agit de cesser de financer des réparations qui reproduisent les vulnérabilités précédentes.\nLa troisième avancée concerne le renforcement de la prévention et de la protection des assurés. Le Sénat a complété les dispositions relatives au retrait-gonflement des argiles en favorisant la prévention dès la construction, la meilleure information des acquéreurs et locataires ainsi que la prise en charge, sous conditions, de nouveaux dommages lorsque les réparations se révèlent insuffisantes. Le texte encadre également les expertises et contre-expertises, essentielles aux sinistrés.\nL’article 3 permet aussi de différencier la surprime Cat nat selon les catégories d’assurés ; cette évolution ne doit pas reporter la charge sur les ménages et j’attends du gouvernement des engagements précis sur ce point. La différenciation portant sur la catégorie d’assuré, jamais sur l’exposition au risque, la mutualisation est préservée : un artisan en zone inondable paiera le même taux qu’un artisan installé ailleurs. Cette mesure peut ainsi contribuer à préserver l’assurabilité des entreprises et des collectivités, sans remettre en cause notre principe de solidarité nationale.\nLe texte permet à la Caisse centrale de réassurance de refuser sa couverture face à certaines pratiques abusives de sélection des risques. La solidarité nationale doit protéger les assurés, non couvrir les abus.\nEnfin, la proposition de loi tend à élargir les possibilités d’intervention du fonds Barnier pour prévenir les inondations et financer des études sur le retrait-gonflement des argiles et sur les échouages de sargasses. C’est une avancée pour les outre-mer, où les sargasses affectent gravement les populations, l’environnement et les activités économiques. Il ne s’agit ni d’une dépense obligatoire ni d’un financement automatique : le fonds pourra intervenir dans la limite des crédits votés par le Parlement. C’est une mesure pragmatique qui vise à mieux connaître les risques pour mieux les anticiper, plutôt que d’en subir indéfiniment les conséquences.\nToutes ces dispositions visent le même objectif : mieux prévenir, mieux protéger, mieux accompagner. Elles ne dispensent pas l’État de renforcer les moyens consacrés à la prévention ; nous devrons poursuivre ce travail.\nFaisons aujourd’hui le choix d’une France capable d’affronter les crises, mais surtout capable de les prévenir ; d’une France qui ne subit pas, mais qui choisit ; d’une France qui protège, qui planifie, qui prépare. L’adaptation est une politique du temps long, mais elle exige des décisions immédiates. Mieux anticiper les catastrophes, c’est épargner des souffrances humaines, limiter les pertes économiques et préserver les finances publiques. Je tiens à remercier l’ensemble des parlementaires et des acteurs qui ont contribué à ce travail. Nous avons su dépasser nos clivages pour construire un texte d’intérêt général. Ne retardons pas davantage les avancées qu’il apporte aux Françaises et aux Français : allons jusqu’au bout de cette démarche de compromis et donnons-lui, par un vote conforme, la force de la loi."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4251062",
+      "valeurPtsOdj": "2",
+      "titre": "Discussion générale",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 155,
+          "texte": "La parole est à M. Mickaël Cosson."
+        },
+        {
+          "orateur": "M. Mickaël Cosson (Dem)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA793520",
+          "ordre": 156,
+          "texte": "Nous arrivons au terme d’un travail parlementaire au long cours, engagé dès juin 2025 par la mission d’information de nos collègues Philippe Fait et Fabrice Barusseau et ayant mené à la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance. Je tiens à saluer la qualité du dialogue transpartisan qui a permis de faire cheminer le texte jusqu’à sa deuxième lecture. Face à l’urgence climatique, le groupe Les Démocrates aborde son examen avec pour lignes directrices le pragmatisme, la responsabilité et le souci d’efficacité opérationnelle.\nSi l’équilibre construit au fil de la navette a fait naître de premières solutions concrètes pour les ménages, pour les collectivités et pour les entreprises, il résulte aussi d’arbitrages qui appellent une lecture nuancée. Les chiffres nationaux rappellent l’ampleur du défi : les coûts liés aux catastrophes naturelles ont été multipliés par six depuis les années 1980 et pourraient encore doubler d’ici 2050. Le seul retrait-gonflement des argiles représente environ 70 % des sinistres survenus au cours des cinq dernières années, pour près de 1,5 milliard d’euros par an. Dans les communes concernées, partout en France, les élus locaux et les habitants savent désormais que la reconstruction systématique à l’identique n’est plus une solution viable. Cette proposition de loi pose des jalons utiles pour engager ce virage.\nEn première lecture, nous avions fait part de nos interrogations quant aux modalités de la proposition de loi. Le Sénat a utilement clarifié le texte et y a fait des ajouts intéressants. Il a supprimé la prise en compte de la Tracc dans les PLU, car ces dispositions relèvent du domaine réglementaire. Il a adopté une logique de soutenabilité financière pour le régime Cat nat, pour lequel l’Assemblée nationale a prévu un nouvel encadrement. Il a également complété le texte par des mesures pratiques telles que la simplification de la saisine du bureau central de tarification (BCT), la lutte contre certains abus en matière de réassurance ou encore le renforcement de l’indépendance des experts.\nJe souhaite toutefois insister sur différents points à l’égard desquels nous devrons être vigilants. Le premier concerne la réparation résiliente. Cette mesure intéressante doit trouver une application concrète. Mettre fin au dogme de la reconstruction à l’identique doit nous permettre de mieux prévenir la répétition des dommages lors de catastrophes naturelles successives : c’est une mesure de bon sens économique et écologique, au service de la protection des personnes. Quand une habitation est inondée, il faut éviter qu’elle le soit la fois d’après ; cela s’appelle s’adapter. Je note que le dispositif de réparation résiliente a été davantage encadré et que cette mesure est devenue facultative au-delà de la valeur du bien. Veillons à ce que les ménages modestes ne soient pas les premiers à y renoncer, faute de pouvoir financer le reste à charge.\nLe second concerne le volet assurantiel. Le texte réaffirme le principe de la mutualisation des risques. Dans un contexte d’augmentation de la surprime Cat nat – son taux est passé de 12 % à 20 % au 1er janvier 2025 –, la différenciation entre particuliers et entreprises, la lutte contre les comportements abusifs de certains assureurs auprès de la Caisse centrale de réassurance, le renforcement de l’indépendance des experts, la saisine électronique du bureau central de tarification ou encore la facilitation de la titrisation offrent des leviers concrets pour éviter le retrait des assureurs des zones les plus exposées. Néanmoins, l’abandon de toute modulation ciblée sur les résidences secondaires et sur les grands biens professionnels au profit d’une revalorisation automatique tous les cinq ans doit nous conduire à nous interroger quant à la répartition équitable de l’effort.\nLe troisième pose un problème budgétaire majeur que notre groupe tient à souligner : il s’agit de l’extension du fonds Barnier, votée en séance par le Sénat. Élargir ce fonds sans financement garanti, alors qu’il est déjà sous tension, nous semble problématique. Nous ne saurions promettre davantage de prévention sans dire comment la financer, a fortiori dans le contexte budgétaire actuel qui nous appelle à la responsabilité.\nL’adaptation au changement climatique est une nécessité immédiate pour protéger nos concitoyens, nos infrastructures et la soutenabilité de notre modèle assurantiel. Ne voulant pas retarder l’entrée en vigueur d’avancées attendues sur le terrain mais souhaitant marquer ses réserves quant à certaines dispositions, le groupe Les Démocrates votera contre tous les amendements et s’abstiendra lors du vote final, pour ne pas empêcher l’adoption conforme de cette proposition de loi."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 163,
+          "texte": "La parole est à M. Emmanuel Riotte."
+        },
+        {
+          "orateur": "M. Emmanuel Riotte (HOR)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840849",
+          "ordre": 164,
+          "texte": "En France, 12,1 millions de maisons, soit plus d’une maison individuelle sur deux, se trouvent dans une zone exposée au retrait-gonflement des argiles. Quand la sécheresse rétracte le sol et que la pluie le regonfle, les fondations bougent et les murs se fissurent. En 2025, la sécheresse était responsable de près de la moitié des dommages indemnisés au titre des catastrophes naturelles. Toutes causes confondues, ces catastrophes ont coûté environ 5,2 milliards d’euros la même année – et ce n’est qu’un début. Entre 2016 et 2025, la France hexagonale s’est réchauffée de 2,2 degrés Celsius par rapport à l’ère préindustrielle, et la trajectoire de référence retenue par l’État nous demande de nous préparer à une augmentation de 4 C à l’horizon 2100. D’ici 2050, la sinistralité pourrait augmenter de 47 à 85 %.\nNotre droit ne disposait pourtant d’aucune loi consacrée à l’adaptation. C’est le constat qu’avait dressé la mission d’information présidée par Vincent Descoeur, dont notre collègue Philippe Fait était corapporteur aux côtés de Fabrice Barusseau : l’adaptation restait l’angle mort de nos politiques publiques. Tous les groupes avaient soutenu l’idée de traduire ses propositions dans la loi. Ce texte est issu de ses travaux. Adoptée sans aucune voix contre en première lecture, puis modifiée par le Sénat, elle a été votée sans modification par la commission du développement durable. Je m’attacherai à décrire le cœur de ses dispositions.\nL’article 1er vise à inscrire dans le code de l’environnement la trajectoire de réchauffement de référence et le plan national d’adaptation au changement climatique. Le Pnacc, dont la troisième version compte cinquante-deux mesures, n’était cité qu’au détour d’un article de la loi dite Grenelle 1 du 3 août 2009, et le Conseil d’État a jugé en 2021 que cette mention ne lui donnait aucun fondement législatif. La Tracc, quant à elle, ne revêt une valeur réglementaire que depuis janvier. Avec ce texte, le plan sera révisé tous les cinq ans, les avis rendus sur le plan comme sur la trajectoire seront publics et la trajectoire servira de référence à la politique de la planification des territoires. Inscrit dans la loi, le Pnacc ne dépendra plus du bon vouloir de chaque gouvernement. Nous avons trop longtemps aménagé et construit en fonction du climat d’hier ; il faut désormais le faire en fonction de celui qui vient.\nCe changement d’approche doit se concrétiser en premier lieu au lendemain d’un sinistre. Une maison inondée est le plus souvent remise en état telle qu’elle était, avec ses prises électriques au même niveau et le même plancher, jusqu’à la crue suivante ; l’article 2 mettra fin à cette logique. Les biens indemnisés au titre d’une catastrophe naturelle devront être réparés de manière résiliente, c’est-à-dire de façon à réduire le risque qu’un sinistre comparable se répète, dans la limite de l’indemnité. L’assureur ne pourra plus conditionner le versement de l’indemnité à une réparation à l’identique. Les travaux seront déterminés par une expertise et l’assuré qui les refuse verra sa franchise augmenter pour les sinistres suivants."
+        },
+        {
+          "orateur": "M. Emmanuel Riotte",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA840849",
+          "ordre": 168,
+          "texte": "Certains y voient une sanction ; j’y vois pour ma part du bon sens. Le moment qui suit un sinistre est l’un de ceux où les propriétaires sont le plus disposés à investir dans la prévention. Une réparation résiliente coûte en moyenne 20 % de plus qu’une réparation à l’identique, soit bien moins que de tout refaire au sinistre suivant. Quand la solidarité nationale finance la réparation d’une maison, il est légitime qu’elle ne paie pas deux fois pour la même fragilité.\nC’est bien de solidarité nationale qu’il s’agit. L’article 3 porte sur le financement du régime des catastrophes naturelles. Depuis 1982, chacun paie le même taux de surprime, que sa maison se trouve au bord d’un fleuve ou sur un plateau. Ce taux est resté inchangé pendant plus de vingt ans avant de passer d’un coup de 12 % à 20 % au 1er janvier 2025. Le texte prévoit qu’il sera désormais revalorisé au moins tous les cinq ans après avis de la Caisse centrale de réassurance. Des ajustements réguliers et éclairés valent mieux qu’un rattrapage brutal que les ménages découvrent en recevant leur avis d’assurance.\nCe texte n’est pas parfait et chacun pourrait vouloir le retoucher. Toutefois, nos travaux s’interrompront fin février. Modifier ce texte, ne serait-ce qu’en changeant une virgule, le renverrait au Sénat et ferait courir le risque qu’il n’aboutisse jamais. Ceux dont la maison se fissure à chaque été sec n’ont pas à attendre que le calendrier parlementaire se libère. S’il est adopté dans les mêmes termes, ce texte donnera enfin à notre pays une loi consacrée à l’adaptation au changement climatique. Ses effets dépendront ensuite beaucoup des décrets d’application, monsieur le ministre ; nous serons donc attentifs à ce qu’ils soient pris rapidement.\nComme en première lecture, le groupe Horizons & indépendants votera en faveur de ce texte."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 172,
+          "texte": "La parole est à M. Frédéric Maillot."
+        },
+        {
+          "orateur": "M. Frédéric Maillot (GDR)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA796010",
+          "ordre": 173,
+          "texte": "En octobre 2025, les cyclones Melissa et Jerry ; en février 2025, le cyclone Garance ; en juillet 2024, l’ouragan Beryl ; en janvier 2024, le cyclone Belal : ces cyclones sont autant d’exemples que le changement climatique est non pas un épiphénomène mais une réalité. Lorsqu’ils passent, ce sont des vies de famille qui sont détruites du jour au lendemain, des entreprises qui perdent leurs outils de travail et des villes qui doivent se reconstruire.\nS’adapter n’est plus une option, c’est une nécessité. Je tiens à saluer le progrès que constitue ce texte, qui reconnaît le besoin d’une politique nationale d’adaptation, renforce la prévention et fait évoluer notre système d’assurance vers une logique de réparation résiliente.\nComment s’adapter et réparer les dégâts causés par les cyclones lorsqu’un nombre croissant d’assurances se retirent du marché ? Je tiens à le dire ici : je déplore que la proposition de loi n’aborde pas la question du retrait progressif des assurances, notamment dans les péi dits d’outre-mer. En outre-mer, les questions qui se posent ne sont plus de savoir comment indemniser ni comment trouver des assureurs à la hauteur ; les garanties se réduisent, les primes augmentent, les contrats deviennent plus difficiles à obtenir et certaines entreprises ne trouvent tout simplement plus d’assurance. Le problème concerne notamment des secteurs essentiels, comme le transport – y compris le transport scolaire. La situation est inquiétante. Comment s’adapter quand les assureurs préfèrent s’en aller ? J’ai maintes fois dressé ce constat dans cet hémicycle et en commission mais le problème reste à ce jour sans écho ni solution.\nLes péi dits d’outre-mer ne peuvent pas être les grands oubliés de la politique nationale d’adaptation. Le recul du trait de côte et la montée des eaux touchent nos territoires de plein fouet et nous ne voulons pas en devenir les premières victimes, comme le Vanuatu ou Saint-Pierre-et-Miquelon. Déplacer des villages ou reconstruire des écosystèmes entiers ne se fait pas a posteriori ; cela s’anticipe et doit être pensé en amont des catastrophes. Nous ne pouvons pas accepter que l’exposition géographique aux risques s’accompagne d’une double peine : subir davantage les conséquences du changement climatique et être progressivement privé d’accès à l’assurance.\nLe régime des catastrophes naturelles repose sur un principe fondamental, celui de la solidarité nationale et de la mutualisation des risques. Ce principe doit pleinement bénéficier aux outre-mer. Il faut donc aller plus loin : travailler sur les conditions de réassurance, favoriser la mutualisation, envisager des mécanismes incitatifs pour maintenir les assureurs sur ces territoires et adapter les dispositifs nationaux aux réalités ultramarines.\nPenser l’adaptation des assurances face aux catastrophes naturelles suppose également de prendre en considération la diversité des aléas auxquels nos territoires sont confrontés car les risques ne se limitent pas aux cyclones. La Réunion est exposée aux fortes précipitations, aux glissements de terrain et aux risques volcaniques. Nos frères et sœurs des Antilles sont confrontés aux séismes, aux éruptions volcaniques, à l’érosion côtière et à l’échouement massif des sargasses.\nSi elle ne prend pas en considération ces spécificités, notre politique de prévention et d’indemnisation ne pourra pas répondre efficacement aux besoins des populations. Inclure la possibilité de financer, par le fonds Barnier, des études et des diagnostics expérimentaux portant notamment sur les phénomènes d’échouement des sargasses est une nécessité. Je regrette donc que cette disposition ait été remise en cause. Les sargasses ne sont pas simplement un problème de déchets ou de nuisance touristique. Le financement du ramassage des sargasses et celui de la prévention des dommages qu’elles provoquent sont deux choses différentes. Nous avons besoin d’une stratégie globale, de moyens financiers pérennes et d’une véritable solidarité de l’État.\nAu fond, le problème que je soulève ici dépasse largement la seule question de l’assurance. Il concerne notre capacité à garantir l’égalité entre les territoires de la République face aux conséquences du changement climatique. Je formule donc trois exigences : une véritable stratégie de maintien de l’offre assurantielle dans les péi dits d’outre-mer, pour que les familles, les entreprises et les collectivités puissent continuer à s’assurer ; des financements spécifiques pour anticiper les risques et protéger les populations ; une politique d’adaptation qui prenne réellement en compte la diversité des territoires et de leurs aléas, des cyclones aux séismes, de l’érosion côtière aux sargasses.\nNous ne demandons pas un traitement de faveur. Nous voulons que l’égalité républicaine se traduise par des réponses adaptées aux réalités parce que l’adaptation au changement climatique ne doit pas être un privilège réservé aux territoires qui disposent déjà des moyens de se protéger.\nLe groupe GDR votera pour ce texte."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 183,
+          "texte": "La parole est à Mme Claire Marais-Beuil."
+        },
+        {
+          "orateur": "Mme Claire Marais-Beuil (RN)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841563",
+          "ordre": 184,
+          "texte": "Il y a quinze jours, les crues frappaient de nouveau le Pas-de-Calais. Dans la circonscription de notre collègue Auguste Evrard, à Aire-sur-la-Lys et ses environs, des habitants ont été évacués en barque au petit matin. À Ramecourt, dans celle de notre collègue Emmanuel Blairy, l’eau est montée par endroits jusqu’à 1,50 mètre. À Frévent, à Fruges, à Blangy-sur-Ternoise, dans le Montreuillois et jusque dans le département du Nord, des familles ont été chassées de chez elles par les eaux. Je salue les sapeurs-pompiers, les forces de l’ordre, les agents des collectivités et les maires, mobilisés jour et nuit. Aujourd’hui, ces familles trient encore ce qui peut être sauvé, attendent toujours l’expert de leur assureur et se demandent ce qui restera à leur charge.\nPlusieurs communes en sont à la quatrième, voire à la sixième reconnaissance de l’état de catastrophe naturelle en cinq ans. Trois ans après les crues historiques de l’hiver 2023-2024, comment accepter que les mêmes territoires subissent encore les mêmes drames ? Le climat change. La résignation n’est pas une politique.\nLe groupe Rassemblement national l’a dit dès la première lecture : oui à l’adaptation, mais non à une écologie qui taxe et fragilise nos concitoyens. Il ne faut pas que l’adaptation retombe sur ceux qui ont déjà tant perdu.\nNotre position tient en trois principes. D’abord, l’État doit faire sa part. La protection des populations face aux risques d’inondation doit devenir une véritable priorité de l’action publique. Avant de demander à chacun d’adapter sa maison, il faut protéger nos territoires : investir durablement dans les ouvrages de protection, entretenir les cours d’eau, lutter contre le ruissellement et mieux accompagner les communes qui ne peuvent faire face seules aux inondations. Chez nous, curer un cours d’eau ou un fossé relève souvent du parcours du combattant. Les moyens existent : sur la surprime que paient les assurés, l’État prélève plus de 500 millions d’euros par an, alors que le fonds Barnier, qui finance la prévention, reste bloqué à 300 millions. Faire de la protection de la population une priorité, c’est d’abord lui rendre ce que les assurés paient pour elle.\nEnsuite, il faut adapter sans sanctionner. Ce texte part d’une idée juste, que nous partageons : reconstruire à l’identique une maison qui sera de nouveau inondée n’a pas de sens, et l’indemnité doit pouvoir financer des travaux qui protègent mieux. Toutefois, un sinistré n’est pas un fautif : les familles n’ont pas choisi d’habiter en zone inondable, elles ont construit ou acheté là où on le leur a permis. Majorer la franchise de celles qui refuseraient les travaux prescrits par un expert que l’assureur a lui-même mandaté, c’est les frapper deux fois : par l’eau, puis par la franchise. Celui qui refuse est rarement un négligent ; c’est plus souvent un retraité qui ne peut pas vivre des mois dans un chantier.\nEnfin, l’assurance doit rester accessible. Depuis 1982, le risque de catastrophe naturelle est partagé par tous les assurés, où qu’ils vivent, car personne n’est à l’abri : celui que l’eau épargne aujourd’hui verra peut-être demain sa maison fissurée par la sécheresse. Ce régime, il faut l’adapter, pas le détricoter. Or la surprime est déjà passée de 12 % à 20 % l’an dernier, et le texte rend sa revalorisation obligatoire au moins tous les cinq ans. Ce n’est pas une simple clause de revoyure : chacun sait dans quel sens on revoit les taux quand les sinistres se multiplient. Ce sont des hausses programmées – c’est là notre principale réserve. Chaque hausse se retrouve sur la facture des ménages, des artisans, des commerçants et des agriculteurs ; à force, certains renonceront à s’assurer et se retrouveront seuls face à la prochaine catastrophe.\nLes communes, elles, ne trouvent parfois déjà plus d’assureur : selon une mission d’information du Sénat, près d’une collectivité sur quatre a vu depuis 2023 un appel d’offres d’assurance rester sans aucune réponse. Le texte leur ouvre un recours plus simple pour obtenir une couverture – c’est un premier pas. Si une commune est sans assureur, les contribuables locaux paieront seuls les dégâts.\nNous avons défendu ces principes en commission sans être entendus. Le groupe Rassemblement national votera pourtant pour ce texte, parce qu’en permettant de reconstruire mieux qu’à l’identique, il constitue une avancée, fût-elle imparfaite, et parce que les prochains sinistrés ne peuvent pas attendre des mois de plus pour que leur indemnité finance enfin des travaux qui les protègent.\nLa suite dépend désormais du gouvernement. Les conditions de la majoration de franchise et les critères de la réparation résiliente seront fixés par décret, le taux de la surprime sera déterminé par arrêté. Monsieur le ministre, engagez-vous à instaurer une majoration plafonnée et limitée dans le temps, un droit effectif à la contre-expertise, et à ce qu’aucune hausse de la surprime n’advienne sans que le Parlement en soit informé.\nProtéger avant de réparer, indemniser sans sanctionner, assurer à un prix juste : c’est selon ces principes que nous jugerons l’application de cette loi. Nous y veillerons."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 194,
+          "texte": "La parole est à M. Emmanuel Fernandes."
+        },
+        {
+          "orateur": "M. Emmanuel Fernandes (LFI-NFP)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794786",
+          "ordre": 195,
+          "texte": "Au cours de la période 2016-2025, la température moyenne en France hexagonale et en Corse était de 2,2 degrés Celsius plus élevée qu’au début du XXe siècle. Cet été encore, nous avons connu trois vagues de chaleur, qui ont duré au total cinquante-trois jours. Plus de 8 000 décès en excès ont été recensés en raison de ces épisodes. Les sécheresses, les inondations, les incendies, les périodes de canicule, le retrait-gonflement des argiles ne sont plus des événements exceptionnels ; ils sont devenus des réalités pérennes auxquelles nos concitoyennes et concitoyens doivent faire face.\nFace au dérèglement climatique, face à ses conséquences toujours plus concrètes sur nos vies, qu’a fait le gouvernement ? Rien, ou pas grand-chose. Après bientôt dix ans de pouvoir d’Emmanuel Macron, la France n’est toujours pas prête. Le Haut Conseil pour le climat le soutient sans détour dans son dernier rapport : les infrastructures, l’aménagement du territoire, les activités économiques sont encore pensés pour un climat qui n’existe plus. Ce constat est accablant.\nDepuis dix ans, les annonces et les plans se succèdent, mais les politiques d’adaptation restent largement insuffisantes. Aucune ambition structurante, des budgets rabotés, des moyens publics sacrifiés. Le plan national d’adaptation au changement climatique est arrivé avec plus d’un an de retard. Le fonds Vert a été amputé de près des deux tiers en deux ans, passant de 2,4 milliards d’euros en 2024 à 837 millions en 2026. Les moyens humains des opérateurs publics chargés d’accompagner les collectivités sont également réduits. On demande aux communes, aux habitants, aux agriculteurs et aux services publics de faire face à des risques toujours plus importants, tout en les privant des moyens nécessaires.\nVoici le contexte dans lequel nous examinons cette proposition de loi. Face à l’immensité des besoins en matière d’adaptation, le texte cible le domaine des assurances, particulièrement exposé aux conséquences du dérèglement climatique.\nDepuis les années 1980, le coût des catastrophes naturelles a été multiplié par six. Si nous sommes d’accord avec nombre des avancées proposées, comme la volonté de favoriser des reconstructions plus résilientes après les sinistres, le fait d’inscrire des objectifs dans la loi ne suffit pas ; encore faut-il donner les moyens de les appliquer et de les traduire concrètement dans nos politiques publiques.\nOr la droite sénatoriale a considérablement affaibli le texte. Elle a notamment supprimé l’inscription de la trajectoire de référence dans les plans locaux d’urbanisme, pourtant essentielle pour intégrer les risques climatiques dans les choix d’aménagement du territoire. Comment prétendre préparer nos territoires aux bouleversements climatiques sans agir sur la manière dont nous construisons, aménageons et développons nos villes et nos communes ?\nNotre désaccord porte également sur la philosophie même du texte : il risque de transformer profondément notre régime d’indemnisation des catastrophes naturelles, le régime Cat nat. Son évolution est certes rendue nécessaire par l’explosion des sinistres, mais nous refusons qu’elle se fasse au détriment des assurés, en particulier des ménages les plus modestes.\nLe régime Cat nat est fondé sur la solidarité nationale. Nous devons préserver et renforcer ce principe, alors que le texte tend une nouvelle fois à privilégier la responsabilité individuelle. En effet, rien ne vient renforcer le rôle de l’État.\nDe plus, le texte introduit la possibilité de différencier les surprimes des particuliers et celles des entreprises, et permet le transfert des risques vers les marchés financiers. Nous nous y opposons. Ces mesures ouvrent la voie à une remise en cause de la mutualisation, qui fait toute la force du régime Cat nat, dont la surprime a déjà augmenté de 12 % à 20 % au 1er janvier 2025.\nLes primes d’assurance augmentent, certains assureurs se retirent déjà des territoires exposés, certaines collectivités ne parviennent même plus à trouver d’assureur et les conséquences du dérèglement climatique risquent de rendre toujours plus difficile l’accès à une assurance pour une partie de la population.\nDans ce contexte, nous regrettons particulièrement la suppression de la contribution supplémentaire qui devait faire davantage contribuer les propriétaires de résidences secondaires et les détenteurs de biens professionnels de grande valeur – au-delà de 20 millions d’euros. Cette mesure, pourtant limitée, permettait de faire contribuer davantage ceux qui disposent des moyens les plus importants.\nNous défendons une adaptation qui repose sur la solidarité, sur des investissements publics massifs, sur une prévention accessible à toutes et tous et sur une véritable planification écologique. Nous défendons un système d’assurance garantissant à chacune et chacun une couverture, quel que soit son territoire et quel que soit son niveau de revenu. Face aux catastrophes naturelles, la solidarité nationale doit être renforcée, non progressivement abandonnée au profit de la capacité individuelle à payer.\nLa proposition de loi contient certaines avancées, notamment en matière de prévention et d’information – nous le reconnaissons. Néanmoins, dans sa rédaction actuelle, elle demeure insuffisante et porte des reculs préoccupants en matière de solidarité assurantielle, de mutualisation et de moyens d’adaptation. Nos amendements tendent à y remédier et notre vote dépendra de leur sort. (Applaudissements sur les bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 208,
+          "texte": "La parole est à M. Nicolas Bonnet."
+        },
+        {
+          "orateur": "M. Nicolas Bonnet (EcoS)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA841507",
+          "ordre": 209,
+          "texte": "Lors de l’examen en première lecture de ce texte, nous venions de vivre le mois de février le plus pluvieux jamais mesuré – quatre-vingt-huit départements placés simultanément en vigilance crue, quarante jours de pluies consécutives. Alors que le texte revient du Sénat, nous venons de connaître le mois de juillet le plus chaud et le plus sec jamais enregistré – cinquante-trois jours de vagues de chaleur, plus de 8 000 morts prématurées dues à la chaleur.\nHasard de calendrier ? Pas vraiment. Ces événements extrêmes, meurtriers et destructeurs continueront de se multiplier – toujours plus longs, toujours plus intenses, toujours plus fréquents. Alors que les premiers effets du changement climatique se font déjà ressentir, les dégâts qu’il engendre sont à la hauteur de notre impréparation.\nQui aurait pu le prédire ? Apparemment, ni le président Macron ni Nostradamus. En revanche, les scientifiques du Giec le disent, preuves à l’appui, depuis des dizaines d’années. Rien qu’en 2026, 1 100 constructions ont été sévèrement endommagées ou détruites à la suite d’incendies de forêts ou de végétation.\nOr derrière ces maisons, il y a parfois le patrimoine et le souvenir d’une vie, partis en fumée ou détruits par l’eau. Outre les destructions soudaines dues à une catastrophe ponctuelle, nous devons aussi mesurer les drames vécus par les personnes qui voient la valeur de leur bien s’effondrer, notamment quand il est fissuré à cause du retrait-gonflement des argiles.\nBien sûr, il y a ce qu’on ne pourra jamais ni réparer, ni reconstituer, ainsi que les traumatismes qu’on ne pourra jamais complètement effacer. Cependant, notre système assurantiel devrait proposer un accompagnement à la hauteur, alors que celui-ci est actuellement un symptôme de notre impréparation.\nJe tiens à remercier notre collègue Fabrice Barusseau pour son travail sur le sujet, qui était nécessaire et dont le résultat est ô combien utile. Cette proposition de loi répond à un besoin réel, et je tiens à saluer les avancées qu’elle contient en faveur de l’adaptation au changement climatique.\nS’adapter, c’est tenir compte du climat à venir dans nos politiques publiques. C’est pourquoi je salue tout particulièrement l’article 1er, qui prévoit l’inscription du plan national d’adaptation au changement climatique et de la trajectoire de réchauffement de référence pour l’adaptation au changement climatique dans le code de l’environnement. J’avais d’ailleurs moi-même déposé, en juin 2025, une proposition de loi en ce sens.\nS’adapter, c’est aussi construire autrement en apprenant de nos faiblesses. Les mêmes causes produisent les mêmes effets : le principe de reconstruction à l’identique qui prévaut actuellement dans la gestion des sinistres est d’un autre âge. Je salue donc l’article 2 : il permet une réparation résiliente, plutôt que de s’obstiner à réparer à l’identique ; il offre également la possibilité de reconstruire ailleurs, lorsque le lieu du sinistre n’est manifestement plus pertinent.\nS’adapter, c’est assurer la juste reconnaissance de la perte matérielle, condition indispensable au dédommagement. À ce titre, je salue l’obligation d’indépendance et d’impartialité des experts prévue à l’article 3 du texte.\nS’adapter, c’est enfin éviter le détournement du dispositif Cat nat, trop précieux pour être dévoyé. Je salue ainsi la création, prévue à l’article 3, d’une procédure anti-abus permettant à la Caisse centrale de réassurance de refuser sa couverture aux assureurs qui organiseraient leur portefeuille de manière à lui transférer indûment les risques les plus élevés.\nEn revanche, au-delà de ces avancées, mon groupe s’inquiète du risque que présente un amendement du Sénat : le gouvernement aurait la possibilité de définir un taux de cotisation Cat nat différent pour les professionnels et pour les particuliers.\nTant qu’une analyse précise des contributeurs et des bénéficiaires de la garantie Cat nat n’aura pas été réalisée pour évaluer le niveau de justice sociale de ce dispositif, nous appelons solennellement le gouvernement à ne pas recourir à cette mesure, afin de ne pas modifier le poids des différents contributeurs dans les recettes de la Caisse centrale de réassurance.\nLe principe de solidarité nationale doit plus que jamais primer. C’est pourquoi nous regrettons également que le Sénat ait supprimé la surcotisation sur les résidences secondaires et les biens professionnels, qui avait été adoptée à l’Assemblée nationale.\nCes deux évolutions regrettables introduites par le Sénat ne sauraient cependant éclipser les bénéfices qu’apporteraient les avancées contenues dans le texte. C’est pourquoi nous participerons à son adoption conforme.\nNéanmoins, le système assurantiel couvrant les risques climatiques devra encore évoluer face à la hausse prévue des risques et des sinistres. Nous serons là pour poursuivre ce travail nécessaire, dans l’esprit de la sécurité sociale, celui d’un dispositif solidaire dans lequel chacun contribue selon ses moyens et reçoit selon ses besoins. (M. Romain Eskenazi applaudit.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 224,
+          "texte": "La parole est à M. Romain Eskenazi."
+        },
+        {
+          "orateur": "M. Romain Eskenazi (SOC)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA842195",
+          "ordre": 225,
+          "texte": "Il s’agit du premier texte de l’histoire de la République tendant à inscrire dans la loi la nécessaire adaptation au changement climatique. Comme nous avons pu le constater ces dernières années, y compris cet été, les inondations, les sécheresses et les incendies se multiplient et le retrait-gonflement des argiles cause des dégâts croissants.\nLe changement climatique ne relève plus de l’opinion politique ; tout le monde en convient désormais, il s’agit d’une réalité scientifique. L’adaptation devient une nécessité absolue : voilà le sens du texte proposé par notre collègue Fabrice Barusseau, que je remercie pour son travail de fond particulièrement technique, notamment en matière d’assurances.\nPourtant, en dépit de ces phénomènes que tout le monde constate – en France hexagonale comme dans les outre-mer, dans nos campagnes comme dans nos villes, en montagne comme sur les littoraux –, nous avons connu des reculs, en particulier pendant la législature en cours. Selon une philosophie de plus en plus répandue, il faudrait supprimer les lois, les normes et les règles et laisser filer, comme si nier la réalité du changement climatique pouvait nous empêcher d’en subir les conséquences.\nCe texte propose exactement l’inverse : il aborde de front la nécessité impérieuse de l’adaptation. En effet, il faut agir en amont pour faire face au réchauffement climatique. Adapter nos territoires, nos lois, notre politique d’aménagement du territoire, repenser nos infrastructures, nos modes de déplacement et de production, de l’agriculture à l’industrie, devient une nécessité absolue et exige une véritable planification. Cette proposition de loi en est une première étape.\nIl est vrai que le Sénat a modifié le texte et que certaines mesures sont regrettables. Cependant, des avancées ont également été apportées – elles donnent tout son sens à notre système législatif à deux Chambres : certains dispositifs tendent à rendre la loi plus opérationnelle, à préciser les aspects financiers, à prendre en considération les vulnérabilités sanitaires et à y associer le Conseil national d’évaluation des normes (Cnen).\nLe phénomène de retrait-gonflement des argiles est également mieux appréhendé, afin d’aboutir à une véritable politique en la matière. Ainsi, les habitants pourront déménager si l’état de leur logement ne leur permet pas d’y rester. La véritable avancée du texte consiste néanmoins à passer d’une reconstruction à l’identique à une reconstruction résiliente, prenant en compte le dérèglement climatique et les adaptations qu’il impose.\nLe Sénat a également voulu pérenniser le système Cat nat, qui repose sur la solidarité nationale. Une revalorisation des surprimes est toutefois inévitable, et le texte en prévoit une tous les cinq ans. L’augmentation des moyens dédiés à la prévention des risques, en complément de ceux du fonds Barnier, garantira la pérennité du dispositif.\nEn conclusion, je m’adresserai à nos collègues du groupe Insoumis : après une législature de reculs sur le plan environnemental, nous ne pouvons plus attendre ; le mieux est parfois l’ennemi du bien et, dans l’ensemble du territoire, des habitants attendent ce texte. Or l’adoption d’un seul amendement empêcherait son adoption conforme, donc son adoption au cours de cette législature : elle serait reportée à la suivante, alors que nous ne savons pas quelle sera la composition de la prochaine Chambre, qui sera élue dans quelques mois. Une telle loi est pourtant essentielle pour les collectivités comme pour les sinistrés, qui attendent une évolution législative pour pouvoir reconstruire leur vie.\nCertes, le texte n’est pas parfait et nous aurions souhaité qu’il aille plus loin, mais le rapport de force politique actuel ne le permet malheureusement pas. Il s’agit d’une première étape.\nChers collègues présents dans l’hémicycle – nous ne sommes pas nombreux ce matin –, je vous demande de prendre la mesure du sens de notre vote : voulons-nous rester dans l’histoire comme les dix députés qui auront posé la première pierre d’une grande politique d’adaptation au changement climatique, laquelle structurera nos politiques publiques en la matière, ou comme ceux qui auront empêché l’adoption d’un texte qui apportait enfin une première réponse aux sinistrés des catastrophes naturelles ?"
+        },
+        {
+          "orateur": "M. Éric Bothorel",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA642695",
+          "ordre": 235,
+          "texte": "Il a raison !"
+        },
+        {
+          "orateur": "M. Romain Eskenazi",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA842195",
+          "ordre": 236,
+          "texte": "Je vous appelle donc toutes et tous à la responsabilité et vous invite à adopter conforme la proposition de loi. En dépit des apparences, nous nous apprêtons à voter un texte historique, très attendu par nos concitoyens. (Applaudissements sur les bancs des groupes EPR et SOC. – M. le rapporteur applaudit également.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 237,
+          "texte": "La discussion générale est close."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4250714",
+      "valeurPtsOdj": "2",
+      "titre": "Discussion des articles",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 239,
+          "texte": "J’appelle maintenant les articles de la proposition de loi sur lesquels les deux assemblées n’ont pu parvenir à un texte identique."
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4250716",
+      "valeurPtsOdj": "2",
+      "titre": "Article 1er",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 241,
+          "texte": "La parole est à M. Emmanuel Fernandes, pour soutenir l’amendement no 4."
+        },
+        {
+          "orateur": "M. Emmanuel Fernandes",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794786",
+          "ordre": 242,
+          "texte": "Cet amendement tend à inscrire un principe essentiel dans notre politique d’adaptation au changement climatique : la prévention de la maladaptation. En effet, toutes les mesures présentées comme des réponses au dérèglement climatique ne sont pas nécessairement des solutions durables. Certaines peuvent même aggraver les vulnérabilités qu’elles sont censées réduire, ou compromettre nos capacités d’adaptation à l’avenir.\nLa situation de nos écoles face aux vagues de chaleur en est une illustration : faute d’avoir engagé suffisamment tôt les investissements nécessaires dans la rénovation thermique des bâtiments, nous sommes aujourd’hui contraints de rechercher des solutions dans l’urgence, notamment en installant des équipements de rafraîchissement.\nNous ne contestons évidemment pas la nécessité de tels équipements lorsqu’ils sont indispensables pour des enfants, des patients ou des personnes âgées. C’est d’ailleurs précisément pour cela qu’il est explicitement prévu dans notre amendement que la prévention de la maladaptation ne doit pas faire obstacle aux mesures nécessaires à la protection des populations vulnérables. Néanmoins, ces équipements ne peuvent pas devenir la réponse principale à la chaleur. Ils doivent compléter une politique de long terme fondée sur l’isolation, les protections solaires, la végétalisation et la rénovation des bâtiments. L’adaptation ne peut pas se résumer à gérer les conséquences du dérèglement climatique dans l’urgence ; elle doit anticiper les risques, réduire durablement nos vulnérabilités et éviter de créer de nouvelles dépendances."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 245,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "M. Fabrice Barusseau",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840829",
+          "ordre": 246,
+          "texte": "Je l’ai dit en commission : j’émettrai un avis défavorable sur tous les amendements.\nJ’avais déjà indiqué en commission que celui-ci était satisfait et j’avais fourni les références des textes auxquels tenait mon argumentaire ; vous n’en déposez pas moins de nouveau un amendement en ce sens.\nL’obstination, c’est bien, cela fait évoluer les choses, mais lorsqu’elle va à l’encontre de la protection des biens et des personnes, elle n’est guère constructive et devient même vraiment dommageable pour toutes celles et tous ceux qui attendent des solutions en matière de reconstruction résiliente – en cet instant, je pense bien sûr à ceux qui ont subi des inondations, mais aussi à ceux qui voient leur maison se fissurer, parfois se détruire. Nous avons besoin de leur apporter très rapidement des réponses.\nAvis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 250,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "M. Mathieu Lefèvre",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA795386",
+          "ordre": 251,
+          "texte": "L’enjeu crucial que constitue la prévention de la maladaptation est déjà pris en compte de manière transversale dans le plan national d’adaptation au changement climatique, dont la proposition de loi prévoit l’inscription dans la loi. C’est pourquoi l’amendement est satisfait – le gouvernement partage l’idée que les solutions d’adaptation ne doivent pas entraîner une augmentation de nos émissions de gaz à effet de serre ni une destruction de notre biodiversité.\nAvis défavorable."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 253,
+          "texte": "(L’amendement no 4 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 254,
+          "texte": "Sur l’amendement no 5, je suis saisi par le groupe Socialistes et apparentés d’une demande de scrutin public.\n Le scrutin est annoncé dans l’enceinte de l’Assemblée nationale.\nLa parole est à Mme Murielle Lepvraud, pour soutenir les amendements nos 5 et 6, qui peuvent faire l’objet d’une présentation groupée."
+        },
+        {
+          "orateur": "Mme Murielle Lepvraud",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA793532",
+          "ordre": 256,
+          "texte": "Les conséquences du dérèglement climatique ne touchent pas toutes les personnes de la même manière : à exposition égale, elles peuvent être rendues beaucoup plus graves par l’âge, l’état de santé, le niveau des ressources ou l’état du logement.\nL’été 2026 l’a une nouvelle fois montré : lors de la canicule de juin, sur plus de 5 700 décès supplémentaires par rapport à la mortalité normale, près des deux tiers concernaient des personnes de plus de 75 ans ; l’épisode suivant a donné lieu à un constat similaire.\nCes inégalités face à la chaleur tiennent aussi aux conditions de logement : alors que 65 % des ménages, durant ce même été, ont souffert d’un excès de chaleur chez eux, cette proportion atteint 75 % parmi les bénéficiaires du chèque énergie.\nL’adaptation au changement climatique ne peut être pensée uniquement sur le plan des infrastructures ; elle doit répondre à une exigence de justice sociale, protéger en priorité celles et ceux qui disposent de moins de moyens pour faire face à ces conséquences. C’est pourquoi nous proposons notamment d’expliciter que le plan national d’adaptation au changement climatique accorde aux plus vulnérables une attention particulière."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 260,
+          "texte": "Quel est l’avis de la commission sur ces deux amendements ?"
+        },
+        {
+          "orateur": "M. Fabrice Barusseau",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840829",
+          "ordre": 261,
+          "texte": "Les chiffres de la surmortalité au cours de l’été 2026 justifient pleinement votre intention. Cependant, celle-ci est déjà largement satisfaite, puisque le texte prévoit que ce plan vise à réduire les « vulnérabilités physiques, sanitaires, économiques et sociales [de la nation] à l’évolution du climat » – l’adjectif « sanitaires » ayant été ajouté par les sénateurs. L’âge, la santé, la situation sociale, le logement relèvent de ces notions ; ajouter l’énumération que vous souhaitez risquerait d’exclure d’autres catégories, ce qui rendrait votre initiative contre-productive.\nAvis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 263,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "M. Mathieu Lefèvre",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA795386",
+          "ordre": 264,
+          "texte": "Même avis.\nIl est évident, s’agissant du premier amendement, que le plan national d’adaptation au changement climatique vise à protéger l’ensemble des Français, notamment les plus vulnérables ; s’agissant du second, que la préservation de la biodiversité constitue de fait l’un de ses objectifs."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 266,
+          "texte": "Je mets aux voix l’amendement no 5."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 267,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 268,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        18\n        Nombre de suffrages exprimés                18\n        Majorité absolue                        10\n                Pour l’adoption                4\n                Contre                14",
+          "scrutinDetecte": {
+            "ordre": 268,
+            "votants": 18,
+            "exprimes": 18,
+            "majoriteAbsolue": 10,
+            "pour": 4,
+            "contre": 14,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 269,
+          "texte": "(L’amendement no 5 n’est pas adopté.)"
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 270,
+          "texte": "(L’amendement no 6 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 271,
+          "texte": "La parole est à Mme Murielle Lepvraud, pour soutenir l’amendement no 8."
+        },
+        {
+          "orateur": "Mme Murielle Lepvraud",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA793532",
+          "ordre": 272,
+          "texte": "Il tend à supprimer l’obligation que le Conseil national d’évaluation des normes rende un avis sur le plan national d’adaptation au changement climatique et sur la trajectoire de réchauffement de référence pour l’adaptation au changement climatique. Le Cnen ne possède aucune expertise scientifique ; pour éclairer nos choix, nous disposons déjà d’instances compétentes, comme le Conseil national de la transition écologique (CNTE) ou le Haut Conseil pour le climat.\nCe qui pèse aujourd’hui sur les collectivités, ce n’est pas un excès de normes environnementales, c’est le manque de moyens destinés à protéger les habitants et à adapter les territoires. Oxfam estime leurs besoins d’investissement en la matière à 1,5 milliard d’euros par an, alors que le soutien direct de l’État s’élevait en 2025 à 464 millions et que 82 % des communes ont vu leurs dépenses d’assurance multirisques augmenter entre 2020 et 2024.\nVoilà les difficultés concrètes auxquelles ces collectivités sont confrontées ; elles ont besoin de financement, d’ingénierie et d’un accompagnement de l’État. La priorité devrait consister à leur donner les moyens de faire face au dérèglement climatique, non à multiplier les procédures tout en invoquant paradoxalement la simplification administrative."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 275,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "M. Fabrice Barusseau",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840829",
+          "ordre": 276,
+          "texte": "Je partage vos réserves dans une certaine mesure ; il ne faudrait pas que cet avis du Cnen, ajouté par le Sénat, se traduise par un alourdissement, un allongement des procédures. Toutefois, cet avis pourra aussi éclairer l’incidence du Pnacc et de la Tracc sur les collectivités, qui sont en première ligne, et faire mieux prendre en considération les enjeux rencontrés en amont par celles-ci. Cela permettrait d’améliorer l’efficacité du Pnacc, qui repose avant tout sur elles.\nJ’avoue avoir été un peu surpris en lisant l’exposé sommaire de l’amendement. « Nous refusons que la simplification serve de cheval de Troie à la déréglementation environnementale », écrivez-vous. Or c’est bien un amendement de simplification que vous nous soumettez, puisque vous entendez éviter que l’avis du Cnen ralentisse l’adoption du Pnacc.\nPour que cet objectif soit atteint, il faudrait que le Cnen soit saisi en même temps que le CNTE et le Haut Conseil pour le climat et qu’il rende son avis en même temps qu’eux. Je demande au gouvernement d’en tenir compte dans les futurs décrets d’application du texte.\nAvis défavorable."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 280,
+          "texte": "(L’amendement no 8, repoussé par le gouvernement, n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 281,
+          "texte": "Sur les amendements nos 9 et 7 ainsi que sur l’article 1er, je suis saisi par le groupe Socialistes et apparentés de demandes de scrutin public.\n Les scrutins sont annoncés dans l’enceinte de l’Assemblée nationale.\n La parole est à Mme Murielle Lepvraud, pour soutenir l’amendement no 9."
+        },
+        {
+          "orateur": "Mme Murielle Lepvraud",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA793532",
+          "ordre": 282,
+          "texte": "Il vise à supprimer la réserve introduite par le Sénat concernant l’intégration de la trajectoire de réchauffement de référence pour l’adaptation au changement climatique aux plans de prévention des risques naturels prévisibles (PPRN). C’est précisément le rôle de ces plans que d’anticiper les risques auxquels nos territoires seront confrontés demain : on ne peut continuer à planifier la prévention des inondations, des submersions, des mouvements de terrain, en se fondant uniquement sur les données climatiques du passé. La Cour des comptes souligne d’ailleurs que la couverture du territoire par ces plans progresse trop lentement et que nombre de ceux qui existent sont déjà obsolètes.\nLes conséquences sont pourtant considérables : près de 18 millions de personnes vivent dans des zones potentiellement exposées à l’inondation par débordement des cours d’eau ; le retrait-gonflement des argiles provoque déjà des dégâts importants. L’absence de données suffisamment précises ne doit pas servir de prétexte à l’inaction, elle doit au contraire nous inciter à améliorer notre connaissance des risques et renforcer les outils de prévention. Nous devons organiser la protection des populations avant que ne surviennent les catastrophes et non intervenir une fois les dégâts constatés."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 284,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "M. Fabrice Barusseau",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840829",
+          "ordre": 285,
+          "texte": "J’ai déjà fourni mon argumentaire. Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 286,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "M. Mathieu Lefèvre",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA795386",
+          "ordre": 287,
+          "texte": "Même avis."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 288,
+          "texte": "Je mets aux voix l’amendement no 9."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 289,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 290,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        20\n        Nombre de suffrages exprimés                20\n        Majorité absolue                        11\n                Pour l’adoption                4\n                Contre                16",
+          "scrutinDetecte": {
+            "ordre": 290,
+            "votants": 20,
+            "exprimes": 20,
+            "majoriteAbsolue": 11,
+            "pour": 4,
+            "contre": 16,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 291,
+          "texte": "(L’amendement no 9 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 292,
+          "texte": "Sur les articles 1er bis, 2 et 2 bis, je suis saisi par le groupe Socialistes et apparentés de demandes de scrutin public.\n Les scrutins sont annoncés dans l’enceinte de l’Assemblée nationale.\n La parole est à M. Emmanuel Fernandes, pour soutenir l’amendement no 7."
+        },
+        {
+          "orateur": "M. Emmanuel Fernandes",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794786",
+          "ordre": 293,
+          "texte": "Il vise à rétablir l’obligation – adoptée par notre assemblée puis supprimée par le Sénat – d’intégrer les projections climatiques de la Tracc aux plans locaux d’urbanisme (PLU). Ceux-ci déterminent l’organisation de notre territoire, fixent les zones constructibles, encadrent l’implantation des bâtiments, définissent les espaces naturels et agricoles à préserver ; ils seraient indispensables à l’anticipation, lors des choix d’aménagement, des conséquences du dérèglement climatique. Les plans climat-air-énergie territoriaux (PCAET) et les PPRN, dont le Sénat a privilégié le renforcement, sont des outils utiles, mais ne sauraient être substitués aux PLU, dont ils ne remplissent pas la fonction.\nComment prétendre adapter nos territoires si les documents qui en organisent concrètement l’aménagement ne tiennent pas compte du climat auxquels ces mêmes territoires seront exposés demain ? Canicules, sécheresses, inondations doivent être anticipées dès aujourd’hui dans les décisions d’urbanisme – c’est d’ailleurs ce que vous souteniez, monsieur le rapporteur, lors de la première lecture. L’argument des contraintes administratives ne peut justifier que l’on renonce à cette ambition : les collectivités doivent disposer des moyens humains et financiers nécessaires à leur mission. Il faut donc que la planification urbaine, enfin, prenne pleinement en considération ces projections climatiques."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 295,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "M. Fabrice Barusseau",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840829",
+          "ordre": 296,
+          "texte": "Cette suppression, que je regrette, était exigée en vue du compromis nécessaire à l’adoption du texte en termes conformes. Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 297,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "M. Mathieu Lefèvre",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA795386",
+          "ordre": 298,
+          "texte": "Le gouvernement considère que l’intégration de ces projections aux plans de prévention des risques naturels prévisibles et aux PCAET permettra justement de territorialiser la trajectoire nationale qu’est la Tracc, facilitant une déclinaison au sein des PLU. Au contraire, une obligation supplémentaire concernant ces derniers fragiliserait les documents d’urbanisme existants et favoriserait le contentieux.\nAvis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 300,
+          "texte": "Je mets aux voix l’amendement no 7."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 301,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 302,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        20\n        Nombre de suffrages exprimés                18\n        Majorité absolue                        10\n                Pour l’adoption                4\n                Contre                14",
+          "scrutinDetecte": {
+            "ordre": 302,
+            "votants": 20,
+            "exprimes": 18,
+            "majoriteAbsolue": 10,
+            "pour": 4,
+            "contre": 14,
+            "abstention": 2
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 303,
+          "texte": "(L’amendement no 7 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 304,
+          "texte": "Je mets aux voix l’article 1er."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 305,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 306,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        22\n        Nombre de suffrages exprimés                22\n        Majorité absolue                        12\n                Pour l’adoption                18\n                Contre                4",
+          "scrutinDetecte": {
+            "ordre": 306,
+            "votants": 22,
+            "exprimes": 22,
+            "majoriteAbsolue": 12,
+            "pour": 18,
+            "contre": 4,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 307,
+          "texte": "(L’article 1er est adopté.)"
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10351,
+          "id": "VTANR5L17V10351",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 9 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 18,
+          "exprimes": 18,
+          "pour": 4,
+          "contre": 14,
+          "abstention": 0,
+          "ordre": 268
+        },
+        {
+          "numero": 10352,
+          "id": "VTANR5L17V10352",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 7 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 20,
+          "exprimes": 20,
+          "pour": 4,
+          "contre": 16,
+          "abstention": 0,
+          "ordre": 290
+        },
+        {
+          "numero": 10350,
+          "id": "VTANR5L17V10350",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 5 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "exact",
+          "votants": 20,
+          "exprimes": 18,
+          "pour": 4,
+          "contre": 14,
+          "abstention": 2,
+          "ordre": 302
+        },
+        {
+          "numero": 10353,
+          "id": "VTANR5L17V10353",
+          "sort": "adopté",
+          "titreVote": "l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 22,
+          "exprimes": 22,
+          "pour": 18,
+          "contre": 4,
+          "abstention": 0,
+          "ordre": 306
+        }
+      ]
+    },
+    {
+      "idSyceron": "4250870",
+      "valeurPtsOdj": "2",
+      "titre": "Article 1er bis",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 309,
+          "texte": "Je mets aux voix l’article 1er bis."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 310,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 311,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        22\n        Nombre de suffrages exprimés                18\n        Majorité absolue                        10\n                Pour l’adoption                18\n                Contre                0",
+          "scrutinDetecte": {
+            "ordre": 311,
+            "votants": 22,
+            "exprimes": 18,
+            "majoriteAbsolue": 10,
+            "pour": 18,
+            "contre": 0,
+            "abstention": 4
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 312,
+          "texte": "(L’article 1er bis est adopté.)"
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10355,
+          "id": "VTANR5L17V10355",
+          "sort": "adopté",
+          "titreVote": "l'article 2 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 22,
+          "exprimes": 18,
+          "pour": 18,
+          "contre": 0,
+          "abstention": 4,
+          "ordre": 311
+        }
+      ]
+    },
+    {
+      "idSyceron": "4250875",
+      "valeurPtsOdj": "2",
+      "titre": "Article 1er ter",
+      "interventions": [
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 314,
+          "texte": "(L’article 1er ter est adopté.)"
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4250877",
+      "valeurPtsOdj": "2",
+      "titre": "Article 2",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 316,
+          "texte": "La parole est à M. Mickaël Cosson."
+        },
+        {
+          "orateur": "M. Mickaël Cosson",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA793520",
+          "ordre": 317,
+          "texte": "Nous apportons notre soutien à cet article : face au changement climatique, l’adaptation de nos constructions, de nos règles est nécessaire. Toutefois, il nous faut considérer également celle des risques juridiques. Certaines incertitudes demeurent ; pour qu’assureurs et experts, notamment, puissent préparer l’application du futur dispositif, j’aurais deux questions à poser à M. le ministre.\nD’une part, si le texte prévoit expressément une stipulation contractuelle lorsque l’indemnité dépasse la valeur du bien assuré, il ne précise rien lorsqu’elle dépasse le coût des travaux de réparation à l’identique. Pourriez-vous nous confirmer que dans ce cas les conditions de prise en charge du surcoût auront également été définies dans le contrat d’assurance ?\nD’autre part, le Sénat a introduit dans l’article une exception à l’obligation de réparation résiliente : « L’assuré n’est pas réputé avoir refusé de réaliser les travaux lorsque, ne disposant pas de la maîtrise juridique nécessaire à leur réalisation, il justifie avoir accompli les diligences nécessaires pour en permettre l’exécution. » Qu’entend-on par l’absence de maîtrise juridique et quelles diligences seront attendues de nos concitoyens ?"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 320,
+          "texte": "Je mets aux voix l’article 2."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 321,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 322,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        23\n        Nombre de suffrages exprimés                17\n        Majorité absolue                        9\n                Pour l’adoption                16\n                Contre                1",
+          "scrutinDetecte": {
+            "ordre": 322,
+            "votants": 23,
+            "exprimes": 17,
+            "majoriteAbsolue": 9,
+            "pour": 16,
+            "contre": 1,
+            "abstention": 6
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 323,
+          "texte": "(L’article 2 est adopté.)"
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10356,
+          "id": "VTANR5L17V10356",
+          "sort": "adopté",
+          "titreVote": "l'article 2 bis de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 23,
+          "exprimes": 17,
+          "pour": 16,
+          "contre": 1,
+          "abstention": 6,
+          "ordre": 322
+        }
+      ]
+    },
+    {
+      "idSyceron": "4250886",
+      "valeurPtsOdj": "2",
+      "titre": "Article 2 bis",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 325,
+          "texte": "Je mets aux voix l’article 2 bis."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 326,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 327,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        24\n        Nombre de suffrages exprimés                18\n        Majorité absolue                        10\n                Pour l’adoption                18\n                Contre                0",
+          "scrutinDetecte": {
+            "ordre": 327,
+            "votants": 24,
+            "exprimes": 18,
+            "majoriteAbsolue": 10,
+            "pour": 18,
+            "contre": 0,
+            "abstention": 6
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 328,
+          "texte": "(L’article 2 bis est adopté.)"
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10354,
+          "id": "VTANR5L17V10354",
+          "sort": "adopté",
+          "titreVote": "l'article premier bis de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "exact",
+          "votants": 24,
+          "exprimes": 18,
+          "pour": 18,
+          "contre": 0,
+          "abstention": 6,
+          "ordre": 327
+        }
+      ]
+    },
+    {
+      "idSyceron": "4250891",
+      "valeurPtsOdj": "2",
+      "titre": "Article 3",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 330,
+          "texte": "Je suis saisi de deux amendements, nos 14 et 1, pouvant être soumis à une discussion commune.\n L’amendement no 14 fait l’objet d’une demande de scrutin public par le groupe Socialistes et apparentés, de même que l’article 3.\n Les scrutins sont annoncés dans l’enceinte de l’Assemblée nationale.\n La parole est à M. Emmanuel Fernandes, pour soutenir les amendements."
+        },
+        {
+          "orateur": "M. Emmanuel Fernandes",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794786",
+          "ordre": 331,
+          "texte": "L’amendement no 14 vise à rétablir deux dispositions essentielles en vue de préserver le caractère de solidarité nationale qui forme la base du régime d’indemnisation des catastrophes naturelles. Nous refusons que certaines catégories d’entreprises bénéficient d’un taux de surprime réduit, au détriment du financement collectif du régime ; nous proposons au contraire une contribution supplémentaire ciblée sur les biens professionnels et les locaux d’habitation dont la valeur assurée dépasse 20 millions d’euros, à l’exclusion de ceux qui appartiennent à des collectivités territoriales ou à leurs groupements. Plutôt que de faire payer d’autant plus que l’assuré est plus exposé aux risques, nous défendons un modèle où contribueraient davantage ceux qui disposent des biens les plus importants et des capacités financières les plus élevées.\nLe régime Cat nat repose, je le répète, sur le principe fondamental de la mutualisation des risques à l’échelle nationale : chacun contribue, indépendamment de son exposition aux catastrophes naturelles, et cette solidarité permet que soient couverts les territoires les plus exposés. Abaisser de 20 % à 10 % la contribution de certaines entreprises, qui fournissent environ 45 % de ce financement, fragiliserait directement celui-ci, puisqu’il en résulterait une diminution de 22,5 % des recettes dans un contexte où le coût des sinistres climatiques ne cesse d’augmenter.\nIl convient de faire contribuer davantage les assurés qui en ont les moyens, plutôt que de faire peser toujours plus lourdement le coût des catastrophes naturelles sur l’ensemble des ménages. C’est une question de justice sociale, mais aussi une condition pour préserver durablement le financement solidaire du régime Cat nat. (Applaudissements sur quelques bancs du groupe LFI-NFP.)\nDans le même esprit, l’amendement no 1 vise à rétablir la rédaction adoptée par l’Assemblée en première lecture, qui prévoit un réexamen de la surprime Cat nat tous les cinq ans, sans en rendre la revalorisation automatique. Une hausse des cotisations ne doit pas être mécanique : elle doit être justifiée par la situation financière du régime et par l’évolution réelle de ses besoins. Or la rédaction issue du Sénat rend cette revalorisation obligatoire, quelle que soit la situation du régime. C’est d’autant plus problématique que la part des cotisations d’assurance habitation reversée sous forme d’indemnités est passée de 58,5 % en 2024 à 52,8 % en 2025.\nNous proposons donc de maintenir un réexamen quinquennal, en ne permettant de revaloriser la surprime que lorsque c’est nécessaire. Nous reviendrions ainsi à la version initiale du texte. (Applaudissements sur quelques bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 336,
+          "texte": "Quel est l’avis de la commission sur ces deux amendements ?"
+        },
+        {
+          "orateur": "M. Fabrice Barusseau",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840829",
+          "ordre": 337,
+          "texte": "Je ne crois pas que ces modifications justifient de mettre en péril l’adoption conforme du texte – donc, en pratique, le texte tout entier.\nD’abord, le Sénat n’a fait qu’instaurer une faculté de modulation : rien n’oblige le gouvernement à s’en saisir.\nEnsuite, le texte du Sénat prévoit que les entreprises peuvent se voir appliquer un taux différent de celui des particuliers : il n’y est pas écrit qu’il sera inférieur. Si un autre gouvernement arrivait aux responsabilités au printemps prochain, nous pourrions aussi augmenter le taux applicable aux entreprises, comme nous l’envisagions dans la version initiale du texte.\nVous avez tenu compte de la remarque que je vous avais faite en commission, indiquant que votre amendement aurait touché les collectivités territoriales. Vous proposez donc d’exclure de la modulation de la surprime les biens qui leur appartiennent. Or cette exclusion est contraire à la jurisprudence que le Conseil d’État a établie dans son avis contentieux Société Jean-Louis Bernard Consultants de 2000. En pratique, le juge écarterait votre exception et obligerait les collectivités à payer ce taux de surprime plus élevé, au moins pour tous leurs biens de nature industrielle et commerciale.\nEnfin, s’agissant des résidences secondaires, la formulation que nous avions retenue en première lecture posait de nombreuses difficultés, notamment pour les militaires et les fonctionnaires qui bénéficient d’un logement de fonction. Le bien immobilier dont ils sont propriétaires est alors considéré comme une résidence secondaire. Inclure toutes les résidences secondaires, comme vous le proposez, risquerait d’entraîner trop d’effets de bord.\nAvis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 343,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "M. Mathieu Lefèvre",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA795386",
+          "ordre": 344,
+          "texte": "Je réponds d’abord à M. Cosson : les modalités de dépassement peuvent évidemment être prévues dans le contrat ou proposées par l’assureur au moment de l’indemnisation. S’agissant de la maîtrise des travaux, le Sénat a soulevé un point important. Prenez l’exemple d’un locataire dont le propriétaire ne ferait pas les travaux. Il ne faudrait pas que le locataire en soit tenu pour responsable. Le décret permettra de clarifier ce type de situation.\nJ’en viens aux amendements, qui sont importants.\nS’agissant de la modulation des primes des particuliers en fonction de la valeur du bien, je rappelle que les primes d’assurance sont d’ores et déjà assises sur la valeur du bien assuré, et que les entreprises sont contributrices nettes au régime des catastrophes naturelles. L’adoption de ces amendements fragiliserait considérablement le régime, en le démutualisant et en le déstabilisant.\nLa disposition prise par le gouvernement tient compte d’un fait que l’amendement méconnaît : la réassurance est un marché mondial. Une entreprise peut se réassurer ailleurs qu’auprès de la Caisse centrale de réassurance si les taux sont trop élevés. Sans cette faculté de dissocier les taux, c’est le régime public de réassurance lui-même qui se trouverait fragilisé.\nEnfin, s’agissant de la revalorisation de la surprime, que vous voulez automatique tous les cinq ans, l’objectif du texte est aussi de nous donner un peu de souplesse. Il n’est d’abord pas certain que nous ayons besoin d’une revalorisation mécanique tous les cinq ans, eu égard à l’état financier du régime. Ensuite, peut-être est-il préférable de lisser les augmentations dans la durée plutôt que de connaître des ressauts brutaux comme celui de 2025.\nAvis défavorable sur les deux amendements."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 350,
+          "texte": "Je mets aux voix l’amendement no 14."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 351,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 352,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        23\n        Nombre de suffrages exprimés                23\n        Majorité absolue                        12\n                Pour l’adoption                10\n                Contre                13",
+          "scrutinDetecte": {
+            "ordre": 352,
+            "votants": 23,
+            "exprimes": 23,
+            "majoriteAbsolue": 12,
+            "pour": 10,
+            "contre": 13,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 353,
+          "texte": "(L’amendement no 14 n’est pas adopté.)"
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 354,
+          "texte": "(L’amendement no 1 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 355,
+          "texte": "La parole est à M. Emmanuel Fernandes, pour soutenir l’amendement no 2."
+        },
+        {
+          "orateur": "M. Emmanuel Fernandes",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794786",
+          "ordre": 356,
+          "texte": "Cet amendement vise à supprimer la possibilité d’appliquer des taux de surprime Cat nat différents selon que l’assuré est un particulier ou une entreprise.\nLe régime Cat nat repose – cela a été largement dit – sur le principe fondamental de mutualisation des risques. Depuis sa création, particuliers et entreprises acquittent les mêmes taux de surprime, indépendamment de leur exposition aux catastrophes naturelles. C’est cette solidarité qui garantit le financement du régime. Autoriser des taux différenciés, c’est prendre le risque de réduire la contribution de certaines entreprises et de reporter le manque à gagner sur les ménages, qui subissent déjà des hausses répétées de leurs primes d’assurance habitation.\nAlors que le coût des catastrophes naturelles augmente avec le dérèglement climatique, nous refusons que les ménages, en particulier les plus modestes, aient à supporter une part toujours plus importante de cette charge."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 359,
+          "texte": "Sur cet amendement no 2, je suis saisi par le groupe Socialistes et apparentés d’une demande de scrutin public.\n Le scrutin est annoncé dans l’enceinte de l’Assemblée nationale.\nQuel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "M. Fabrice Barusseau",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840829",
+          "ordre": 361,
+          "texte": "Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 362,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "M. Mathieu Lefèvre",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA795386",
+          "ordre": 363,
+          "texte": "Même avis."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 364,
+          "texte": "Je mets aux voix l’amendement no 2."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 365,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 366,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        25\n        Nombre de suffrages exprimés                25\n        Majorité absolue                        13\n                Pour l’adoption                9\n                Contre                16",
+          "scrutinDetecte": {
+            "ordre": 366,
+            "votants": 25,
+            "exprimes": 25,
+            "majoriteAbsolue": 13,
+            "pour": 9,
+            "contre": 16,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 367,
+          "texte": "(L’amendement no 2 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 368,
+          "texte": "Je mets aux voix l’article 3."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 369,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 370,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        23\n        Nombre de suffrages exprimés                23\n        Majorité absolue                        12\n                Pour l’adoption                17\n                Contre                6",
+          "scrutinDetecte": {
+            "ordre": 370,
+            "votants": 23,
+            "exprimes": 23,
+            "majoriteAbsolue": 12,
+            "pour": 17,
+            "contre": 6,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 371,
+          "texte": "(L’article 3 est adopté.)"
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10357,
+          "id": "VTANR5L17V10357",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 14 de M. Fernandes à l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 23,
+          "exprimes": 23,
+          "pour": 10,
+          "contre": 13,
+          "abstention": 0,
+          "ordre": 352
+        },
+        {
+          "numero": 10358,
+          "id": "VTANR5L17V10358",
+          "sort": "rejeté",
+          "titreVote": "l'amendement n° 2 de M. Fernandes à l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 25,
+          "exprimes": 25,
+          "pour": 9,
+          "contre": 16,
+          "abstention": 0,
+          "ordre": 366
+        },
+        {
+          "numero": 10359,
+          "id": "VTANR5L17V10359",
+          "sort": "adopté",
+          "titreVote": "l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 23,
+          "exprimes": 23,
+          "pour": 17,
+          "contre": 6,
+          "abstention": 0,
+          "ordre": 370
+        }
+      ]
+    },
+    {
+      "idSyceron": "4250935",
+      "valeurPtsOdj": "2",
+      "titre": "Article 3 bis A",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 373,
+          "texte": "La parole est à M. le ministre délégué."
+        },
+        {
+          "orateur": "M. Mathieu Lefèvre",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA795386",
+          "ordre": 374,
+          "texte": "Je ne veux pas allonger les débats. Comme je l’ai indiqué lors de la présentation du texte, nous avons un point de désaccord avec M. le rapporteur sur cet article. Je le dis d’emblée, ce désaccord ne doit pas nous conduire à faire échouer le texte.\nJe rappelle que le fonds Barnier a un objet bien précis : préserver les vies humaines et réduire les dommages. Or cet article l’élargit à des objets qui n’entrent pas directement dans son champ. Les sargasses, d’abord, constituent un sujet essentiel, qui appelle des réponses de politique publique ; le gouvernement en a déjà apporté. Le retrait-gonflement des argiles, ensuite, fait déjà l’objet d’un fonds dédié, expérimenté dans onze départements, dont nous avons élargi et continuerons d’élargir les critères. L’article propose en outre de financer la réduction des vulnérabilités sans passer par l’intermédiaire des collectivités. Cet article pose donc un problème de principe, eu égard à l’objet du fonds Barnier.\nIl pose également un problème budgétaire. Le gouvernement a fait l’effort de proposer de financer le fonds Barnier à hauteur de 300 millions d’euros, soit son plus haut niveau historique. Si l’on ajoute des dépenses dans une enveloppe contrainte, des choix devront nécessairement être opérés.\nEnfin, il existe un problème d’articulation entre les demandes individuelles que cet article pourrait faire émerger et la nécessité de mener les travaux de réduction des vulnérabilités en concertation avec les collectivités locales, notamment dans le cadre des programmes d’actions de prévention des inondations, les Papi. Sans cette concertation locale, on risquerait de réaliser des travaux qui ne serviraient pas à grand-chose, voire à rien.\nPour l’ensemble de ces raisons, le gouvernement a émis des réserves. Toutefois, je l’ai dit et je le répète, il ne souhaite pas pour autant faire échouer ce texte."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 379,
+          "texte": "Sur l’amendement no 11, les articles 3 bis A et 3 ter ainsi que l’ensemble de la proposition de loi, je suis saisi par le groupe Socialistes et apparentés de demandes de scrutin public.\n Les scrutins sont annoncés dans l’enceinte de l’Assemblée nationale.\nL’amendement no 11 de M. Michel Barnier, tendant à supprimer l’article, n’est pas défendu.\nJe mets aux voix l’article 3 bis A."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 382,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 383,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        25\n        Nombre de suffrages exprimés                25\n        Majorité absolue                        13\n                Pour l’adoption                25\n                Contre                0",
+          "scrutinDetecte": {
+            "ordre": 383,
+            "votants": 25,
+            "exprimes": 25,
+            "majoriteAbsolue": 13,
+            "pour": 25,
+            "contre": 0,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 384,
+          "texte": "(L’article 3 bis A est adopté.)"
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10360,
+          "id": "VTANR5L17V10360",
+          "sort": "adopté",
+          "titreVote": "l'article 3 bis A de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 25,
+          "exprimes": 25,
+          "pour": 25,
+          "contre": 0,
+          "abstention": 0,
+          "ordre": 383
+        }
+      ]
+    },
+    {
+      "idSyceron": "4250947",
+      "valeurPtsOdj": "2",
+      "titre": "Article 3 bis",
+      "interventions": [
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 386,
+          "texte": "(L’article 3 bis est adopté.)"
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4250949",
+      "valeurPtsOdj": "2",
+      "titre": "Article 3 ter",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 388,
+          "texte": "La parole est à M. Emmanuel Fernandes, pour soutenir l’amendement no 3, tendant à supprimer l’article 3 ter."
+        },
+        {
+          "orateur": "M. Emmanuel Fernandes",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA794786",
+          "ordre": 389,
+          "texte": "Introduit par le Sénat, cet article assouplit les conditions de création de nouveaux compartiments au sein des fonds de titrisation des risques assurantiels. Concrètement, il remplace l’agrément préalable de l’Autorité de contrôle prudentiel et de résolution (ACPR) par une simple procédure de notification, à laquelle l’ACPR peut éventuellement s’opposer.\nPrésentée comme une simplification, cette mesure constitue une nouvelle étape dans la financiarisation du risque climatique. En facilitant le recours aux obligations dites catastrophes, on encourage le transfert d’une partie du risque vers les marchés financiers, où les investisseurs attendent naturellement une rémunération en contrepartie de leur engagement. Ce coût se répercutera ensuite sur les assurés.\nNous contestons cette orientation. Le régime Cat nat repose sur un principe de solidarité nationale – cela a été dit et répété – et ne doit pas devenir un terrain de spéculation financière.\nEn outre, la rédaction de cet article va au-delà des seuls risques climatiques puisqu’elle supprime la procédure d’agrément pour la création de compartiments, y compris pour des opérations sans lien avec les catastrophes naturelles.\nFace à la crise de l’assurabilité, la réponse doit consister à renforcer la prévention, l’adaptation et la solidarité nationale, non à assouplir les contrôles pour faciliter la financiarisation des risques. (Applaudissements sur les bancs du groupe LFI-NFP.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 394,
+          "texte": "Quel est l’avis de la commission ?"
+        },
+        {
+          "orateur": "M. Fabrice Barusseau",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840829",
+          "ordre": 395,
+          "texte": "Avis défavorable."
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 396,
+          "texte": "Quel est l’avis du gouvernement ?"
+        },
+        {
+          "orateur": "M. Mathieu Lefèvre",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA795386",
+          "ordre": 397,
+          "texte": "Le sujet est important, et je ne voudrais pas qu’il y ait de malentendu. Comme je l’ai dit, les assureurs sont d’ores et déjà libres de choisir l’intermédiaire auprès duquel ils se réassurent, qu’il s’agisse du marché privé ou de la Caisse centrale de réassurance. Ces outils privés existent déjà ; ils permettent de développer le partage des risques de catastrophes naturelles, sans renoncer à la supervision du régulateur. L’objectif est au contraire de favoriser la structuration de ces outils de protection contre les aléas naturels en France plutôt qu’à l’étranger, où on les trouve déjà. C’est pourquoi le gouvernement est défavorable à cet amendement."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 398,
+          "texte": "(L’amendement no 3 n’est pas adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 399,
+          "texte": "Je mets aux voix l’article 3 ter."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 400,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 401,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        25\n        Nombre de suffrages exprimés                25\n        Majorité absolue                        13\n                Pour l’adoption                18\n                Contre                7",
+          "scrutinDetecte": {
+            "ordre": 401,
+            "votants": 25,
+            "exprimes": 25,
+            "majoriteAbsolue": 13,
+            "pour": 18,
+            "contre": 7,
+            "abstention": 0
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 402,
+          "texte": "(L’article 3 ter est adopté.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 403,
+          "texte": "Nous avons achevé l’examen des articles de la proposition de loi."
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10361,
+          "id": "VTANR5L17V10361",
+          "sort": "adopté",
+          "titreVote": "l'article 3 ter de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 25,
+          "exprimes": 25,
+          "pour": 18,
+          "contre": 7,
+          "abstention": 0,
+          "ordre": 401
+        }
+      ]
+    },
+    {
+      "idSyceron": "4250966",
+      "valeurPtsOdj": "2",
+      "titre": "Explication de vote",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 405,
+          "texte": "La parole est à Mme Murielle Lepvraud."
+        },
+        {
+          "orateur": "Mme Murielle Lepvraud (LFI-NFP)",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA793532",
+          "ordre": 406,
+          "texte": "Au lendemain de l’arrestation, totalement injustifiée, d’Andreas Malm – maître de conférences, l’un des intellectuels les plus influents sur les questions climatiques et militant anticapitaliste du mouvement climat –, nous examinons un texte relatif à l’adaptation climatique et au système assurantiel amendé par le Sénat pour favoriser ses amis financiers.\nNous refusons que les plus modestes paient le prix du désastre écologique créé par les plus riches– parce que, oui, ce sont bien les plus riches qui détruisent la planète. (Applaudissements sur les bancs du groupe LFI-NFP.)\nNous voterons évidemment contre ce texte. Le groupe La France insoumise-Nouveau Front populaire apporte tout son soutien à Andreas Malm dans cette situation inacceptable. (Applaudissements sur les bancs du groupe LFI-NFP.)"
+        }
+      ],
+      "scrutins": []
+    },
+    {
+      "idSyceron": "4250971",
+      "valeurPtsOdj": "2",
+      "titre": "Vote sur l’ensemble",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 410,
+          "texte": "Je mets aux voix l’ensemble de la proposition de loi."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 411,
+          "texte": "(Il est procédé au scrutin.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 412,
+          "texte": "Voici le résultat du scrutin :\n        Nombre de votants                        25\n        Nombre de suffrages exprimés                23\n        Majorité absolue                        12\n                Pour l’adoption                16\n                Contre                7",
+          "scrutinDetecte": {
+            "ordre": 412,
+            "votants": 25,
+            "exprimes": 23,
+            "majoriteAbsolue": 12,
+            "pour": 16,
+            "contre": 7,
+            "abstention": 2
+          }
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 413,
+          "texte": "(La proposition de loi est adoptée.)\n\n          (Applaudissements sur les bancs du groupe SOC.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 414,
+          "texte": "La parole est à M. le rapporteur."
+        },
+        {
+          "orateur": "M. Fabrice Barusseau",
+          "fonction": "rapporteur",
+          "role": null,
+          "idActeur": "PA840829",
+          "ordre": 415,
+          "texte": "Merci aux députés présents ce matin – nous n’étions pas nombreux.\nCe texte est fondamental pour nombre de sinistrés dans notre territoire. Je demande évidemment au gouvernement de le mettre en œuvre le plus vite possible, avec les décrets d’application adéquats, afin que ses dispositions se traduisent sans tarder sur le terrain et apportent à nos concitoyens les réponses auxquelles ils ont droit et qu’ils attendent depuis si longtemps.\nMerci à toutes et à tous d’être restés pour voter ce beau texte. (Applaudissements sur les bancs du groupe SOC.)"
+        },
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": null,
+          "idActeur": "PA720468",
+          "ordre": 418,
+          "texte": "La parole est à M. le ministre délégué."
+        },
+        {
+          "orateur": "M. Mathieu Lefèvre",
+          "fonction": "ministre délégué",
+          "role": null,
+          "idActeur": "PA795386",
+          "ordre": 419,
+          "texte": "Je vous remercie, monsieur le rapporteur, ainsi que Mme Christine Lavarde, rapporteure au Sénat.\nCe texte fait œuvre utile : il ouvre de nouveaux droits, pose de nouveaux principes et démontre que l’adaptation au changement climatique suppose une action résolue, comme celle que vous avez menée. Le gouvernement s’engage à en assurer la mise en œuvre réglementaire le plus rapidement possible."
+        }
+      ],
+      "scrutins": [
+        {
+          "numero": 10362,
+          "id": "VTANR5L17V10362",
+          "sort": "adopté",
+          "titreVote": "l'ensemble de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture).",
+          "matchConfidence": "ordre_probable",
+          "votants": 25,
+          "exprimes": 23,
+          "pour": 16,
+          "contre": 7,
+          "abstention": 2,
+          "ordre": 412
+        }
+      ]
+    },
+    {
+      "idSyceron": "4250984",
+      "valeurPtsOdj": "3",
+      "titre": "Ordre du jour de la prochaine séance",
+      "interventions": [
+        {
+          "orateur": "M. le président",
+          "fonction": null,
+          "role": "president",
+          "idActeur": "PA720468",
+          "ordre": 423,
+          "texte": "Prochaine séance, lundi, à seize heures :\n Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire ;\n Discussion de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles.\n La séance est levée."
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 424,
+          "texte": "(La séance est levée à onze heures.)"
+        },
+        {
+          "orateur": null,
+          "fonction": null,
+          "role": null,
+          "idActeur": null,
+          "ordre": 425,
+          "texte": "La directrice des comptes rendus\n Pascale Mesnier"
+        }
+      ],
+      "scrutins": []
+    }
+  ]
+}
